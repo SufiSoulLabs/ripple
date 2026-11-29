@@ -1,4 +1,4 @@
-# Ripple posts — 2026-11-29 07:30 UTC
+# Ripple posts — 2026-11-29 13:26 UTC
 
 ## Nifty, Sensex snap 4-week rally amid profit booking, higher crude prices - India Tribune
 
@@ -31,6 +31,42 @@ Source: India Tribune - Chicago
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
 https://news.google.com/rss/articles/CBMioAFBVV95cUxQWENiLUtEZllWNWt3LW1sQmlNOUNvTnoxZGNscEN4WVVIaC13bTRPQ2FnVmpaLTRyZXJoZnRYenoydk56a1BMOWdQODVZcTRJckVHS3poaVl4OHZBMWNIRUI5UzdWZzFmU1I0TXhIb2tQSmFjNjBTbzh6c2hHMVFyNFI3SnIya1NiZkphSDBtVFl2X0VtQXZydEJjcUJvSG96?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## Oil Prices Fall as Traders Weigh Supply Surplus, Gulf Attacks
+
+### Post
+
+🌊 The news: Oil Prices Fall as Traders Weigh Supply Surplus, Gulf Attacks
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Oil Prices Fall as Traders Weigh Supply Surplus, Gulf Attacks
+Source: WSJ
+
+▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
+▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
+▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
+▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
+▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMitgFBVV95cUxPVkRJdUt0LVhZdzVhR0RpSnN6RWh6cDdGQVhOUU9vNENLN0hnSXB1YXJFU01rMzZBaXhuelM3ODlra1hKdnRxcnYweGNRSmFmSEpnMzJSQWxkOXZqZVM3NjBrZ2UwQS1PQS12di1uaHFUQWJRZHE2aHhxMnlLcVJ5Z3owcXd2WTV4NFJQSUM0SWplUVA5bW80ZU9fdDYzV1Z5QnFvcW1kdlhPMW8xc2JRQnVJc19mZw?oc=5
 
 Research & education only. Not investment advice.
 
@@ -144,42 +180,6 @@ Research & education only. Not investment advice.
 
 ---
 
-## Oil Prices Fall as Traders Weigh Supply Surplus, Gulf Attacks
-
-### Post
-
-🌊 The news: Oil Prices Fall as Traders Weigh Supply Surplus, Gulf Attacks
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Oil Prices Fall as Traders Weigh Supply Surplus, Gulf Attacks
-Source: WSJ
-
-▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
-▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
-▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
-▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
-▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMitgFBVV95cUxPVkRJdUt0LVhZdzVhR0RpSnN6RWh6cDdGQVhOUU9vNENLN0hnSXB1YXJFU01rMzZBaXhuelM3ODlra1hKdnRxcnYweGNRSmFmSEpnMzJSQWxkOXZqZVM3NjBrZ2UwQS1PQS12di1uaHFUQWJRZHE2aHhxMnlLcVJ5Z3owcXd2WTV4NFJQSUM0SWplUVA5bW80ZU9fdDYzV1Z5QnFvcW1kdlhPMW8xc2JRQnVJc19mZw?oc=5
-
-Research & education only. Not investment advice.
-
----
-
 ## Morgan Stanley Lowers Oil Price Forecasts After US-Iran Peace Deal
 
 ### Post
@@ -216,20 +216,19 @@ Research & education only. Not investment advice.
 
 ---
 
-## Iranian army chief asserts Strait of Hormuz to "remain closed" until Tehran's conditions are met
+## Oil prices decline on global markets
 
 ### Post
 
-🌊 The news: Iranian army chief asserts Strait of Hormuz to "remain closed" until Tehran's conditions are met
+🌊 The news: Oil prices decline on global markets
 
 The hidden link nobody's talking about:
-Strait of Hormuz tension → Crude oil price → Indian rupee strength → TCS
+Crude oil price → Indian rupee strength → TCS
 
-• About a fifth of the world's oil passes through the Strait of Hormuz.
 • India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
 • IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
 
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
 
 ▲ possible tailwind ▼ possible headwind ◆ exposed
 Research & education only. Not investment advice.
@@ -238,16 +237,16 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Iranian army chief asserts Strait of Hormuz to "remain closed" until Tehran's conditions are met
-Source: ANI News
+📰 Oil prices decline on global markets
+Source: Azərtac
 
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Strait of Hormuz tension → Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
+▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
+▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
+▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
+▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
+▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMi6AFBVV95cUxQcld5ZEdWZlZhOUFSMnZsV2M4X1VXejhYcnVMU0dxRkdQSGlQeG9zSTJNZEtQdVhvZ0U1WnA2T1o2Nzg1d1ZIZ1FBQ2xTQW5YdjIxNFdtWkVIVlVFMnl5VEt4aEhGYi1FbVZnQ09HQlpIbFhQdjdDZFc5ellWd250YTNUWU9sWVVOVmRkYVNrWXRBNXM0YjF4YXYzYWM1dGxjeVdSWTVONnZvQnZhNk5XWnlMeWZoRng5aXV5aUZnUnJJc3VCbGw2cmlCNG83Zy1OMUo0bzdITERZSkVLWjQ3TnNpWUJzbjdp?oc=5
+https://news.google.com/rss/articles/CBMifEFVX3lxTE5oVGwzNWJSUGVXdFA5cVk0NFhoZVlrSkxIQkFQbHZhTlZEeDA5SjhYNHdLMlptc1VYendjc2l5QlNXaXFYbHNUa3JEV2JtYTZaUEZVV0dwd0tVTXZnR3dmY0x2M2RpeTZ1VXA2MDNvRUZubHV2OExXb1ZPSUY?oc=5
 
 Research & education only. Not investment advice.
 

@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-28T08:56:31.157130+00:00",
+ "generated": "2026-11-29T13:30:46.532905+00:00",
  "symbols_priced": 40,
  "price_errors": 0,
  "discoveries": [
@@ -55,6 +55,23 @@
    "sentence": "When Aluminium price rises 1%, Hindalco tends to outperform its market by about 30.59% the next trading day (and the reverse when it falls)."
   },
   {
+   "leader": "Accenture",
+   "follower": "Tech Mahindra",
+   "leader_market": "US",
+   "follower_market": "IN",
+   "r": 0.287,
+   "t": 6.62,
+   "n": 491,
+   "beta": 0.174,
+   "halves_t": [
+    2.01,
+    5.84
+   ],
+   "in_map": true,
+   "same_sector": false,
+   "sentence": "When Accenture rises 1%, Tech Mahindra tends to outperform its market by about 17.40% the next trading day (and the reverse when it falls)."
+  },
+  {
    "leader": "Crude oil price",
    "follower": "ONGC",
    "leader_market": "Global",
@@ -70,23 +87,6 @@
    "in_map": true,
    "same_sector": false,
    "sentence": "When Crude oil price rises 1%, ONGC tends to outperform its market by about 14.77% the next trading day (and the reverse when it falls)."
-  },
-  {
-   "leader": "Accenture",
-   "follower": "Tech Mahindra",
-   "leader_market": "US",
-   "follower_market": "IN",
-   "r": 0.199,
-   "t": 4.5,
-   "n": 491,
-   "beta": 0.272,
-   "halves_t": [
-    2.01,
-    3.45
-   ],
-   "in_map": true,
-   "same_sector": false,
-   "sentence": "When Accenture rises 1%, Tech Mahindra tends to outperform its market by about 27.20% the next trading day (and the reverse when it falls)."
   },
   {
    "leader": "TSMC",
@@ -136,8 +136,8 @@
    "to": "Gold price",
    "expected": -1,
    "measured": -1,
-   "t": -8.57,
-   "r": -0.359,
+   "t": -8.53,
+   "r": -0.357,
    "n": 500,
    "timing": "same day",
    "status": "confirmed",
@@ -156,18 +156,6 @@
    "why": "Accenture's results and guidance are a closely watched read-through for Indian IT demand"
   },
   {
-   "from": "Aluminium price",
-   "to": "Hindalco",
-   "expected": 1,
-   "measured": 1,
-   "t": 7.07,
-   "r": 0.309,
-   "n": 475,
-   "timing": "same day",
-   "status": "confirmed",
-   "why": "Hindalco is a major aluminium producer"
-  },
-  {
    "from": "Accenture",
    "to": "HCLTech",
    "expected": 1,
@@ -178,6 +166,18 @@
    "timing": "next day",
    "status": "confirmed",
    "why": "Accenture's results and guidance are a closely watched read-through for Indian IT demand"
+  },
+  {
+   "from": "Aluminium price",
+   "to": "Hindalco",
+   "expected": 1,
+   "measured": 1,
+   "t": 7.01,
+   "r": 0.307,
+   "n": 475,
+   "timing": "same day",
+   "status": "confirmed",
+   "why": "Hindalco is a major aluminium producer"
   },
   {
    "from": "Accenture",
@@ -196,12 +196,24 @@
    "to": "IndiGo (InterGlobe Aviation)",
    "expected": -1,
    "measured": -1,
-   "t": -6.66,
-   "r": -0.293,
+   "t": -6.74,
+   "r": -0.296,
    "n": 476,
    "timing": "same day",
    "status": "confirmed",
    "why": "Jet fuel is an airline's single biggest cost"
+  },
+  {
+   "from": "Accenture",
+   "to": "Tech Mahindra",
+   "expected": 1,
+   "measured": 1,
+   "t": 6.62,
+   "r": 0.287,
+   "n": 491,
+   "timing": "next day",
+   "status": "confirmed",
+   "why": "Accenture's results and guidance are a closely watched read-through for Indian IT demand"
   },
   {
    "from": "Crude oil price",
@@ -220,32 +232,20 @@
    "to": "Indian rupee strength",
    "expected": -1,
    "measured": -1,
-   "t": -5.6,
-   "r": -0.257,
+   "t": -5.54,
+   "r": -0.255,
    "n": 444,
    "timing": "same day",
    "status": "confirmed",
    "why": "India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee"
   },
   {
-   "from": "Accenture",
-   "to": "Tech Mahindra",
-   "expected": 1,
-   "measured": 1,
-   "t": 4.5,
-   "r": 0.199,
-   "n": 491,
-   "timing": "next day",
-   "status": "confirmed",
-   "why": "Accenture's results and guidance are a closely watched read-through for Indian IT demand"
-  },
-  {
    "from": "Crude oil price",
    "to": "HPCL",
    "expected": -1,
    "measured": -1,
-   "t": -4.33,
-   "r": -0.195,
+   "t": -4.38,
+   "r": -0.197,
    "n": 476,
    "timing": "same day",
    "status": "confirmed",
@@ -256,8 +256,8 @@
    "to": "Indian Oil",
    "expected": -1,
    "measured": -1,
-   "t": -3.96,
-   "r": -0.179,
+   "t": -4.01,
+   "r": -0.181,
    "n": 476,
    "timing": "same day",
    "status": "confirmed",
@@ -268,8 +268,8 @@
    "to": "BPCL",
    "expected": -1,
    "measured": -1,
-   "t": -3.22,
-   "r": -0.146,
+   "t": -3.29,
+   "r": -0.149,
    "n": 476,
    "timing": "same day",
    "status": "confirmed",
@@ -336,6 +336,18 @@
    "why": "A stronger rupee makes imported crude cheaper"
   },
   {
+   "from": "Crude oil price",
+   "to": "Asian Paints",
+   "expected": -1,
+   "measured": -1,
+   "t": -2.1,
+   "r": -0.096,
+   "n": 476,
+   "timing": "same day",
+   "status": "confirmed",
+   "why": "Many paint raw materials are crude-oil derivatives"
+  },
+  {
    "from": "Indian rupee strength",
    "to": "Lupin",
    "expected": -1,
@@ -360,18 +372,6 @@
    "why": "Pharma exporters earn a big share in dollars"
   },
   {
-   "from": "Crude oil price",
-   "to": "Asian Paints",
-   "expected": -1,
-   "measured": -1,
-   "t": -2.06,
-   "r": -0.094,
-   "n": 476,
-   "timing": "same day",
-   "status": "confirmed",
-   "why": "Many paint raw materials are crude-oil derivatives"
-  },
-  {
    "from": "Indian rupee strength",
    "to": "Dr. Reddy's",
    "expected": -1,
@@ -388,8 +388,8 @@
    "to": "Titan",
    "expected": 0,
    "measured": 1,
-   "t": 2.85,
-   "r": 0.13,
+   "t": 2.88,
+   "r": 0.131,
    "n": 476,
    "timing": "same day",
    "status": "direction found",
@@ -406,18 +406,6 @@
    "timing": "next day",
    "status": "direction found",
    "why": "A refining and petrochemicals giant: the effect depends on refining margins"
-  },
-  {
-   "from": "Indian rupee strength",
-   "to": "Tech Mahindra",
-   "expected": -1,
-   "measured": -1,
-   "t": -1.41,
-   "r": -0.064,
-   "n": 492,
-   "timing": "next day",
-   "status": "weak",
-   "why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
   },
   {
    "from": "Indian rupee strength",
@@ -466,6 +454,18 @@
    "timing": "same day",
    "status": "weak",
    "why": "A stronger rupee makes imported crude cheaper"
+  },
+  {
+   "from": "Indian rupee strength",
+   "to": "Tech Mahindra",
+   "expected": -1,
+   "measured": -1,
+   "t": -0.5,
+   "r": -0.024,
+   "n": 436,
+   "timing": "same day",
+   "status": "weak",
+   "why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
   },
   {
    "from": "Indian rupee strength",
