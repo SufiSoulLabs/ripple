@@ -1,7 +1,7 @@
 """Run Ripple: fetch news, find hidden links, write output/alerts.json and output/posts.md.
 
-    python ripple/run.py            # live news (used by GitHub Actions)
-    python ripple/run.py --sample   # offline demo using data/sample_news.json
+    python run.py            # live news (used by GitHub Actions)
+    python run.py --sample   # offline demo using data/sample_news.json
 """
 import hashlib
 import json

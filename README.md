@@ -1,5 +1,7 @@
 # 🌊 Ripple — hidden market links
 
+**Live:** https://sufisoullabs.github.io/ripple/ · Part of [SufiSoulLabs](https://sufisoullabs.github.io/)
+
 > **Goal (from the owner):** use this for my own trading in Indian and US markets.
 > Social content is a maybe-later. Prioritise accuracy, tradable timing (before the
 > 9:15 IST open) and honest tests over reach.
@@ -43,11 +45,11 @@ Once a day, `stats.py` also downloads 2 years of daily prices (Yahoo Finance) an
   link already in the map against real prices (confirmed / weak / contradicted).
 
 ```bash
-python ripple/tests/test_engine.py   # tests
-python ripple/tests/test_stats.py
-cd ripple && python run.py --sample   # offline demo
-cd ripple && python run.py            # live news (needs internet)
-cd ripple && python stats.py          # prices, scorecard, discoveries
+python tests/test_engine.py   # tests
+python tests/test_stats.py
+python run.py --sample   # offline demo
+python run.py            # live news (needs internet)
+python stats.py          # prices, scorecard, discoveries
 ```
 
 ## Growing the link map
