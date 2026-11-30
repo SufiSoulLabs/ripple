@@ -1,10 +1,10 @@
-# Ripple posts — 2026-11-30 08:21 UTC
+# Ripple posts — 2026-11-30 09:51 UTC
 
-## Crude Falls, Cracks Stay
+## ANOTHER OIL PRICE ROLLBACK⛽📉 Effective Tuesday, December 1, 2026, oil companies will implement a fuel price adjustments in pump prices nationwide. Here are the estimated price decreases per liter: #AllYouNeedToKnow
 
 ### Post
 
-🌊 The news: Crude Falls, Cracks Stay
+🌊 The news: ANOTHER OIL PRICE ROLLBACK⛽📉 Effective Tuesday, December 1, 2026, oil companies will implement a fuel price adjustments in pump prices nationwide. Here are the estimated price decreases per liter: #AllYouNeedToKnow
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -21,8 +21,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Crude Falls, Cracks Stay
-Source: Investify
+📰 ANOTHER OIL PRICE ROLLBACK⛽📉 Effective Tuesday, December 1, 2026, oil companies will implement a fuel price adjustments in pump prices nationwide. Here are the estimated price decreases per liter: #AllYouNeedToKnow
+Source: Facebook
 
 ▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
 ▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
@@ -30,7 +30,7 @@ Source: Investify
 ▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
 ▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMidEFVX3lxTE5kaDFSUHMtZ2pxVnVpcTh4ckJpQ0hGVnJBOEpkX3MxOGFuVmF5UE91VllON1pvNWhkQnR1dVRuYXZBT09ZZ2lzd21MWlNwLTJHa0F1NHdycFVUTlhwSWtwTjN2RHpSQ1N4LTVsM0FYWEZlQl9q?oc=5
+https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUDA3UHhyc2J2Z3FfOC1ldGQ0cUpCbHJCQVh1RjA1NTJBSXVQRjk1VHZPQkQ3YXd6amQ5b0VuSF9BbE5hMml3M0duaThTa2c2emN3ZjdIQUFGLU9qMHhHYTFSM3Bub1dlSlRqb3Q3OWJqUGpFeFRweUh3ZUpONHRWV05GWlkyQXlNVW9BUjdwN1A0dHJHR0pZN2RvdlBTbzNmaWRZSE82WjE3dGVISktSYTk1SnFQQlM5bUFUeW5ZVzJia2llME5fejJ1UXlhdkplcUR1Xzc2M2M1c3ozT1E?oc=5
 
 Research & education only. Not investment advice.
 
@@ -324,11 +324,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Energy briefs–oil prices and Middle East tensions
+## Why falling oil prices may not mean cheaper fuel at the pumps
 
 ### Post
 
-🌊 The news: Energy briefs–oil prices and Middle East tensions
+🌊 The news: Why falling oil prices may not mean cheaper fuel at the pumps
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -345,8 +345,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Energy briefs–oil prices and Middle East tensions
-Source: Oklahoma Energy Today
+📰 Why falling oil prices may not mean cheaper fuel at the pumps
+Source: RTE.ie
 
 ◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
 ◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
@@ -354,7 +354,7 @@ Source: Oklahoma Energy Today
 ◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGh6Mk4xcUVydXExekZ1WkEwYVN2LVBKcEVKTFBRMVBLLVk4djdDcXM1SW5RUG9MdnRPbXN3X0dLczBGdi1YdmZzWHV2cWQ5U2tYWUROVzNubmtSbmduREdHcm14Y19zMlFGVmozODRhVlhTWlNkVTVqd0plRk95WnJUR0h2bGhlMC1iTGhWdDV0TkZFNVJPUmkwcw?oc=5
+https://news.google.com/rss/articles/CBMitgFBVV95cUxOTHZfdXhFakdDOWkzRFp3ZlV6T3ZVbkdvbExXeFhJX3VZc3dJMERqOFdpTXJSenh0LWFrT3JxZXo5REd1cTVOQV9EaHZSbDdYcWxndEdfUjZGYjhKRzV1Q2czUWxlT2JVQzJDMFphcXNjMmlMemFDUEtya0FLTHE2UE1IQjdMM0JOR0R5Y2VUbDVNZVdRX1hrYkdabF80NnVJSDk4UW1NcHJ0c3B6R2Y2YThtYXg3dw?oc=5
 
 Research & education only. Not investment advice.
 
