@@ -1,10 +1,10 @@
-# Ripple posts — 2026-12-01 16:03 UTC
+# Ripple posts — 2026-12-01 17:23 UTC
 
-## Oil Prices Jump And Energy Stocks Follow Suit
+## Dollar climbs after data as oil prices jump By Reuters
 
 ### Post
 
-🌊 The news: Oil Prices Jump And Energy Stocks Follow Suit
+🌊 The news: Dollar climbs after data as oil prices jump By Reuters
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -21,8 +21,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Oil Prices Jump And Energy Stocks Follow Suit
-Source: Finimize
+📰 Dollar climbs after data as oil prices jump By Reuters
+Source: Investing.com South Africa
 
 ▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
 ▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
@@ -30,7 +30,7 @@ Source: Finimize
 ▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMif0FVX3lxTE1Temp5aEdpV21IRWxQakdocGx0MnlSeFhTTDE0bVlDTXJoMldQc2pqc2I3Ykt2R3J0WFZDYkgyVkdpQTlRRXRzU0hOQm8xc3lranp3cFJzbEtCSWNhbF94TGZEcVBENFlhTkdUTUJ6cVdiLTFUTVZ3NTA3RUdSS2M?oc=5
+https://news.google.com/rss/articles/CBMimgFBVV95cUxNVzREekZBVGg4dU16ZFlvZGp0MmRUZjM5WTZrektRalNveG1laHVEa09lblR1MjlPWWlaYnF5am43NUZUb1FuSU15MWZqd29ZZ0ljTDdObGZJajEzdDdjVksyU0duM0hUazR6bzYwYkh4OVIyNVV5SE02bjFPMmVyZWpzTWtPM0pJTmk0X0lRcmFNU0lJZ1VYbWl3?oc=5
 
 Research & education only. Not investment advice.
 
@@ -216,11 +216,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Brent Oil Slips as Supply Builds, EUR/USD and Metals Weaken on Strong Dollar
+## Global crude oil prices decline significantly in November
 
 ### Post
 
-🌊 The news: Brent Oil Slips as Supply Builds, EUR/USD and Metals Weaken on Strong Dollar
+🌊 The news: Global crude oil prices decline significantly in November
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -237,8 +237,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Brent Oil Slips as Supply Builds, EUR/USD and Metals Weaken on Strong Dollar
-Source: FXEmpire
+📰 Global crude oil prices decline significantly in November
+Source: Nepalnews.com
 
 ▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
 ▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
@@ -246,7 +246,7 @@ Source: FXEmpire
 ▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
 ▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMixAFBVV95cUxQSTBKbFhyeVB6SGhTOHNIVjlHUl9ZMGxURVpjenYxSWVxdDZKel9FZG8wRW8tR3NacDZvNHFxcC1TalZoWjdlN2YwOUJ4alRhX1ZWZ3dHdXN1MTZuR0h2eVR1bi02YVJXaDkyQWVzVExBcFhwRUxjZ1J2dDBreDVlQnI1ZkVjeXVnek9GSm9aVFBKelFJVWlDeFlkSDh0aFZvNVFMOTJlSXVrSXYxZzE1Y191cTNoUTdrcHRfOW9BRkdfWUxh?oc=5
+https://news.google.com/rss/articles/CBMipwFBVV95cUxQNUxCNWFIbmtIa25YUUZvVjFKdFdOVURrUnE2d1IyQ2k1eFRkUEFhU1doU01RUDJ3OXRqSm04UWFvSnAzWG9WRks2ay00d0ZhS2ZpaXlLUDdqZ3FFLWhHdHA1UmY3eEpmU0ZQZVkxbEc5U1plQi16dHZoZ2hJSTdhQ1F4ZE1DMUgzRWZJb3ctU25TUFJ3blVJVlVKeHgtanhzOGlrRlpFRQ?oc=5
 
 Research & education only. Not investment advice.
 
@@ -324,11 +324,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Crude oil rebounds sharply as Middle East shipping disruptions offset global supply concerns
+## Oil price outlook: Bullish setup with resistance at $87.95 in focus
 
 ### Post
 
-🌊 The news: Crude oil rebounds sharply as Middle East shipping disruptions offset global supply concerns
+🌊 The news: Oil price outlook: Bullish setup with resistance at $87.95 in focus
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -345,8 +345,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Crude oil rebounds sharply as Middle East shipping disruptions offset global supply concerns
-Source: kalkine.ca
+📰 Oil price outlook: Bullish setup with resistance at $87.95 in focus
+Source: Traders Union
 
 ◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
 ◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
@@ -354,7 +354,7 @@ Source: kalkine.ca
 ◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWE1CUzhJMEJGdExrTkMzWmxNYjhrWkt0dHB2dHhSaS1XNFlhX2pmSkZ2UnkwY2pNTzYwUnJjc1lxZk1fbXhNd1ZPcy1FVW1DemNBaXVqYXdZWG83MXJmVUdFNXRxR2Zlc0Q2VVRlT3NpazNzQnhtZnFweG0wc0YzZnB3RjRQY1JGSk85SUZhbl9WVV8xSU1raHVpY2dIeXdrR2pxcmh0eVZQaF9GQ1pWV0xZLVlscmM1bEdWUFVGUlkwUmFCVXhvUw?oc=5
+https://news.google.com/rss/articles/CBMijwFBVV95cUxQeC0ycEt1MVlER1FSbVI1YzhOSVA4Y0lFdnloSzFCYXdnakktU3VndlNLTllGNjNaczR1YVNQb1EwSk9DTUtPajFkenBHcmdEUXgwOXhvQ2M5bUpHaUJ1eVBRb2ZlWms5Nm8zcVFqSnhWOHgxSV9wb3JDaERxOFhiSzVvSlpoVGhOX1Jub2ZnMA?oc=5
 
 Research & education only. Not investment advice.
 
