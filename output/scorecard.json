@@ -1,62 +1,62 @@
 {
  "overall": {
   "1": {
-   "n": 4380,
+   "n": 4398,
    "hit_rate": 0.554,
    "avg_edge_pct": 0.35,
    "enough_data": true
   },
   "3": {
-   "n": 3562,
+   "n": 3598,
    "hit_rate": 0.567,
-   "avg_edge_pct": 0.98,
+   "avg_edge_pct": 0.97,
    "enough_data": true
   },
   "7": {
-   "n": 65,
-   "hit_rate": 0.523,
-   "avg_edge_pct": -0.11,
+   "n": 143,
+   "hit_rate": 0.531,
+   "avg_edge_pct": 0.15,
    "enough_data": true
   }
  },
  "by_effect": {
   "tailwind": {
    "1": {
-    "n": 1901,
-    "hit_rate": 0.609,
-    "avg_edge_pct": 0.97,
+    "n": 1911,
+    "hit_rate": 0.606,
+    "avg_edge_pct": 0.96,
     "enough_data": true
    },
    "3": {
-    "n": 1481,
-    "hit_rate": 0.538,
-    "avg_edge_pct": 2.26,
+    "n": 1498,
+    "hit_rate": 0.535,
+    "avg_edge_pct": 2.23,
     "enough_data": true
    },
    "7": {
-    "n": 35,
-    "hit_rate": 0.571,
-    "avg_edge_pct": 1.42,
+    "n": 70,
+    "hit_rate": 0.514,
+    "avg_edge_pct": 1.49,
     "enough_data": true
    }
   },
   "headwind": {
    "1": {
-    "n": 2479,
-    "hit_rate": 0.512,
-    "avg_edge_pct": -0.13,
+    "n": 2487,
+    "hit_rate": 0.513,
+    "avg_edge_pct": -0.12,
     "enough_data": true
    },
    "3": {
-    "n": 2081,
-    "hit_rate": 0.588,
-    "avg_edge_pct": 0.06,
+    "n": 2100,
+    "hit_rate": 0.589,
+    "avg_edge_pct": 0.07,
     "enough_data": true
    },
    "7": {
-    "n": 30,
-    "hit_rate": 0.467,
-    "avg_edge_pct": -1.89,
+    "n": 73,
+    "hit_rate": 0.548,
+    "avg_edge_pct": -1.13,
     "enough_data": true
    }
   }
@@ -478,6 +478,29 @@
    }
   },
   {
+   "link": "Nvidia → TSMC",
+   "stats": {
+    "1": {
+     "n": 51,
+     "hit_rate": 0.49,
+     "avg_edge_pct": -0.34,
+     "enough_data": true
+    },
+    "3": {
+     "n": 45,
+     "hit_rate": 0.444,
+     "avg_edge_pct": -0.24,
+     "enough_data": true
+    },
+    "7": {
+     "n": 18,
+     "hit_rate": 0.444,
+     "avg_edge_pct": -0.94,
+     "enough_data": false
+    }
+   }
+  },
+  {
    "link": "Indian rupee strength → TCS",
    "stats": {
     "1": {
@@ -537,29 +560,6 @@
      "hit_rate": 0.268,
      "avg_edge_pct": -1.91,
      "enough_data": true
-    }
-   }
-  },
-  {
-   "link": "Nvidia → TSMC",
-   "stats": {
-    "1": {
-     "n": 48,
-     "hit_rate": 0.5,
-     "avg_edge_pct": -0.33,
-     "enough_data": true
-    },
-    "3": {
-     "n": 38,
-     "hit_rate": 0.421,
-     "avg_edge_pct": -0.4,
-     "enough_data": true
-    },
-    "7": {
-     "n": 1,
-     "hit_rate": 0.0,
-     "avg_edge_pct": -7.65,
-     "enough_data": false
     }
    }
   },
@@ -847,21 +847,44 @@
    "link": "Nvidia → TSMC → Semiconductor supply → Apple",
    "stats": {
     "1": {
-     "n": 32,
-     "hit_rate": 0.531,
-     "avg_edge_pct": 0.09,
+     "n": 34,
+     "hit_rate": 0.529,
+     "avg_edge_pct": 0.08,
      "enough_data": true
     },
     "3": {
-     "n": 24,
-     "hit_rate": 0.542,
-     "avg_edge_pct": 0.16,
+     "n": 30,
+     "hit_rate": 0.533,
+     "avg_edge_pct": 0.13,
      "enough_data": true
     },
     "7": {
-     "n": 1,
-     "hit_rate": 1.0,
-     "avg_edge_pct": 4.15,
+     "n": 15,
+     "hit_rate": 0.533,
+     "avg_edge_pct": 0.28,
+     "enough_data": false
+    }
+   }
+  },
+  {
+   "link": "TSMC → Semiconductor supply → Apple",
+   "stats": {
+    "1": {
+     "n": 33,
+     "hit_rate": 0.576,
+     "avg_edge_pct": 0.58,
+     "enough_data": true
+    },
+    "3": {
+     "n": 28,
+     "hit_rate": 0.679,
+     "avg_edge_pct": 0.51,
+     "enough_data": true
+    },
+    "7": {
+     "n": 10,
+     "hit_rate": 0.7,
+     "avg_edge_pct": 1.86,
      "enough_data": false
     }
    }
@@ -882,26 +905,189 @@
      "enough_data": true
     }
    }
-  },
-  {
-   "link": "TSMC → Semiconductor supply → Apple",
-   "stats": {
-    "1": {
-     "n": 30,
-     "hit_rate": 0.633,
-     "avg_edge_pct": 0.64,
-     "enough_data": true
-    },
-    "3": {
-     "n": 22,
-     "hit_rate": 0.727,
-     "avg_edge_pct": 0.66,
-     "enough_data": true
-    }
-   }
   }
  ],
  "recent": [
+  {
+   "alert": "India Seeks Lower US Tariffs As Both Sides Conclude Fresh Trade Talks",
+   "published": "2026-12-02T18:07:41+00:00",
+   "company": "Apple",
+   "symbol": "AAPL",
+   "effect": "tailwind",
+   "link": "US import tariffs (general) → Apple",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.00029,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Nvidia, Micron, TSMC to gain from SpaceX, Anthropic AI investments",
+   "published": "2026-12-02T16:16:22+00:00",
+   "company": "Apple",
+   "symbol": "AAPL",
+   "effect": "tailwind",
+   "link": "TSMC → Semiconductor supply → Apple",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.00029,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "US Tariff Policy and Household Cost Exposure",
+   "published": "2026-12-02T13:07:00+00:00",
+   "company": "Apple",
+   "symbol": "AAPL",
+   "effect": "headwind",
+   "link": "US import tariffs (general) → Apple",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.00029,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "Hewlett Packard Enterprise stock expands NVIDIA AI partnership - ad-hoc-news.de",
+   "published": "2026-12-02T13:02:42+00:00",
+   "company": "TSMC",
+   "symbol": "TSM",
+   "effect": "tailwind",
+   "link": "Nvidia → TSMC",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.01998,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Hewlett Packard Enterprise stock expands NVIDIA AI partnership - ad-hoc-news.de",
+   "published": "2026-12-02T13:02:42+00:00",
+   "company": "Apple",
+   "symbol": "AAPL",
+   "effect": "tailwind",
+   "link": "Nvidia → TSMC → Semiconductor supply → Apple",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.00029,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Tencent, Alibaba, ByteDance Cut 2027 Nvidia Spend",
+   "published": "2026-12-02T12:36:05+00:00",
+   "company": "TSMC",
+   "symbol": "TSM",
+   "effect": "headwind",
+   "link": "Nvidia → TSMC",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.01998,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "Tencent, Alibaba, ByteDance Cut 2027 Nvidia Spend",
+   "published": "2026-12-02T12:36:05+00:00",
+   "company": "Apple",
+   "symbol": "AAPL",
+   "effect": "headwind",
+   "link": "Nvidia → TSMC → Semiconductor supply → Apple",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.00029,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "Nvidia expands US mfg with TSMC, Foxconn, Amkor & others, targets over 3 lakh jobs",
+   "published": "2026-12-02T11:24:41+00:00",
+   "company": "Apple",
+   "symbol": "AAPL",
+   "effect": "tailwind",
+   "link": "TSMC → Semiconductor supply → Apple",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.00029,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "US Futures Fall as Markets Assess Buffett’s Reported Death, Nvidia Scrutiny and Rising AI Spending: Dow Jones, S&P, Nasdaq, Wall Street",
+   "published": "2026-12-02T10:10:18+00:00",
+   "company": "TSMC",
+   "symbol": "TSM",
+   "effect": "tailwind",
+   "link": "Nvidia → TSMC",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.01998,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "TSMC U.S.-Listed Shares Rise 1.17% as Revenue Growth Holds",
+   "published": "2026-12-02T08:30:31+00:00",
+   "company": "Apple",
+   "symbol": "AAPL",
+   "effect": "tailwind",
+   "link": "TSMC → Semiconductor supply → Apple",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.00029,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Samsung Electronics hits 200,000 won, SK hynix tops W1.32m as memory chip shortage outlook lifts sentiment",
+   "published": "2026-12-02T02:06:50+00:00",
+   "company": "Apple",
+   "symbol": "AAPL",
+   "effect": "headwind",
+   "link": "Chip shortage → Semiconductor supply → Apple",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.00029,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "Inside Nvidia’s GPU Supply Glut, China’s AI Chip Shortage and Amazon’s AI Book Crackdown — TITV [Video]",
+   "published": "2026-12-01T18:57:46+00:00",
+   "company": "Apple",
+   "symbol": "AAPL",
+   "effect": "headwind",
+   "link": "Chip shortage → Semiconductor supply → Apple",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.01603,
+     "hit": true
+    }
+   }
+  },
   {
    "alert": "Nvidia Stock Rises 2% as Trump Reportedly Eyes US Government Stake",
    "published": "2026-12-01T14:08:12+00:00",
@@ -912,7 +1098,7 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": 0.02432,
+     "excess": 0.02735,
      "hit": true
     }
    }
@@ -927,7 +1113,7 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": -0.01635,
+     "excess": -0.01603,
      "hit": false
     }
    }
@@ -942,7 +1128,7 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": -0.01635,
+     "excess": -0.01603,
      "hit": true
     }
    }
@@ -957,7 +1143,7 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": -0.01635,
+     "excess": -0.01603,
      "hit": true
     }
    }
@@ -972,7 +1158,7 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": -0.01635,
+     "excess": -0.01603,
      "hit": false
     }
    }
@@ -987,7 +1173,7 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": 0.02432,
+     "excess": 0.02735,
      "hit": false
     }
    }
@@ -1002,7 +1188,7 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": -0.01635,
+     "excess": -0.01603,
      "hit": true
     }
    }
@@ -1302,7 +1488,7 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": -0.01635,
+     "excess": -0.01603,
      "hit": false
     }
    }
@@ -1321,186 +1507,6 @@
      "hit": true
     }
    }
-  },
-  {
-   "alert": "Fed rate hike bets underpin US Dollar as Japanese Yen retreats",
-   "published": "2026-12-01T08:27:09+00:00",
-   "company": "Infosys",
-   "symbol": "INFY.NS",
-   "effect": "tailwind",
-   "link": "US dollar strength → Indian rupee strength → Infosys",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.00334,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Fed rate hike bets underpin US Dollar as Japanese Yen retreats",
-   "published": "2026-12-01T08:27:09+00:00",
-   "company": "Wipro",
-   "symbol": "WIPRO.NS",
-   "effect": "tailwind",
-   "link": "US dollar strength → Indian rupee strength → Wipro",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.02079,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Fed rate hike bets underpin US Dollar as Japanese Yen retreats",
-   "published": "2026-12-01T08:27:09+00:00",
-   "company": "HCLTech",
-   "symbol": "HCLTECH.NS",
-   "effect": "tailwind",
-   "link": "US dollar strength → Indian rupee strength → HCLTech",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.009,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Fed rate hike bets underpin US Dollar as Japanese Yen retreats",
-   "published": "2026-12-01T08:27:09+00:00",
-   "company": "Tech Mahindra",
-   "symbol": "TECHM.NS",
-   "effect": "tailwind",
-   "link": "US dollar strength → Indian rupee strength → Tech Mahindra",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": -0.01757,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "Fed rate hike bets underpin US Dollar as Japanese Yen retreats",
-   "published": "2026-12-01T08:27:09+00:00",
-   "company": "Sun Pharma",
-   "symbol": "SUNPHARMA.NS",
-   "effect": "tailwind",
-   "link": "US dollar strength → Indian rupee strength → Sun Pharma",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": -0.01889,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "Fed rate hike bets underpin US Dollar as Japanese Yen retreats",
-   "published": "2026-12-01T08:27:09+00:00",
-   "company": "Dr. Reddy's",
-   "symbol": "DRREDDY.NS",
-   "effect": "tailwind",
-   "link": "US dollar strength → Indian rupee strength → Dr. Reddy's",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.01818,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Fed rate hike bets underpin US Dollar as Japanese Yen retreats",
-   "published": "2026-12-01T08:27:09+00:00",
-   "company": "Cipla",
-   "symbol": "CIPLA.NS",
-   "effect": "tailwind",
-   "link": "US dollar strength → Indian rupee strength → Cipla",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.01005,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Gold Silver Price Today: Strong Rupee Weighs on Gold and Silver Rates, What Should Investors Watch?",
-   "published": "2026-12-01T08:22:00+00:00",
-   "company": "TCS",
-   "symbol": "TCS.NS",
-   "effect": "headwind",
-   "link": "Indian rupee strength → TCS",
-   "cross_market": false,
-   "results": {
-    "1": {
-     "excess": 0.01942,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "Gold Silver Price Today: Strong Rupee Weighs on Gold and Silver Rates, What Should Investors Watch?",
-   "published": "2026-12-01T08:22:00+00:00",
-   "company": "Infosys",
-   "symbol": "INFY.NS",
-   "effect": "headwind",
-   "link": "Indian rupee strength → Infosys",
-   "cross_market": false,
-   "results": {
-    "1": {
-     "excess": 0.00334,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "Gold Silver Price Today: Strong Rupee Weighs on Gold and Silver Rates, What Should Investors Watch?",
-   "published": "2026-12-01T08:22:00+00:00",
-   "company": "Wipro",
-   "symbol": "WIPRO.NS",
-   "effect": "headwind",
-   "link": "Indian rupee strength → Wipro",
-   "cross_market": false,
-   "results": {
-    "1": {
-     "excess": 0.02079,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "Gold Silver Price Today: Strong Rupee Weighs on Gold and Silver Rates, What Should Investors Watch?",
-   "published": "2026-12-01T08:22:00+00:00",
-   "company": "HCLTech",
-   "symbol": "HCLTECH.NS",
-   "effect": "headwind",
-   "link": "Indian rupee strength → HCLTech",
-   "cross_market": false,
-   "results": {
-    "1": {
-     "excess": 0.009,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "Gold Silver Price Today: Strong Rupee Weighs on Gold and Silver Rates, What Should Investors Watch?",
-   "published": "2026-12-01T08:22:00+00:00",
-   "company": "Tech Mahindra",
-   "symbol": "TECHM.NS",
-   "effect": "headwind",
-   "link": "Indian rupee strength → Tech Mahindra",
-   "cross_market": false,
-   "results": {
-    "1": {
-     "excess": -0.01757,
-     "hit": true
-    }
-   }
   }
  ],
  "min_sample": 20,
@@ -1509,6 +1515,6 @@
   3,
   7
  ],
- "generated": "2026-12-01T17:25:27.747688+00:00",
- "alerts_logged": 1530
+ "generated": "2026-12-02T22:44:57.989616+00:00",
+ "alerts_logged": 1630
 }
