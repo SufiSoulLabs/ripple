@@ -1,10 +1,10 @@
-# Ripple posts — 2026-12-05 11:56 UTC
+# Ripple posts — 2026-12-05 20:28 UTC
 
-## Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns — WTI Closes at $83.15, Brent at $91.63
+## Occidental Reports Lower Realized Oil Prices Even as Iran Conflict Drives Up Crude Rates
 
 ### Post
 
-🌊 The news: Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns — WTI Closes at $83.15, Brent at $91.63
+🌊 The news: Occidental Reports Lower Realized Oil Prices Even as Iran Conflict Drives Up Crude Rates
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -21,7 +21,7 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Oil Prices Fall Friday as U.S. Job Losses and Rising Inventories Fuel Oversupply Concerns — WTI Closes at $83.15, Brent at $91.63
+📰 Occidental Reports Lower Realized Oil Prices Even as Iran Conflict Drives Up Crude Rates
 Source: EnergyNow.com
 
 ▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
@@ -30,17 +30,53 @@ Source: EnergyNow.com
 ▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
 ▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZ01BWE9VNTZ6c2tMdmpiX0hKWlpEcHlTZldMQ2tFRHdzTmQtOW1lRHc5Mk9CZkNfUlpqOHVjSXdzUjFYdE4wbnlCR3JkbExzakJ6TVExUEV5UTZpb1JheWJfNVhyOV9OOUFTTmVwc0N0QS0tTmZ6a0RVdGtQT1hyT0U5NVBPVVFjYmswUFZXZ1Nfck1zWVB6MnlOUVpYbXRyTnN1X0NoWmdVanh1bF81Zy1aWEhEcmQtOUZxdmI5VlloUzlUOWZsS3RfT1pwTFplaUExUGtBa010VGo3UG1kRmQ4RTEzUndMTXc?oc=5
+https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSldXVDc2dnVvdDI1eE8yTHFRdGRISTRFZHpOaGVlMVBjRy1nbWVzWEsteWxoNmtmSHliMVJfRHk5RFRWT0NHOEp2V01nNWJ3Z0dCWjUzMXZoOUpFWjhUZHV4amJ0dVhHMjZSQ1dnUkExX0tuT0lQd0xwU2wydnlrS1NXYWFGV0xvaFJNUFd2dXl4MjhtRlFXbVljc2NJNE5xZ2xyeVZ4S1NtRmpSay01WU85Vm53VjJTTk4w?oc=5
 
 Research & education only. Not investment advice.
 
 ---
 
-## Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field
+## Today's fuel prices (December 5): World oil prices continue to fall.
 
 ### Post
 
-🌊 The news: Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field
+🌊 The news: Today's fuel prices (December 5): World oil prices continue to fall.
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Today's fuel prices (December 5): World oil prices continue to fall.
+Source: Vietnam.vn
+
+▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
+▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
+▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
+▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
+▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZGI1NGpVZHZJS0c5WXlzS2hCWlVSa2lRZ0gzY2EwVzFLbkh2RXFEc2JhOFJ6dUxydFB5RGVNVmZpdlZCVEk4d01mVFc2VXVXSmlrY1UtVEtlQ3J0dDJYX1Etc0VveWFkNTFqa29CajJZbXMydFQ4cHZmSkFxRm5TczZ2UHA5VWpy?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## VARCOE: SECOND TIME AROUND - Alberta’s New Finance Minister Won’t Open Spending Floodgates Amid Higher Oil Prices
+
+### Post
+
+🌊 The news: VARCOE: SECOND TIME AROUND - Alberta’s New Finance Minister Won’t Open Spending Floodgates Amid Higher Oil Prices
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -57,8 +93,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Brent Crude Oil Price Jumps After Attack on Iran’s South Pars Field
-Source: EnergyNow.com
+📰 VARCOE: SECOND TIME AROUND - Alberta’s New Finance Minister Won’t Open Spending Floodgates Amid Higher Oil Prices
+Source: EnergyNow
 
 ▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
 ▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
@@ -66,43 +102,7 @@ Source: EnergyNow.com
 ▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMimwFBVV95cUxON1BJTnRPVzRvWThVQmxiYVA5SDRZc1lJVXhCeENHMGVpaThRRTVJN0hvbGtXaWsxZmc2VEctOE1SRjhhR0lRcUVWeVdtdGJZbzVIWUpNelVha0M2aFctTEZzYUxKOHpiVkpvMlp6LVotLXF1MVlrWTNFemRsVjlmcE1Rd2hoT2FTUElLLUVCUEN1ZUhXTjRjdDNoZw?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Saudi Arabia Cuts Oil Prices For Asia Again. What It Means For India’s Import Bill
-
-### Post
-
-🌊 The news: Saudi Arabia Cuts Oil Prices For Asia Again. What It Means For India’s Import Bill
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Saudi Arabia Cuts Oil Prices For Asia Again. What It Means For India’s Import Bill
-Source: NDTV Profit
-
-▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
-▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
-▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
-▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
-▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdUhycENHSVRJX1hnN1pIRmg1Q19rRUxERnVzWVJuM3BDSmtKbXhiMklGS3F4OWFxRWR5NUVUZGdyUEwxd2FXVHJsRnJwR1ZCYlJEcVY4N1JZU2E0SjliVjRIZTZfaUlhX1FuQ0tWZklGdkI2ckdGelF6em1TOXY5T3IyMUlvdUVSeDZaMTRQb2twT1JZZ2h4amtFT05RQ2ZsRUFoQnBwUVJkUHFkejNiQnRwZjFCakxCQ3VvSzVQOEdaVWPSAcsBQVVfeXFMTjM1RFVHWkQzN3A0NTdpYWVPM2gxRE1QcVhfMVZCbEU4WmFqMzc2VWpPOElYSUpURF9zWFJJTnZWT1Myc2pjNlpGRG1MOUQ1QjFwTXlzODFIXy00dkFmLWJZOUdWMVlkUjdzV0kxQ1RmOTFOQ1ZJRUs2QmtfTFBPelc5VFM5YVFKaFNXOFFubnRwb2lkYWt6N1VRYjFZRG9PQmFYdzIwR1hwNUN0NWZWX1VNMkdvX1Q1N2dtUmpDUE5XMFdzaUJVWEJaYWc?oc=5
+https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMXdneE5OcEtZMzFWazZ0bV83RzRkWUVGUWRodFZGQVVyUHpIeGJnNkhBR2xyaEp0RGtqRmwxZndWWEI1UXRrb3cxX0tUcmhTbDJFb1l4c0U4T2pUX1E5TmNod2k2RUVVMy1STjhqcWlKeThud29nd2ZFWWxuWVJvVlpfdDFLM3VoSElxcWdEdWZUV0g0WGZ3Vk9wUG9RbW1OcUJmaXh6VnVNY0FUUXBDbDJEWkJZNkswYV9Rd2FhWXl5cVpUUUR4ZVpuV0l1akx0eVZJcw?oc=5
 
 Research & education only. Not investment advice.
 
@@ -252,11 +252,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## WTI Oil tumbles as stock build overshadows Strait of Hormuz risks
+## Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks - OIR 041226
 
 ### Post
 
-🌊 The news: WTI Oil tumbles as stock build overshadows Strait of Hormuz risks
+🌊 The news: Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks - OIR 041226
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -273,8 +273,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 WTI Oil tumbles as stock build overshadows Strait of Hormuz risks
-Source: www.tmgm.com
+📰 Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks - OIR 041226
+Source: Proshare
 
 ◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
 ◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
@@ -282,7 +282,7 @@ Source: www.tmgm.com
 ◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMizgFBVV95cUxPUUF6ckJsZWlPWmdLcGswcE5ScGRKekczZVp0WVp2aDhTcS1UdmNyX1lTZk1XS1BVdGlOb0hyVWZMeWE4UEdGRjZCTnZwNk9UNHRVb3NCMUZ5WGpheXpmNHUtQkI2RGxfOVgtd3J2N0I3N0hWcW5wYmxrOFlRMkZPaXNleHR4MHdlTmVGU0hDM0pFcFBXdGljaG4zdTg2ZHg2b2gya0xTNURUcFBqSlE3YmpvQko1XzF2RTd2QlBCdGZ5eTNTeVRLQlE2UFNBUQ?oc=5
+https://news.google.com/rss/articles/CBMi6wFBVV95cUxPd1FTQnN4QlNTbTI3VkYycGk0ZFFqNkFVTGYzYmRnVGdERW9nRmdyQjJTTGNjSXdPWE03RlVENXVqLTEwcmFRMEp5VlFLY2dzZnhabDIyaVJkWXlUSjR3MmFmM2Z4X3dfNjdoRGJDNXJJaXo4UFhnalNIZ3pOWkRnbzV3SkVMNmVucTl5ZlJjY2dvU2pZdG1BNmpOLVRveVczSllodTlaN1VVLXZlRGNXYTNxVmx3MDJYS1hyb0dTOU95dXhUMURJV192QXZWbTVPa2JCZ3NLQXIyRXdTNHVDam9IRzFUR2o1Mjc4?oc=5
 
 Research & education only. Not investment advice.
 
@@ -324,19 +324,20 @@ Research & education only. Not investment advice.
 
 ---
 
-## Stock markets rebound in early trade amid easing crude oil prices
+## US F-16 Crashes Near Strait of Hormuz; Possible Missile Strike Under Investigation
 
 ### Post
 
-🌊 The news: Stock markets rebound in early trade amid easing crude oil prices
+🌊 The news: US F-16 Crashes Near Strait of Hormuz; Possible Missile Strike Under Investigation
 
 The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
+Strait of Hormuz tension → Crude oil price → Indian rupee strength → TCS
 
+• About a fifth of the world's oil passes through the Strait of Hormuz.
 • India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
 • IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
 
-Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
+Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
 
 ▲ possible tailwind ▼ possible headwind ◆ exposed
 Research & education only. Not investment advice.
@@ -345,16 +346,16 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Stock markets rebound in early trade amid easing crude oil prices
-Source: DD News
+📰 US F-16 Crashes Near Strait of Hormuz; Possible Missile Strike Under Investigation
+Source: The Media Line
 
-▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
-▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
-▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
-▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
-▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Strait of Hormuz tension → Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
 
-https://news.google.com/rss/articles/CBMilgFBVV95cUxOVjBBSVlNX1lMZlFOdGppbUNCRnJ5NDZiZ2RTbzVheHFDNlhGTmcxQTZZZ1N3T3FGb1p1Sk1HbXMzd0ZsUi1FRGppeUJQdmljaUdrWWl3cWZvT0FSNDFWbkhoQ3Z3Z0dhbzMyX25PVkhlZWtNSzFhV3NkUVpDbklFdlZTSktRTDB3OXprOVJIMlBqQTBfV2c?oc=5
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZTNBWnRnYTYtWGRJZmtpTmU5bDBybzMtangzQUdmSTd1NFI0cnhoLXJ0blNqelhMb0gyZE9tVm5Md1BNb3VPX3BrUEg1QXhxM1hta0hJaVhqaDZwX3dBcTNzSkJZYkkyZmZLSUxqMGpaOTdmazlHT1BrZ200eURQODFpcDhVWUZscXF4S2x1UzNTMi05aUNhQ2VEQl9KdTkxYVBJeWdhUE95dlpQOVVWc3htVTVSSVNr?oc=5
 
 Research & education only. Not investment advice.
 
