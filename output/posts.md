@@ -1,4 +1,4 @@
-# Ripple posts — 2026-12-06 02:21 UTC
+# Ripple posts — 2026-12-06 11:53 UTC
 
 ## Occidental Reports Lower Realized Oil Prices Even as Iran Conflict Drives Up Crude Rates
 
@@ -31,6 +31,42 @@ Source: EnergyNow.com
 ▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
 
 https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSldXVDc2dnVvdDI1eE8yTHFRdGRISTRFZHpOaGVlMVBjRy1nbWVzWEsteWxoNmtmSHliMVJfRHk5RFRWT0NHOEp2V01nNWJ3Z0dCWjUzMXZoOUpFWjhUZHV4amJ0dVhHMjZSQ1dnUkExX0tuT0lQd0xwU2wydnlrS1NXYWFGV0xvaFJNUFd2dXl4MjhtRlFXbVljc2NJNE5xZ2xyeVZ4S1NtRmpSay01WU85Vm53VjJTTk4w?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## Today's fuel prices (December 6): A week of mixed increases and decreases in world oil prices.
+
+### Post
+
+🌊 The news: Today's fuel prices (December 6): A week of mixed increases and decreases in world oil prices.
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Today's fuel prices (December 6): A week of mixed increases and decreases in world oil prices.
+Source: Vietnam.vn
+
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMinwFBVV95cUxNbWttSW00MDJfVXhQY1lwVGlYYzdsX1J6ZkdLV3FzenBMeWNNQjVFMlh3ZUE3MXB4OXNPTEhNV2QwT0U4X0EwVUFUbWk2WVNjem9Iai1yYThJR2IwbXJ6ejRvWGpWNlg2aWlhUkFKZ0lBcS1PcmV2SkZENlN6czBFWXdxenRpZ3l1S0pwaDA2cHIxclkxMHA0YTJubnRrMHM?oc=5
 
 Research & education only. Not investment advice.
 
@@ -180,42 +216,6 @@ Research & education only. Not investment advice.
 
 ---
 
-## Today's fuel prices (December 6): A week of mixed increases and decreases in world oil prices.
-
-### Post
-
-🌊 The news: Today's fuel prices (December 6): A week of mixed increases and decreases in world oil prices.
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Today's fuel prices (December 6): A week of mixed increases and decreases in world oil prices.
-Source: Vietnam.vn
-
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMinwFBVV95cUxNbWttSW00MDJfVXhQY1lwVGlYYzdsX1J6ZkdLV3FzenBMeWNNQjVFMlh3ZUE3MXB4OXNPTEhNV2QwT0U4X0EwVUFUbWk2WVNjem9Iai1yYThJR2IwbXJ6ejRvWGpWNlg2aWlhUkFKZ0lBcS1PcmV2SkZENlN6czBFWXdxenRpZ3l1S0pwaDA2cHIxclkxMHA0YTJubnRrMHM?oc=5
-
-Research & education only. Not investment advice.
-
----
-
 ## Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks - OIR 041226
 
 ### Post
@@ -252,6 +252,42 @@ Research & education only. Not investment advice.
 
 ---
 
+## Global Oil Prices Drop Today: Brent at US$91.63 and WTI at US$83.15 per Barrel, Will Fuel Prices Follow?
+
+### Post
+
+🌊 The news: Global Oil Prices Drop Today: Brent at US$91.63 and WTI at US$83.15 per Barrel, Will Fuel Prices Follow?
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Global Oil Prices Drop Today: Brent at US$91.63 and WTI at US$83.15 per Barrel, Will Fuel Prices Follow?
+Source: Aktualita.co
+
+▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
+▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
+▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
+▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
+▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMibEFVX3lxTFBpWEV3T0JJZ2RWU2tRVkxEU29OMW9KSmVURmJ0TGxlYm1HMThEbUN3X2E0WVIxVzZiQlAwTGJmVV9vakhIaGdDRnVWODNTYnJjeGRqQmdZZ1p1cFFSY0tfdy1zVVBRUGNBT1I4MQ?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
 ## Iran claims five oil tankers explode, catch fire in Strait of Hormuz during crude transfers
 
 ### Post
@@ -283,43 +319,6 @@ Source: The Times of India
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
 https://news.google.com/rss/articles/CBMi_wFBVV95cUxQZ28yaDBXNFJxOE16aFMyVGZsRTNaR041ZC1vcm9LcnAybWFEdmJRUi04NmNocmZFMmlVOXpsQXJ4UzdmYjlRSHZBdE4xQUVOMENwQVlfaVRBSHBKRmt6UWdDVW9QaEtIejFsdUVlbWNLd2ZWRUQyNjczRlRWWmU3T2dUelI1YTBsUzJrdmsxTGZIcWtOVjNWZUJybzFjY2ttMFRic1lscy1uTTE3WFJsMTZKVFl3dS0wSkdKVFktS1oxTkc2cHlaOVc4WU01Rm15OW1jSWxNS1d0TWQ1N3FuS19qV2M4bV9jQTI5SVg3YXd5NjVPUmtCM3BhWm5tX1nSAYQCQVVfeXFMTVVyWnc2RXlBNXBfVGJCOW9DR1VBMkpCdVJNRjNyOHhyajNrYlNWbFdOLW9yYkhHVzMxVTJyWXkyZHB2QzZsRWxmN2t4Wk9IdmRsQkVKM0NNVm9GTXhocVZMNWJ3OWhWYkhWU1Z5OW9GSTdsN18wOXFNLXdTeEtSRWR1eHVfOVZCSzR4Q3RCaTZtM2czd0p6OVo1Y293XzFHYzhvaU8xQTVQeGZoSThadUJTd2tYVnZSMUw4TWNYRHBFM3RnZW5lQVpCa2FubmNzUUM4LWNncV9VbHFxbHNlTmw2bVFMdnFPYms5bUIxc1EwaWt3aWNQdkxQeGgwRVFKbFROckg?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## World news today: US F-16 lost near Hormuz, Pakistan mine attack
-
-### Post
-
-🌊 The news: World news today: US F-16 lost near Hormuz, Pakistan mine attack
-
-The hidden link nobody's talking about:
-Strait of Hormuz tension → Crude oil price → Indian rupee strength → TCS
-
-• About a fifth of the world's oil passes through the Strait of Hormuz.
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 World news today: US F-16 lost near Hormuz, Pakistan mine attack
-Source: DNE Africa
-
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Strait of Hormuz tension → Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-
-https://news.google.com/rss/articles/CBMib0FVX3lxTFBBNkN4Nmw4alpaVnpFYklhem1iUWVZenlSLTdIMS14NWY5RkNkYk9GOVg2eV9xdkdublJtV3lwVEozQUVIOTRPenVrZUdlM0FiUUZOcHVsblprdmU0SmM0c250SzBxLWVDYk11dnFMdw?oc=5
 
 Research & education only. Not investment advice.
 
