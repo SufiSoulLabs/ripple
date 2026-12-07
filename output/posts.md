@@ -1,4 +1,76 @@
-# Ripple posts — 2026-12-07 09:49 UTC
+# Ripple posts — 2026-12-07 13:23 UTC
+
+## Crude Climbs as Tanker Strikes Renew Supply Fears
+
+### Post
+
+🌊 The news: Crude Climbs as Tanker Strikes Renew Supply Fears
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Crude Climbs as Tanker Strikes Renew Supply Fears
+Source: TradingPedia
+
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMilAFBVV95cUxOT3lTM21KLXA0R2FsRHRxZVZDVFB0Z3ZkX2JvYzlQT0pEbVRCNDVNamlyS2g4YkNpdzNwRHpILXk0dkRKNXhHdkFwaHU1b1NUd25vQXJzSWl5NjU1SnpuN290dTRHaHczQW9lOGpzNGxLMEpoZktiTGNBdTdpbXozbjlPazJzenV1Q1ZoOVhsZmlwVGZ6?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## Annual inflation slows to 2% thanks to fall in oil prices
+
+### Post
+
+🌊 The news: Annual inflation slows to 2% thanks to fall in oil prices
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Annual inflation slows to 2% thanks to fall in oil prices
+Source: Luxembourg Times
+
+▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
+▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
+▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
+▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
+▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMiqgFBVV95cUxPc2JTMzVNOXM3Z09PWFdLMlFpRERlOEt1aVkycjRYZEQ4RFJ1cDFVeG85bVRqdEVZMktRaGRoejFOV0oyOXlMbkI3VEYxWm5kMXg1UWQ0UnNkN010MFEzWG1hWVpDa3dVSFh4SUU0cFJiQVY1a2J0R2FydjQyNnF3X2I4cVp5Vk5VQ3BaZmRrOURGcmVIYmVCclVHSXEtNU96OVM1blhnbUZvdw?oc=5
+
+Research & education only. Not investment advice.
+
+---
 
 ## Saudi Arabia cuts Asia oil prices for a third month: how its official pricing works
 
@@ -31,42 +103,6 @@ Source: investingLive
 ▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
 
 https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc2RfNjRaOHVmXzNrU1VaNmlob0Jpdk9oSEI5bmIwYnBxRTBuSHlaaG9ZajFKLUhQd3JtdlE4VGZLZnJ6VDZPT3J2Q3hHNXBMaTFpdEF2LU9KYUdtZnhhR0dUdWpBalpyeDl4aE5lZkFiTUNYOXdFd0hjQmZ3UDViTTFXRjAwRThRMm8tcWQtRk1WY3JDQm9VWWFCN1o2eWg5b0VsQVhpdjJlMDBvQ0s2X0Y1dXBNN2pWeUpr?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Oil Prices Fall as Weak US Jobs Data Pressure Demand
-
-### Post
-
-🌊 The news: Oil Prices Fall as Weak US Jobs Data Pressure Demand
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Oil Prices Fall as Weak US Jobs Data Pressure Demand
-Source: grafa.com
-
-▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
-▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
-▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
-▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
-▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdjZ0Z0ZvXzE1TE5iQkxrV19lU1NLZ0RFek0zOE1FREF3RWlISklQN1k1Z0VkVkxjM0U0ZDMxT256N1d6aHgxckRhMmhoNFpBU21wOGtZTWltZ0s1cFF0ajRtOTZEMkgtc0YxOW1pTE0xdm9Zby14SFZQZDZ3cTNIQjZtVVpaUDFZbGpkVFJGS1RpcmFMVXVnMlB4enFSV1NOMXRxZjRxZWF6ZVBZWTVRUDhfQTN2R2VDVkRMRkNnQy1ZOTVqMFoyS3phODZ5SGhEdThsSzJ0ZUIzaHNQS0syRFBBY2RBUEN1Vlh3cTZpQQ?oc=5
 
 Research & education only. Not investment advice.
 
@@ -252,42 +288,6 @@ Research & education only. Not investment advice.
 
 ---
 
-## Oil Futures: Crude higher after fresh wave of tanker strikes
-
-### Post
-
-🌊 The news: Oil Futures: Crude higher after fresh wave of tanker strikes
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Oil Futures: Crude higher after fresh wave of tanker strikes
-Source: Quantum Commodity Intelligence
-
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMipAFBVV95cUxPNTlZZW5faF83R1NPb1NkUUZNVWtrOGc4bngtMTg4c2Y0bmk1aUUtd3A1aHJQeERub0RjYzVsRmdVVGdLWTFTWUtERVZid3BNR01jUnRiZkpuVVBnQjJBNXE2aDk1SnRjWkhFRWRUajlQOUR5Rk1CWlVIZmY3QzZDLTdCRmp6aHpzYW9LVlVuYTY0clJxbTNYcjQ1QkJXNDFVdnRxRA?oc=5
-
-Research & education only. Not investment advice.
-
----
-
 ## Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks - OIR 041226
 
 ### Post
@@ -324,11 +324,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Crude Oil Price Forecast: Could Geopolitical Tensions Trigger a New Bullish Trend?
+## Dubai Crude Returns to Backwardation Above $90
 
 ### Post
 
-🌊 The news: Crude Oil Price Forecast: Could Geopolitical Tensions Trigger a New Bullish Trend?
+🌊 The news: Dubai Crude Returns to Backwardation Above $90
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -345,8 +345,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Crude Oil Price Forecast: Could Geopolitical Tensions Trigger a New Bullish Trend?
-Source: Investing.com
+📰 Dubai Crude Returns to Backwardation Above $90
+Source: Wisevoter
 
 ◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
 ◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
@@ -354,7 +354,7 @@ Source: Investing.com
 ◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMiwwFBVV95cUxQdW5OWVIxUnZ2QVFZWHg2allqWFZMZU04RTRETi0zV1dzMmtxR25rR1RiekVIdUIwNkxDTHBSZnplSWpmSXZDQjloTm04cE1KZ3FLd01QZ2s5UVBVa29VOHBsT1ZXQVZBWEROZ2J6VGxJRkxVQzlnRjJGUW1EcjIxU0FPN3MtZjVLZFRoNkdETUVHdjJLbkYxbE0yd29fSktvRUh2YVNiOFdqMnZaMEZmOHl1eWFHQ3poZGFnUElBTGRTR0k?oc=5
+https://news.google.com/rss/articles/CBMijAFBVV95cUxPNVpMR1M0S19LQnBhYkU4cmQzN0QyVFpNRXAxSXpuUkYyS0ZSdEpTMWpEZlNJU0taVW1TMHM2T25RbEttelpCeTZobnVDeXlIOEZtVjZ4Y19jeDBZOFVLb0lsSjZnNWExb09ma19yNVJhUVFzRW1ZVzd5Uk5adFl4Umc0ZDQ5dXdfQmJVeg?oc=5
 
 Research & education only. Not investment advice.
 
