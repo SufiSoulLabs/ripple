@@ -1,11 +1,11 @@
 {
- "us_session": "2026-12-04",
- "accenture_pct": 2.78,
- "sp500_pct": -1.47,
- "excess_pct": 4.25,
+ "us_session": "2026-12-07",
+ "accenture_pct": -3.38,
+ "sp500_pct": -1.02,
+ "excess_pct": -2.36,
  "threshold_pct": 1.5,
- "action": "LONG",
- "strong": false,
+ "action": "SHORT",
+ "strong": true,
  "basket": [
   "TCS",
   "Infosys",
@@ -13,7 +13,7 @@
   "HCLTech",
   "Tech Mahindra"
  ],
- "explanation": "Accenture moved +4.25% beyond the S&P 500 (Accenture +2.78%, S&P -1.47%). Rule: buy the Indian IT basket at the 9:15 open, exit by the close.",
- "generated": "2026-12-07T09:52:12.542203+00:00",
+ "explanation": "Accenture moved -2.36% beyond the S&P 500 (Accenture -3.38%, S&P -1.02%). Rule: short (intraday) the Indian IT basket at the 9:15 open, exit by the close.",
+ "generated": "2026-12-08T11:52:49.482444+00:00",
  "disclaimer": "Based on past prices; edges fade. Paper-trade first. Not investment advice."
 }
