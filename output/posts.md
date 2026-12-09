@@ -1,10 +1,10 @@
-# Ripple posts — 2026-12-09 05:44 UTC
+# Ripple posts — 2026-12-09 12:45 UTC
 
-## Crude falls below $90, petrol prices remain high
+## Oil Prices Drop 4% after Qatar, Bessent Raise Hopes of a US-Iran Deal
 
 ### Post
 
-🌊 The news: Crude falls below $90, petrol prices remain high
+🌊 The news: Oil Prices Drop 4% after Qatar, Bessent Raise Hopes of a US-Iran Deal
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -21,8 +21,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Crude falls below $90, petrol prices remain high
-Source: Punch Newspapers
+📰 Oil Prices Drop 4% after Qatar, Bessent Raise Hopes of a US-Iran Deal
+Source: EnergyNow.com
 
 ▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
 ▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
@@ -30,7 +30,7 @@ Source: Punch Newspapers
 ▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
 ▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMidkFVX3lxTE9HdDg5cW1oZ2hZZWFyQzZiQ2RVSjF0ZEpJdDNWeFZEdms1VTlHNnBadGtMNm9fVFREdExYNlZxdktOOU1NcElOR3h3TFhYVkI0UEVvT080N2FwOThtNjhiYkxBSXREUTdJLUF1UjZYM0RKV3JmcWc?oc=5
+https://news.google.com/rss/articles/CBMilwFBVV95cUxPRjZicmtPeG9nUzk1bG9iLVhUS2ppUllzcGhEVDdGWUV5UkZtWUEwUUQyYmttTl81SFNxa3BOM09KaFpIU1VkcG84N0NhUW5oOTFNSkdHUHhka0drVDl6czUzdjRMd3F0djJhRWNNS3F2UEtrUDJNc3I2Z0dzWC1MS2g0Vk1kS0xoc2pQTHVQZ1pUTUl0dWw4?oc=5
 
 Research & education only. Not investment advice.
 
@@ -252,42 +252,6 @@ Research & education only. Not investment advice.
 
 ---
 
-## WTI Crude Oil futures hold support as Saudi Aramco cuts prices.
-
-### Post
-
-🌊 The news: WTI Crude Oil futures hold support as Saudi Aramco cuts prices.
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ◆, BPCL ◆, HPCL ◆, ONGC ◆
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 WTI Crude Oil futures hold support as Saudi Aramco cuts prices.
-Source: CME Group
-
-◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
-◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
-◆ HPCL (NSE:HINDPETRO) [IN] — exposed, via Crude oil price
-◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
-◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
-
-https://news.google.com/rss/articles/CBMiywFBVV95cUxOa2FzZmRfbGk0ckdTMEQxSjl3X1RqRXFnNGNRTThMQUZZSTZOUFk5Ui1ZY3J2WVFyd2swWjFHdTBqVU1hOXBrR1QyWDFkY0pPSjlvbnVUNjJ3cks5N2g2WmNrQUFMb2JIWW1oY2xpdUNtZzk4ZmhOOHhLTzJsMGQ1QmVPSmpxbDdiNXJRd1hwSWotdjRHNzU2LTUwR0ZMLTNkS0dsM2xQN2VYUm8xV1VMcUZqTi0zcGplOWRFWnByb1dvZ0o5UEZaNjRtVQ?oc=5
-
-Research & education only. Not investment advice.
-
----
-
 ## Crude oil prices edge higher on reports of continued attacks on vessels, energy infra
 
 ### Post
@@ -324,11 +288,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Global Oil Prices Fall as US Crude Inventories Rise
+## Oil prices ease on US crude, fuel inventory rise
 
 ### Post
 
-🌊 The news: Global Oil Prices Fall as US Crude Inventories Rise
+🌊 The news: Oil prices ease on US crude, fuel inventory rise
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -345,8 +309,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Global Oil Prices Fall as US Crude Inventories Rise
-Source: 8AM Media
+📰 Oil prices ease on US crude, fuel inventory rise
+Source: Reuters
 
 ▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
 ▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
@@ -354,7 +318,43 @@ Source: 8AM Media
 ▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
 ▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMie0FVX3lxTE1Dcy1qU21tbF9RQmtrMDVpQ2tnUmFiallfWUoydGlSUXZyTDYwQTFTQlZydVlPTTZsa3MtU1NXMlZWUXFDY2RSQ1NDeWt5VXN3ejlZWGtEOWxDWWFpMjB0VllNWTFEYjZJYXk0bWpzQXV4Z0NQbEFfdnFUcw?oc=5
+https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank
+
+### Post
+
+🌊 The news: RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ◆, BPCL ◆, HPCL ◆, ONGC ◆
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank
+Source: EnergyNow.com
+
+◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
+◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
+◆ HPCL (NSE:HINDPETRO) [IN] — exposed, via Crude oil price
+◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
+◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
+
+https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5
 
 Research & education only. Not investment advice.
 

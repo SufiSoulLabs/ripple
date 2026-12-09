@@ -1,244 +1,106 @@
 {
  "overall": {
   "1": {
-   "n": 5998,
-   "hit_rate": 0.531,
-   "avg_edge_pct": 0.25,
+   "n": 6301,
+   "hit_rate": 0.53,
+   "avg_edge_pct": 0.24,
    "enough_data": true
   },
   "3": {
-   "n": 5162,
-   "hit_rate": 0.552,
-   "avg_edge_pct": 0.73,
+   "n": 5715,
+   "hit_rate": 0.544,
+   "avg_edge_pct": 0.67,
    "enough_data": true
   },
   "7": {
-   "n": 4195,
-   "hit_rate": 0.599,
-   "avg_edge_pct": 0.98,
+   "n": 4377,
+   "hit_rate": 0.597,
+   "avg_edge_pct": 0.97,
    "enough_data": true
   }
  },
  "by_effect": {
   "tailwind": {
    "1": {
-    "n": 2705,
-    "hit_rate": 0.583,
-    "avg_edge_pct": 0.84,
+    "n": 2870,
+    "hit_rate": 0.584,
+    "avg_edge_pct": 0.81,
     "enough_data": true
    },
    "3": {
-    "n": 2323,
-    "hit_rate": 0.52,
-    "avg_edge_pct": 1.56,
+    "n": 2582,
+    "hit_rate": 0.55,
+    "avg_edge_pct": 1.7,
     "enough_data": true
    },
    "7": {
-    "n": 1802,
-    "hit_rate": 0.527,
-    "avg_edge_pct": 1.07,
+    "n": 1899,
+    "hit_rate": 0.537,
+    "avg_edge_pct": 1.19,
     "enough_data": true
    }
   },
   "headwind": {
    "1": {
-    "n": 3293,
-    "hit_rate": 0.489,
+    "n": 3431,
+    "hit_rate": 0.485,
     "avg_edge_pct": -0.24,
     "enough_data": true
    },
    "3": {
-    "n": 2839,
-    "hit_rate": 0.577,
-    "avg_edge_pct": 0.06,
+    "n": 3133,
+    "hit_rate": 0.539,
+    "avg_edge_pct": -0.18,
     "enough_data": true
    },
    "7": {
-    "n": 2393,
-    "hit_rate": 0.654,
-    "avg_edge_pct": 0.92,
+    "n": 2478,
+    "hit_rate": 0.643,
+    "avg_edge_pct": 0.8,
     "enough_data": true
    }
   }
  },
  "cross_market": {
   "1": {
-   "n": 4907,
-   "hit_rate": 0.551,
-   "avg_edge_pct": 0.37,
+   "n": 5141,
+   "hit_rate": 0.55,
+   "avg_edge_pct": 0.36,
    "enough_data": true
   },
   "3": {
-   "n": 4263,
-   "hit_rate": 0.571,
-   "avg_edge_pct": 0.99,
+   "n": 4701,
+   "hit_rate": 0.566,
+   "avg_edge_pct": 0.94,
    "enough_data": true
   },
   "7": {
-   "n": 3541,
-   "hit_rate": 0.632,
-   "avg_edge_pct": 1.3,
+   "n": 3651,
+   "hit_rate": 0.633,
+   "avg_edge_pct": 1.33,
    "enough_data": true
   }
  },
  "by_link": [
   {
-   "link": "Strait of Hormuz tension → Crude oil price → Indian Oil",
-   "stats": {
-    "1": {
-     "n": 199,
-     "hit_rate": 0.854,
-     "avg_edge_pct": 1.35,
-     "enough_data": true
-    },
-    "3": {
-     "n": 189,
-     "hit_rate": 0.878,
-     "avg_edge_pct": 3.29,
-     "enough_data": true
-    },
-    "7": {
-     "n": 179,
-     "hit_rate": 0.894,
-     "avg_edge_pct": 4.51,
-     "enough_data": true
-    }
-   }
-  },
-  {
-   "link": "Strait of Hormuz tension → Crude oil price → BPCL",
-   "stats": {
-    "1": {
-     "n": 199,
-     "hit_rate": 0.854,
-     "avg_edge_pct": 0.73,
-     "enough_data": true
-    },
-    "3": {
-     "n": 189,
-     "hit_rate": 0.878,
-     "avg_edge_pct": 1.83,
-     "enough_data": true
-    },
-    "7": {
-     "n": 179,
-     "hit_rate": 0.905,
-     "avg_edge_pct": 5.51,
-     "enough_data": true
-    }
-   }
-  },
-  {
-   "link": "Strait of Hormuz tension → Crude oil price → HPCL",
-   "stats": {
-    "1": {
-     "n": 199,
-     "hit_rate": 0.854,
-     "avg_edge_pct": 0.79,
-     "enough_data": true
-    },
-    "3": {
-     "n": 189,
-     "hit_rate": 0.884,
-     "avg_edge_pct": 2.3,
-     "enough_data": true
-    },
-    "7": {
-     "n": 179,
-     "hit_rate": 0.905,
-     "avg_edge_pct": 4.58,
-     "enough_data": true
-    }
-   }
-  },
-  {
-   "link": "Strait of Hormuz tension → Crude oil price → ONGC",
-   "stats": {
-    "1": {
-     "n": 199,
-     "hit_rate": 0.854,
-     "avg_edge_pct": 1.04,
-     "enough_data": true
-    },
-    "3": {
-     "n": 189,
-     "hit_rate": 0.116,
-     "avg_edge_pct": -0.45,
-     "enough_data": true
-    },
-    "7": {
-     "n": 179,
-     "hit_rate": 0.112,
-     "avg_edge_pct": -0.46,
-     "enough_data": true
-    }
-   }
-  },
-  {
-   "link": "Strait of Hormuz tension → Crude oil price → IndiGo (InterGlobe Aviation)",
-   "stats": {
-    "1": {
-     "n": 199,
-     "hit_rate": 0.146,
-     "avg_edge_pct": -0.42,
-     "enough_data": true
-    },
-    "3": {
-     "n": 189,
-     "hit_rate": 0.132,
-     "avg_edge_pct": -0.22,
-     "enough_data": true
-    },
-    "7": {
-     "n": 179,
-     "hit_rate": 0.905,
-     "avg_edge_pct": 1.3,
-     "enough_data": true
-    }
-   }
-  },
-  {
-   "link": "Strait of Hormuz tension → Crude oil price → Asian Paints",
-   "stats": {
-    "1": {
-     "n": 199,
-     "hit_rate": 0.156,
-     "avg_edge_pct": -0.45,
-     "enough_data": true
-    },
-    "3": {
-     "n": 189,
-     "hit_rate": 0.873,
-     "avg_edge_pct": 2.12,
-     "enough_data": true
-    },
-    "7": {
-     "n": 179,
-     "hit_rate": 0.894,
-     "avg_edge_pct": 0.65,
-     "enough_data": true
-    }
-   }
-  },
-  {
    "link": "Crude oil price → ONGC",
    "stats": {
     "1": {
-     "n": 198,
-     "hit_rate": 0.545,
-     "avg_edge_pct": 0.05,
+     "n": 213,
+     "hit_rate": 0.563,
+     "avg_edge_pct": 0.11,
      "enough_data": true
     },
     "3": {
-     "n": 166,
-     "hit_rate": 0.53,
-     "avg_edge_pct": -0.01,
+     "n": 184,
+     "hit_rate": 0.522,
+     "avg_edge_pct": -0.02,
      "enough_data": true
     },
     "7": {
-     "n": 136,
+     "n": 138,
      "hit_rate": 0.529,
-     "avg_edge_pct": 0.11,
+     "avg_edge_pct": 0.1,
      "enough_data": true
     }
    }
@@ -247,20 +109,20 @@
    "link": "Crude oil price → IndiGo (InterGlobe Aviation)",
    "stats": {
     "1": {
-     "n": 194,
-     "hit_rate": 0.521,
-     "avg_edge_pct": 0.1,
+     "n": 209,
+     "hit_rate": 0.502,
+     "avg_edge_pct": 0.09,
      "enough_data": true
     },
     "3": {
-     "n": 163,
-     "hit_rate": 0.491,
-     "avg_edge_pct": 0.15,
+     "n": 181,
+     "hit_rate": 0.486,
+     "avg_edge_pct": 0.13,
      "enough_data": true
     },
     "7": {
-     "n": 135,
-     "hit_rate": 0.585,
+     "n": 137,
+     "hit_rate": 0.584,
      "avg_edge_pct": 0.24,
      "enough_data": true
     }
@@ -270,21 +132,159 @@
    "link": "Crude oil price → Asian Paints",
    "stats": {
     "1": {
-     "n": 194,
-     "hit_rate": 0.505,
-     "avg_edge_pct": 0.15,
+     "n": 209,
+     "hit_rate": 0.488,
+     "avg_edge_pct": 0.11,
      "enough_data": true
     },
     "3": {
-     "n": 164,
-     "hit_rate": 0.457,
-     "avg_edge_pct": -0.0,
+     "n": 182,
+     "hit_rate": 0.467,
+     "avg_edge_pct": 0.01,
      "enough_data": true
     },
     "7": {
-     "n": 135,
-     "hit_rate": 0.444,
+     "n": 137,
+     "hit_rate": 0.445,
      "avg_edge_pct": -0.11,
+     "enough_data": true
+    }
+   }
+  },
+  {
+   "link": "Strait of Hormuz tension → Crude oil price → Indian Oil",
+   "stats": {
+    "1": {
+     "n": 203,
+     "hit_rate": 0.847,
+     "avg_edge_pct": 1.33,
+     "enough_data": true
+    },
+    "3": {
+     "n": 197,
+     "hit_rate": 0.858,
+     "avg_edge_pct": 3.14,
+     "enough_data": true
+    },
+    "7": {
+     "n": 180,
+     "hit_rate": 0.889,
+     "avg_edge_pct": 4.46,
+     "enough_data": true
+    }
+   }
+  },
+  {
+   "link": "Strait of Hormuz tension → Crude oil price → BPCL",
+   "stats": {
+    "1": {
+     "n": 203,
+     "hit_rate": 0.847,
+     "avg_edge_pct": 0.72,
+     "enough_data": true
+    },
+    "3": {
+     "n": 197,
+     "hit_rate": 0.858,
+     "avg_edge_pct": 1.75,
+     "enough_data": true
+    },
+    "7": {
+     "n": 180,
+     "hit_rate": 0.906,
+     "avg_edge_pct": 5.51,
+     "enough_data": true
+    }
+   }
+  },
+  {
+   "link": "Strait of Hormuz tension → Crude oil price → HPCL",
+   "stats": {
+    "1": {
+     "n": 203,
+     "hit_rate": 0.847,
+     "avg_edge_pct": 0.77,
+     "enough_data": true
+    },
+    "3": {
+     "n": 197,
+     "hit_rate": 0.863,
+     "avg_edge_pct": 2.19,
+     "enough_data": true
+    },
+    "7": {
+     "n": 180,
+     "hit_rate": 0.9,
+     "avg_edge_pct": 4.54,
+     "enough_data": true
+    }
+   }
+  },
+  {
+   "link": "Strait of Hormuz tension → Crude oil price → ONGC",
+   "stats": {
+    "1": {
+     "n": 203,
+     "hit_rate": 0.847,
+     "avg_edge_pct": 1.02,
+     "enough_data": true
+    },
+    "3": {
+     "n": 197,
+     "hit_rate": 0.127,
+     "avg_edge_pct": -0.45,
+     "enough_data": true
+    },
+    "7": {
+     "n": 180,
+     "hit_rate": 0.111,
+     "avg_edge_pct": -0.46,
+     "enough_data": true
+    }
+   }
+  },
+  {
+   "link": "Strait of Hormuz tension → Crude oil price → IndiGo (InterGlobe Aviation)",
+   "stats": {
+    "1": {
+     "n": 203,
+     "hit_rate": 0.153,
+     "avg_edge_pct": -0.41,
+     "enough_data": true
+    },
+    "3": {
+     "n": 197,
+     "hit_rate": 0.142,
+     "avg_edge_pct": -0.22,
+     "enough_data": true
+    },
+    "7": {
+     "n": 180,
+     "hit_rate": 0.9,
+     "avg_edge_pct": 1.28,
+     "enough_data": true
+    }
+   }
+  },
+  {
+   "link": "Strait of Hormuz tension → Crude oil price → Asian Paints",
+   "stats": {
+    "1": {
+     "n": 203,
+     "hit_rate": 0.163,
+     "avg_edge_pct": -0.44,
+     "enough_data": true
+    },
+    "3": {
+     "n": 197,
+     "hit_rate": 0.863,
+     "avg_edge_pct": 2.04,
+     "enough_data": true
+    },
+    "7": {
+     "n": 180,
+     "hit_rate": 0.889,
+     "avg_edge_pct": 0.63,
      "enough_data": true
     }
    }
@@ -293,15 +293,15 @@
    "link": "Strait of Hormuz tension → Crude oil price → Indian rupee strength → TCS",
    "stats": {
     "1": {
-     "n": 189,
-     "hit_rate": 0.884,
-     "avg_edge_pct": 3.99,
+     "n": 192,
+     "hit_rate": 0.875,
+     "avg_edge_pct": 3.92,
      "enough_data": true
     },
     "3": {
-     "n": 181,
-     "hit_rate": 0.89,
-     "avg_edge_pct": 8.4,
+     "n": 188,
+     "hit_rate": 0.878,
+     "avg_edge_pct": 8.11,
      "enough_data": true
     },
     "7": {
@@ -313,24 +313,47 @@
    }
   },
   {
-   "link": "Crude oil price → BPCL",
+   "link": "Crude oil price → Indian Oil",
    "stats": {
     "1": {
-     "n": 167,
-     "hit_rate": 0.551,
+     "n": 177,
+     "hit_rate": 0.548,
      "avg_edge_pct": 0.16,
      "enough_data": true
     },
     "3": {
-     "n": 140,
-     "hit_rate": 0.593,
-     "avg_edge_pct": 0.22,
+     "n": 157,
+     "hit_rate": 0.529,
+     "avg_edge_pct": 0.15,
      "enough_data": true
     },
     "7": {
-     "n": 117,
-     "hit_rate": 0.547,
-     "avg_edge_pct": 0.47,
+     "n": 119,
+     "hit_rate": 0.496,
+     "avg_edge_pct": 0.09,
+     "enough_data": true
+    }
+   }
+  },
+  {
+   "link": "Crude oil price → BPCL",
+   "stats": {
+    "1": {
+     "n": 177,
+     "hit_rate": 0.537,
+     "avg_edge_pct": 0.14,
+     "enough_data": true
+    },
+    "3": {
+     "n": 157,
+     "hit_rate": 0.58,
+     "avg_edge_pct": 0.19,
+     "enough_data": true
+    },
+    "7": {
+     "n": 118,
+     "hit_rate": 0.542,
+     "avg_edge_pct": 0.44,
      "enough_data": true
     }
    }
@@ -339,44 +362,21 @@
    "link": "Crude oil price → HPCL",
    "stats": {
     "1": {
-     "n": 167,
-     "hit_rate": 0.527,
-     "avg_edge_pct": 0.11,
+     "n": 177,
+     "hit_rate": 0.542,
+     "avg_edge_pct": 0.13,
      "enough_data": true
     },
     "3": {
-     "n": 140,
-     "hit_rate": 0.536,
-     "avg_edge_pct": 0.08,
+     "n": 157,
+     "hit_rate": 0.529,
+     "avg_edge_pct": 0.06,
      "enough_data": true
     },
     "7": {
-     "n": 119,
-     "hit_rate": 0.546,
-     "avg_edge_pct": 0.14,
-     "enough_data": true
-    }
-   }
-  },
-  {
-   "link": "Crude oil price → Indian Oil",
-   "stats": {
-    "1": {
-     "n": 166,
-     "hit_rate": 0.53,
-     "avg_edge_pct": 0.14,
-     "enough_data": true
-    },
-    "3": {
-     "n": 140,
-     "hit_rate": 0.536,
-     "avg_edge_pct": 0.18,
-     "enough_data": true
-    },
-    "7": {
-     "n": 118,
-     "hit_rate": 0.492,
-     "avg_edge_pct": 0.05,
+     "n": 120,
+     "hit_rate": 0.55,
+     "avg_edge_pct": 0.15,
      "enough_data": true
     }
    }
@@ -385,21 +385,21 @@
    "link": "US interest rates (Fed) → US dollar strength → Indian rupee strength → TCS",
    "stats": {
     "1": {
-     "n": 154,
-     "hit_rate": 0.565,
-     "avg_edge_pct": 0.92,
+     "n": 158,
+     "hit_rate": 0.57,
+     "avg_edge_pct": 0.91,
      "enough_data": true
     },
     "3": {
-     "n": 126,
-     "hit_rate": 0.603,
-     "avg_edge_pct": 2.3,
+     "n": 146,
+     "hit_rate": 0.623,
+     "avg_edge_pct": 2.31,
      "enough_data": true
     },
     "7": {
-     "n": 100,
-     "hit_rate": 0.77,
-     "avg_edge_pct": 2.08,
+     "n": 104,
+     "hit_rate": 0.76,
+     "avg_edge_pct": 2.0,
      "enough_data": true
     }
    }
@@ -408,21 +408,21 @@
    "link": "US interest rates (Fed) → US dollar strength → Indian rupee strength → Infosys",
    "stats": {
     "1": {
-     "n": 154,
-     "hit_rate": 0.649,
+     "n": 158,
+     "hit_rate": 0.652,
      "avg_edge_pct": 0.69,
      "enough_data": true
     },
     "3": {
-     "n": 126,
-     "hit_rate": 0.73,
-     "avg_edge_pct": 2.0,
+     "n": 146,
+     "hit_rate": 0.733,
+     "avg_edge_pct": 2.13,
      "enough_data": true
     },
     "7": {
-     "n": 100,
-     "hit_rate": 0.77,
-     "avg_edge_pct": 2.65,
+     "n": 104,
+     "hit_rate": 0.76,
+     "avg_edge_pct": 2.55,
      "enough_data": true
     }
    }
@@ -431,21 +431,21 @@
    "link": "US interest rates (Fed) → US dollar strength → Indian rupee strength → Wipro",
    "stats": {
     "1": {
-     "n": 154,
-     "hit_rate": 0.5,
+     "n": 158,
+     "hit_rate": 0.506,
      "avg_edge_pct": 0.35,
      "enough_data": true
     },
     "3": {
-     "n": 126,
-     "hit_rate": 0.746,
-     "avg_edge_pct": 1.41,
+     "n": 146,
+     "hit_rate": 0.747,
+     "avg_edge_pct": 1.45,
      "enough_data": true
     },
     "7": {
-     "n": 100,
-     "hit_rate": 0.77,
-     "avg_edge_pct": 1.82,
+     "n": 104,
+     "hit_rate": 0.76,
+     "avg_edge_pct": 1.75,
      "enough_data": true
     }
    }
@@ -454,21 +454,21 @@
    "link": "US interest rates (Fed) → US dollar strength → Indian rupee strength → HCLTech",
    "stats": {
     "1": {
-     "n": 154,
-     "hit_rate": 0.5,
-     "avg_edge_pct": 0.63,
+     "n": 158,
+     "hit_rate": 0.506,
+     "avg_edge_pct": 0.65,
      "enough_data": true
     },
     "3": {
-     "n": 126,
-     "hit_rate": 0.643,
-     "avg_edge_pct": 2.21,
+     "n": 146,
+     "hit_rate": 0.658,
+     "avg_edge_pct": 2.63,
      "enough_data": true
     },
     "7": {
-     "n": 100,
-     "hit_rate": 0.67,
-     "avg_edge_pct": 2.3,
+     "n": 104,
+     "hit_rate": 0.663,
+     "avg_edge_pct": 2.21,
      "enough_data": true
     }
    }
@@ -477,21 +477,21 @@
    "link": "US interest rates (Fed) → US dollar strength → Indian rupee strength → Tech Mahindra",
    "stats": {
     "1": {
-     "n": 153,
-     "hit_rate": 0.588,
-     "avg_edge_pct": 0.98,
+     "n": 157,
+     "hit_rate": 0.592,
+     "avg_edge_pct": 0.96,
      "enough_data": true
     },
     "3": {
-     "n": 125,
-     "hit_rate": 0.6,
-     "avg_edge_pct": 1.56,
+     "n": 145,
+     "hit_rate": 0.621,
+     "avg_edge_pct": 1.64,
      "enough_data": true
     },
     "7": {
-     "n": 99,
-     "hit_rate": 0.677,
-     "avg_edge_pct": 1.8,
+     "n": 103,
+     "hit_rate": 0.67,
+     "avg_edge_pct": 1.73,
      "enough_data": true
     }
    }
@@ -500,15 +500,15 @@
    "link": "Crude oil price → Indian rupee strength → TCS",
    "stats": {
     "1": {
-     "n": 140,
-     "hit_rate": 0.464,
-     "avg_edge_pct": 0.04,
+     "n": 144,
+     "hit_rate": 0.458,
+     "avg_edge_pct": 0.02,
      "enough_data": true
     },
     "3": {
-     "n": 117,
-     "hit_rate": 0.496,
-     "avg_edge_pct": 0.15,
+     "n": 131,
+     "hit_rate": 0.504,
+     "avg_edge_pct": 0.21,
      "enough_data": true
     },
     "7": {
@@ -523,21 +523,21 @@
    "link": "Indian rupee strength → TCS",
    "stats": {
     "1": {
-     "n": 75,
-     "hit_rate": 0.333,
-     "avg_edge_pct": -0.91,
+     "n": 84,
+     "hit_rate": 0.321,
+     "avg_edge_pct": -0.86,
      "enough_data": true
     },
     "3": {
-     "n": 63,
-     "hit_rate": 0.397,
-     "avg_edge_pct": -1.5,
+     "n": 70,
+     "hit_rate": 0.4,
+     "avg_edge_pct": -1.42,
      "enough_data": true
     },
     "7": {
-     "n": 47,
-     "hit_rate": 0.383,
-     "avg_edge_pct": -1.4,
+     "n": 51,
+     "hit_rate": 0.353,
+     "avg_edge_pct": -1.62,
      "enough_data": true
     }
    }
@@ -546,21 +546,21 @@
    "link": "Indian rupee strength → Infosys",
    "stats": {
     "1": {
-     "n": 75,
-     "hit_rate": 0.347,
-     "avg_edge_pct": -0.51,
+     "n": 84,
+     "hit_rate": 0.333,
+     "avg_edge_pct": -0.56,
      "enough_data": true
     },
     "3": {
-     "n": 63,
-     "hit_rate": 0.397,
-     "avg_edge_pct": -1.11,
+     "n": 70,
+     "hit_rate": 0.4,
+     "avg_edge_pct": -1.08,
      "enough_data": true
     },
     "7": {
-     "n": 47,
-     "hit_rate": 0.383,
-     "avg_edge_pct": -1.3,
+     "n": 51,
+     "hit_rate": 0.353,
+     "avg_edge_pct": -1.71,
      "enough_data": true
     }
    }
@@ -569,21 +569,90 @@
    "link": "Nvidia → TSMC",
    "stats": {
     "1": {
-     "n": 67,
-     "hit_rate": 0.537,
-     "avg_edge_pct": 0.05,
+     "n": 72,
+     "hit_rate": 0.542,
+     "avg_edge_pct": 0.07,
      "enough_data": true
     },
     "3": {
-     "n": 54,
-     "hit_rate": 0.444,
-     "avg_edge_pct": -0.34,
+     "n": 58,
+     "hit_rate": 0.448,
+     "avg_edge_pct": -0.32,
      "enough_data": true
     },
     "7": {
-     "n": 38,
-     "hit_rate": 0.474,
-     "avg_edge_pct": -0.45,
+     "n": 45,
+     "hit_rate": 0.467,
+     "avg_edge_pct": -0.47,
+     "enough_data": true
+    }
+   }
+  },
+  {
+   "link": "Indian rupee strength → Wipro",
+   "stats": {
+    "1": {
+     "n": 69,
+     "hit_rate": 0.449,
+     "avg_edge_pct": -0.34,
+     "enough_data": true
+    },
+    "3": {
+     "n": 62,
+     "hit_rate": 0.355,
+     "avg_edge_pct": -0.81,
+     "enough_data": true
+    },
+    "7": {
+     "n": 44,
+     "hit_rate": 0.318,
+     "avg_edge_pct": -1.49,
+     "enough_data": true
+    }
+   }
+  },
+  {
+   "link": "Indian rupee strength → HCLTech",
+   "stats": {
+    "1": {
+     "n": 69,
+     "hit_rate": 0.449,
+     "avg_edge_pct": -0.38,
+     "enough_data": true
+    },
+    "3": {
+     "n": 62,
+     "hit_rate": 0.419,
+     "avg_edge_pct": -1.23,
+     "enough_data": true
+    },
+    "7": {
+     "n": 44,
+     "hit_rate": 0.409,
+     "avg_edge_pct": -1.98,
+     "enough_data": true
+    }
+   }
+  },
+  {
+   "link": "Indian rupee strength → Tech Mahindra",
+   "stats": {
+    "1": {
+     "n": 69,
+     "hit_rate": 0.493,
+     "avg_edge_pct": -0.3,
+     "enough_data": true
+    },
+    "3": {
+     "n": 62,
+     "hit_rate": 0.419,
+     "avg_edge_pct": -0.6,
+     "enough_data": true
+    },
+    "7": {
+     "n": 44,
+     "hit_rate": 0.409,
+     "avg_edge_pct": -0.98,
      "enough_data": true
     }
    }
@@ -592,15 +661,15 @@
    "link": "Red Sea shipping disruption → Global shipping costs → Welspun Living",
    "stats": {
     "1": {
-     "n": 66,
+     "n": 69,
      "hit_rate": 0.348,
-     "avg_edge_pct": -0.63,
+     "avg_edge_pct": -0.62,
      "enough_data": true
     },
     "3": {
-     "n": 58,
+     "n": 64,
      "hit_rate": 0.328,
-     "avg_edge_pct": -1.35,
+     "avg_edge_pct": -1.28,
      "enough_data": true
     },
     "7": {
@@ -612,93 +681,24 @@
    }
   },
   {
-   "link": "Indian rupee strength → Wipro",
-   "stats": {
-    "1": {
-     "n": 64,
-     "hit_rate": 0.453,
-     "avg_edge_pct": -0.35,
-     "enough_data": true
-    },
-    "3": {
-     "n": 55,
-     "hit_rate": 0.345,
-     "avg_edge_pct": -0.85,
-     "enough_data": true
-    },
-    "7": {
-     "n": 40,
-     "hit_rate": 0.35,
-     "avg_edge_pct": -1.02,
-     "enough_data": true
-    }
-   }
-  },
-  {
-   "link": "Indian rupee strength → HCLTech",
-   "stats": {
-    "1": {
-     "n": 64,
-     "hit_rate": 0.453,
-     "avg_edge_pct": -0.36,
-     "enough_data": true
-    },
-    "3": {
-     "n": 55,
-     "hit_rate": 0.418,
-     "avg_edge_pct": -1.19,
-     "enough_data": true
-    },
-    "7": {
-     "n": 40,
-     "hit_rate": 0.45,
-     "avg_edge_pct": -0.92,
-     "enough_data": true
-    }
-   }
-  },
-  {
-   "link": "Indian rupee strength → Tech Mahindra",
-   "stats": {
-    "1": {
-     "n": 64,
-     "hit_rate": 0.5,
-     "avg_edge_pct": -0.32,
-     "enough_data": true
-    },
-    "3": {
-     "n": 55,
-     "hit_rate": 0.418,
-     "avg_edge_pct": -0.6,
-     "enough_data": true
-    },
-    "7": {
-     "n": 40,
-     "hit_rate": 0.45,
-     "avg_edge_pct": -0.88,
-     "enough_data": true
-    }
-   }
-  },
-  {
    "link": "Nvidia → TSMC → Semiconductor supply → Maruti Suzuki",
    "stats": {
     "1": {
-     "n": 62,
-     "hit_rate": 0.419,
-     "avg_edge_pct": -0.14,
+     "n": 68,
+     "hit_rate": 0.412,
+     "avg_edge_pct": -0.15,
      "enough_data": true
     },
     "3": {
-     "n": 51,
-     "hit_rate": 0.431,
-     "avg_edge_pct": -0.19,
+     "n": 59,
+     "hit_rate": 0.475,
+     "avg_edge_pct": -0.09,
      "enough_data": true
     },
     "7": {
-     "n": 39,
-     "hit_rate": 0.436,
-     "avg_edge_pct": -0.34,
+     "n": 41,
+     "hit_rate": 0.439,
+     "avg_edge_pct": -0.32,
      "enough_data": true
     }
    }
@@ -707,21 +707,21 @@
    "link": "Indian rupee strength → Sun Pharma",
    "stats": {
     "1": {
-     "n": 62,
+     "n": 67,
      "hit_rate": 0.403,
-     "avg_edge_pct": -0.05,
+     "avg_edge_pct": -0.06,
      "enough_data": true
     },
     "3": {
-     "n": 53,
-     "hit_rate": 0.415,
-     "avg_edge_pct": -0.12,
+     "n": 60,
+     "hit_rate": 0.4,
+     "avg_edge_pct": -0.23,
      "enough_data": true
     },
     "7": {
-     "n": 38,
-     "hit_rate": 0.368,
-     "avg_edge_pct": -0.28,
+     "n": 42,
+     "hit_rate": 0.429,
+     "avg_edge_pct": -0.17,
      "enough_data": true
     }
    }
@@ -730,21 +730,21 @@
    "link": "Indian rupee strength → Dr. Reddy's",
    "stats": {
     "1": {
-     "n": 61,
-     "hit_rate": 0.393,
-     "avg_edge_pct": -0.43,
+     "n": 66,
+     "hit_rate": 0.409,
+     "avg_edge_pct": -0.39,
      "enough_data": true
     },
     "3": {
-     "n": 52,
-     "hit_rate": 0.577,
-     "avg_edge_pct": -0.27,
+     "n": 59,
+     "hit_rate": 0.542,
+     "avg_edge_pct": -0.4,
      "enough_data": true
     },
     "7": {
-     "n": 37,
-     "hit_rate": 0.568,
-     "avg_edge_pct": 0.27,
+     "n": 41,
+     "hit_rate": 0.512,
+     "avg_edge_pct": -0.38,
      "enough_data": true
     }
    }
@@ -753,21 +753,21 @@
    "link": "Indian rupee strength → Cipla",
    "stats": {
     "1": {
-     "n": 59,
-     "hit_rate": 0.373,
-     "avg_edge_pct": -0.19,
+     "n": 64,
+     "hit_rate": 0.391,
+     "avg_edge_pct": -0.16,
      "enough_data": true
     },
     "3": {
-     "n": 50,
-     "hit_rate": 0.38,
-     "avg_edge_pct": -0.57,
+     "n": 57,
+     "hit_rate": 0.368,
+     "avg_edge_pct": -0.51,
      "enough_data": true
     },
     "7": {
-     "n": 36,
-     "hit_rate": 0.333,
-     "avg_edge_pct": -0.73,
+     "n": 39,
+     "hit_rate": 0.308,
+     "avg_edge_pct": -0.9,
      "enough_data": true
     }
    }
@@ -776,15 +776,15 @@
    "link": "Red Sea shipping disruption → Global shipping costs → Avanti Feeds",
    "stats": {
     "1": {
-     "n": 56,
-     "hit_rate": 0.589,
-     "avg_edge_pct": 0.04,
+     "n": 59,
+     "hit_rate": 0.576,
+     "avg_edge_pct": 0.0,
      "enough_data": true
     },
     "3": {
-     "n": 48,
-     "hit_rate": 0.667,
-     "avg_edge_pct": 0.81,
+     "n": 54,
+     "hit_rate": 0.63,
+     "avg_edge_pct": 0.52,
      "enough_data": true
     },
     "7": {
@@ -799,21 +799,21 @@
    "link": "TSMC → Semiconductor supply → Maruti Suzuki",
    "stats": {
     "1": {
-     "n": 53,
-     "hit_rate": 0.434,
-     "avg_edge_pct": -0.17,
+     "n": 55,
+     "hit_rate": 0.455,
+     "avg_edge_pct": -0.13,
      "enough_data": true
     },
     "3": {
-     "n": 41,
-     "hit_rate": 0.537,
-     "avg_edge_pct": -0.25,
+     "n": 50,
+     "hit_rate": 0.56,
+     "avg_edge_pct": -0.13,
      "enough_data": true
     },
     "7": {
-     "n": 26,
-     "hit_rate": 0.538,
-     "avg_edge_pct": -0.14,
+     "n": 30,
+     "hit_rate": 0.533,
+     "avg_edge_pct": -0.12,
      "enough_data": true
     }
    }
@@ -822,15 +822,15 @@
    "link": "Red Sea shipping disruption → Crude oil price → Indian Oil",
    "stats": {
     "1": {
-     "n": 51,
-     "hit_rate": 0.667,
-     "avg_edge_pct": 0.58,
+     "n": 53,
+     "hit_rate": 0.66,
+     "avg_edge_pct": 0.56,
      "enough_data": true
     },
     "3": {
-     "n": 44,
-     "hit_rate": 0.659,
-     "avg_edge_pct": 1.52,
+     "n": 50,
+     "hit_rate": 0.62,
+     "avg_edge_pct": 1.25,
      "enough_data": true
     },
     "7": {
@@ -845,15 +845,15 @@
    "link": "Red Sea shipping disruption → Crude oil price → BPCL",
    "stats": {
     "1": {
-     "n": 51,
-     "hit_rate": 0.667,
-     "avg_edge_pct": 0.3,
+     "n": 53,
+     "hit_rate": 0.66,
+     "avg_edge_pct": 0.29,
      "enough_data": true
     },
     "3": {
-     "n": 44,
-     "hit_rate": 0.705,
-     "avg_edge_pct": 0.83,
+     "n": 50,
+     "hit_rate": 0.66,
+     "avg_edge_pct": 0.71,
      "enough_data": true
     },
     "7": {
@@ -868,15 +868,15 @@
    "link": "Red Sea shipping disruption → Crude oil price → HPCL",
    "stats": {
     "1": {
-     "n": 51,
-     "hit_rate": 0.647,
-     "avg_edge_pct": 0.32,
+     "n": 53,
+     "hit_rate": 0.642,
+     "avg_edge_pct": 0.31,
      "enough_data": true
     },
     "3": {
-     "n": 44,
-     "hit_rate": 0.659,
-     "avg_edge_pct": 1.03,
+     "n": 50,
+     "hit_rate": 0.62,
+     "avg_edge_pct": 0.84,
      "enough_data": true
     },
     "7": {
@@ -891,15 +891,15 @@
    "link": "Red Sea shipping disruption → Crude oil price → ONGC",
    "stats": {
     "1": {
-     "n": 51,
-     "hit_rate": 0.686,
-     "avg_edge_pct": 0.53,
+     "n": 53,
+     "hit_rate": 0.679,
+     "avg_edge_pct": 0.51,
      "enough_data": true
     },
     "3": {
-     "n": 44,
-     "hit_rate": 0.341,
-     "avg_edge_pct": -0.18,
+     "n": 50,
+     "hit_rate": 0.34,
+     "avg_edge_pct": -0.21,
      "enough_data": true
     },
     "7": {
@@ -914,15 +914,15 @@
    "link": "Red Sea shipping disruption → Crude oil price → IndiGo (InterGlobe Aviation)",
    "stats": {
     "1": {
-     "n": 51,
-     "hit_rate": 0.373,
-     "avg_edge_pct": -0.13,
+     "n": 53,
+     "hit_rate": 0.377,
+     "avg_edge_pct": -0.12,
      "enough_data": true
     },
     "3": {
-     "n": 44,
-     "hit_rate": 0.341,
-     "avg_edge_pct": -0.05,
+     "n": 50,
+     "hit_rate": 0.34,
+     "avg_edge_pct": -0.07,
      "enough_data": true
     },
     "7": {
@@ -937,15 +937,15 @@
    "link": "Red Sea shipping disruption → Crude oil price → Asian Paints",
    "stats": {
     "1": {
-     "n": 51,
-     "hit_rate": 0.353,
-     "avg_edge_pct": -0.12,
+     "n": 53,
+     "hit_rate": 0.358,
+     "avg_edge_pct": -0.11,
      "enough_data": true
     },
     "3": {
-     "n": 44,
-     "hit_rate": 0.682,
-     "avg_edge_pct": 1.03,
+     "n": 50,
+     "hit_rate": 0.68,
+     "avg_edge_pct": 0.95,
      "enough_data": true
     },
     "7": {
@@ -960,21 +960,21 @@
    "link": "TSMC → Semiconductor supply → Apple",
    "stats": {
     "1": {
-     "n": 50,
-     "hit_rate": 0.52,
-     "avg_edge_pct": 0.24,
+     "n": 53,
+     "hit_rate": 0.509,
+     "avg_edge_pct": 0.21,
      "enough_data": true
     },
     "3": {
-     "n": 37,
-     "hit_rate": 0.568,
-     "avg_edge_pct": 0.28,
+     "n": 40,
+     "hit_rate": 0.55,
+     "avg_edge_pct": 0.15,
      "enough_data": true
     },
     "7": {
-     "n": 22,
-     "hit_rate": 0.545,
-     "avg_edge_pct": 0.58,
+     "n": 28,
+     "hit_rate": 0.536,
+     "avg_edge_pct": 0.45,
      "enough_data": true
     }
    }
@@ -983,21 +983,21 @@
    "link": "TSMC → Semiconductor supply → Apple → Foxconn",
    "stats": {
     "1": {
-     "n": 46,
-     "hit_rate": 0.5,
-     "avg_edge_pct": 0.26,
+     "n": 49,
+     "hit_rate": 0.469,
+     "avg_edge_pct": 0.24,
      "enough_data": true
     },
     "3": {
-     "n": 35,
-     "hit_rate": 0.457,
-     "avg_edge_pct": 0.86,
+     "n": 44,
+     "hit_rate": 0.432,
+     "avg_edge_pct": 0.52,
      "enough_data": true
     },
     "7": {
-     "n": 23,
-     "hit_rate": 0.478,
-     "avg_edge_pct": 1.09,
+     "n": 26,
+     "hit_rate": 0.5,
+     "avg_edge_pct": 1.0,
      "enough_data": true
     }
    }
@@ -1005,548 +1005,113 @@
  ],
  "recent": [
   {
-   "alert": "Asian Paints Share Price Gains Over 3.5% Intraday as Brent Crude Falls Below $90; Paint Stocks Trade Mixed",
-   "published": "2026-12-08T09:58:41+00:00",
-   "company": "Indian Oil",
-   "symbol": "IOC.NS",
-   "effect": "tailwind",
-   "link": "Crude oil price → Indian Oil",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.01807,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Asian Paints Share Price Gains Over 3.5% Intraday as Brent Crude Falls Below $90; Paint Stocks Trade Mixed",
-   "published": "2026-12-08T09:58:41+00:00",
-   "company": "BPCL",
-   "symbol": "BPCL.NS",
-   "effect": "tailwind",
-   "link": "Crude oil price → BPCL",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.01955,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Asian Paints Share Price Gains Over 3.5% Intraday as Brent Crude Falls Below $90; Paint Stocks Trade Mixed",
-   "published": "2026-12-08T09:58:41+00:00",
-   "company": "HPCL",
-   "symbol": "HINDPETRO.NS",
-   "effect": "tailwind",
-   "link": "Crude oil price → HPCL",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.01649,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Asian Paints Share Price Gains Over 3.5% Intraday as Brent Crude Falls Below $90; Paint Stocks Trade Mixed",
-   "published": "2026-12-08T09:58:41+00:00",
-   "company": "ONGC",
-   "symbol": "ONGC.NS",
-   "effect": "headwind",
-   "link": "Crude oil price → ONGC",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": -0.00488,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Asian Paints Share Price Gains Over 3.5% Intraday as Brent Crude Falls Below $90; Paint Stocks Trade Mixed",
-   "published": "2026-12-08T09:58:41+00:00",
-   "company": "IndiGo (InterGlobe Aviation)",
-   "symbol": "INDIGO.NS",
-   "effect": "tailwind",
-   "link": "Crude oil price → IndiGo (InterGlobe Aviation)",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.01648,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Asian Paints Share Price Gains Over 3.5% Intraday as Brent Crude Falls Below $90; Paint Stocks Trade Mixed",
-   "published": "2026-12-08T09:58:41+00:00",
+   "alert": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
+   "published": "2026-12-09T09:48:57+00:00",
    "company": "TCS",
    "symbol": "TCS.NS",
    "effect": "headwind",
-   "link": "Crude oil price → Indian rupee strength → TCS",
+   "link": "US Treasury yields → Foreign investor flows into India → Indian rupee strength → TCS",
    "cross_market": true,
    "results": {
     "1": {
-     "excess": 0.00039,
+     "excess": 0.00863,
      "hit": false
     }
    }
   },
   {
-   "alert": "Asian Paints Share Price Gains Over 3.5% Intraday as Brent Crude Falls Below $90; Paint Stocks Trade Mixed",
-   "published": "2026-12-08T09:58:41+00:00",
+   "alert": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
+   "published": "2026-12-09T09:48:57+00:00",
    "company": "Infosys",
    "symbol": "INFY.NS",
    "effect": "headwind",
-   "link": "Crude oil price → Indian rupee strength → Infosys",
+   "link": "US Treasury yields → Foreign investor flows into India → Indian rupee strength → Infosys",
    "cross_market": true,
    "results": {
     "1": {
-     "excess": 0.00518,
+     "excess": 0.01837,
      "hit": false
     }
    }
   },
   {
-   "alert": "IOC Share Price Rises as Crude Oil Extends Losses for Fourth Day, Brent Slips Below $90",
-   "published": "2026-12-08T09:41:25+00:00",
-   "company": "BPCL",
-   "symbol": "BPCL.NS",
-   "effect": "tailwind",
-   "link": "Crude oil price → BPCL",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.01955,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "IOC Share Price Rises as Crude Oil Extends Losses for Fourth Day, Brent Slips Below $90",
-   "published": "2026-12-08T09:41:25+00:00",
-   "company": "HPCL",
-   "symbol": "HINDPETRO.NS",
-   "effect": "tailwind",
-   "link": "Crude oil price → HPCL",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.01649,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "IOC Share Price Rises as Crude Oil Extends Losses for Fourth Day, Brent Slips Below $90",
-   "published": "2026-12-08T09:41:25+00:00",
-   "company": "ONGC",
-   "symbol": "ONGC.NS",
-   "effect": "headwind",
-   "link": "Crude oil price → ONGC",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": -0.00488,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "IOC Share Price Rises as Crude Oil Extends Losses for Fourth Day, Brent Slips Below $90",
-   "published": "2026-12-08T09:41:25+00:00",
-   "company": "IndiGo (InterGlobe Aviation)",
-   "symbol": "INDIGO.NS",
-   "effect": "tailwind",
-   "link": "Crude oil price → IndiGo (InterGlobe Aviation)",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.01648,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "IOC Share Price Rises as Crude Oil Extends Losses for Fourth Day, Brent Slips Below $90",
-   "published": "2026-12-08T09:41:25+00:00",
-   "company": "Asian Paints",
-   "symbol": "ASIANPAINT.NS",
-   "effect": "tailwind",
-   "link": "Crude oil price → Asian Paints",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.01771,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "IOC Share Price Rises as Crude Oil Extends Losses for Fourth Day, Brent Slips Below $90",
-   "published": "2026-12-08T09:41:25+00:00",
-   "company": "TCS",
-   "symbol": "TCS.NS",
-   "effect": "headwind",
-   "link": "Crude oil price → Indian rupee strength → TCS",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.00039,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "IOC Share Price Rises as Crude Oil Extends Losses for Fourth Day, Brent Slips Below $90",
-   "published": "2026-12-08T09:41:25+00:00",
-   "company": "Infosys",
-   "symbol": "INFY.NS",
-   "effect": "headwind",
-   "link": "Crude oil price → Indian rupee strength → Infosys",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.00518,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "Rupee draws support from lower oil, softer dollar; traders track inflows",
-   "published": "2026-12-08T09:33:35+00:00",
-   "company": "TCS",
-   "symbol": "TCS.NS",
-   "effect": "tailwind",
-   "link": "Indian rupee strength → TCS",
-   "cross_market": false,
-   "results": {
-    "1": {
-     "excess": 0.00039,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Rupee draws support from lower oil, softer dollar; traders track inflows",
-   "published": "2026-12-08T09:33:35+00:00",
-   "company": "Infosys",
-   "symbol": "INFY.NS",
-   "effect": "tailwind",
-   "link": "Indian rupee strength → Infosys",
-   "cross_market": false,
-   "results": {
-    "1": {
-     "excess": 0.00518,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Rupee draws support from lower oil, softer dollar; traders track inflows",
-   "published": "2026-12-08T09:33:35+00:00",
+   "alert": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
+   "published": "2026-12-09T09:48:57+00:00",
    "company": "Wipro",
    "symbol": "WIPRO.NS",
-   "effect": "tailwind",
-   "link": "Indian rupee strength → Wipro",
-   "cross_market": false,
+   "effect": "headwind",
+   "link": "US Treasury yields → Foreign investor flows into India → Indian rupee strength → Wipro",
+   "cross_market": true,
    "results": {
     "1": {
-     "excess": 0.00672,
-     "hit": true
+     "excess": 0.00846,
+     "hit": false
     }
    }
   },
   {
-   "alert": "Rupee draws support from lower oil, softer dollar; traders track inflows",
-   "published": "2026-12-08T09:33:35+00:00",
+   "alert": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
+   "published": "2026-12-09T09:48:57+00:00",
    "company": "HCLTech",
    "symbol": "HCLTECH.NS",
-   "effect": "tailwind",
-   "link": "Indian rupee strength → HCLTech",
-   "cross_market": false,
+   "effect": "headwind",
+   "link": "US Treasury yields → Foreign investor flows into India → Indian rupee strength → HCLTech",
+   "cross_market": true,
    "results": {
     "1": {
-     "excess": 0.02789,
-     "hit": true
+     "excess": 0.03082,
+     "hit": false
     }
    }
   },
   {
-   "alert": "Rupee draws support from lower oil, softer dollar; traders track inflows",
-   "published": "2026-12-08T09:33:35+00:00",
+   "alert": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
+   "published": "2026-12-09T09:48:57+00:00",
    "company": "Tech Mahindra",
    "symbol": "TECHM.NS",
-   "effect": "tailwind",
-   "link": "Indian rupee strength → Tech Mahindra",
-   "cross_market": false,
+   "effect": "headwind",
+   "link": "US Treasury yields → Foreign investor flows into India → Indian rupee strength → Tech Mahindra",
+   "cross_market": true,
    "results": {
     "1": {
-     "excess": -0.00532,
+     "excess": 0.00289,
      "hit": false
     }
    }
   },
   {
-   "alert": "Rupee draws support from lower oil, softer dollar; traders track inflows",
-   "published": "2026-12-08T09:33:35+00:00",
-   "company": "Sun Pharma",
-   "symbol": "SUNPHARMA.NS",
+   "alert": "Taiwan Launches Antidumping Probe Into Cold Rolled Steel Imports From China and South Korea",
+   "published": "2026-12-09T08:49:00+00:00",
+   "company": "Tata Steel",
+   "symbol": "TATASTEEL.NS",
    "effect": "tailwind",
-   "link": "Indian rupee strength → Sun Pharma",
-   "cross_market": false,
+   "link": "Cheap Chinese steel exports → Tata Steel",
+   "cross_market": true,
    "results": {
     "1": {
-     "excess": 0.00207,
+     "excess": -0.01225,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Taiwan Launches Antidumping Probe Into Cold Rolled Steel Imports From China and South Korea",
+   "published": "2026-12-09T08:49:00+00:00",
+   "company": "JSW Steel",
+   "symbol": "JSWSTEEL.NS",
+   "effect": "tailwind",
+   "link": "Cheap Chinese steel exports → JSW Steel",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": 0.00284,
      "hit": true
     }
    }
   },
   {
-   "alert": "Rupee draws support from lower oil, softer dollar; traders track inflows",
-   "published": "2026-12-08T09:33:35+00:00",
-   "company": "Dr. Reddy's",
-   "symbol": "DRREDDY.NS",
-   "effect": "tailwind",
-   "link": "Indian rupee strength → Dr. Reddy's",
-   "cross_market": false,
-   "results": {
-    "1": {
-     "excess": 0.00627,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Rupee draws support from lower oil, softer dollar; traders track inflows",
-   "published": "2026-12-08T09:33:35+00:00",
-   "company": "Cipla",
-   "symbol": "CIPLA.NS",
-   "effect": "tailwind",
-   "link": "Indian rupee strength → Cipla",
-   "cross_market": false,
-   "results": {
-    "1": {
-     "excess": 0.00678,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Oil Prices Climb as Hormuz Shipping Risks Surpass Supply Concerns",
-   "published": "2026-12-08T09:26:20+00:00",
-   "company": "Indian Oil",
-   "symbol": "IOC.NS",
-   "effect": "headwind",
-   "link": "Crude oil price → Indian Oil",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.01807,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "Oil Prices Climb as Hormuz Shipping Risks Surpass Supply Concerns",
-   "published": "2026-12-08T09:26:20+00:00",
-   "company": "BPCL",
-   "symbol": "BPCL.NS",
-   "effect": "headwind",
-   "link": "Crude oil price → BPCL",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.01955,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "Oil Prices Climb as Hormuz Shipping Risks Surpass Supply Concerns",
-   "published": "2026-12-08T09:26:20+00:00",
-   "company": "HPCL",
-   "symbol": "HINDPETRO.NS",
-   "effect": "headwind",
-   "link": "Crude oil price → HPCL",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.01649,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "Oil Prices Climb as Hormuz Shipping Risks Surpass Supply Concerns",
-   "published": "2026-12-08T09:26:20+00:00",
-   "company": "ONGC",
-   "symbol": "ONGC.NS",
-   "effect": "tailwind",
-   "link": "Crude oil price → ONGC",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": -0.00488,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "Oil Prices Climb as Hormuz Shipping Risks Surpass Supply Concerns",
-   "published": "2026-12-08T09:26:20+00:00",
-   "company": "IndiGo (InterGlobe Aviation)",
-   "symbol": "INDIGO.NS",
-   "effect": "headwind",
-   "link": "Crude oil price → IndiGo (InterGlobe Aviation)",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.01648,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "Oil Prices Climb as Hormuz Shipping Risks Surpass Supply Concerns",
-   "published": "2026-12-08T09:26:20+00:00",
-   "company": "Asian Paints",
-   "symbol": "ASIANPAINT.NS",
-   "effect": "headwind",
-   "link": "Crude oil price → Asian Paints",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.01771,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "Oil Prices Climb as Hormuz Shipping Risks Surpass Supply Concerns",
-   "published": "2026-12-08T09:26:20+00:00",
-   "company": "TCS",
-   "symbol": "TCS.NS",
-   "effect": "tailwind",
-   "link": "Crude oil price → Indian rupee strength → TCS",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.00039,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "OPEC oil supply fell 610,000 barrels a day in N...",
-   "published": "2026-12-08T09:20:12+00:00",
-   "company": "Indian Oil",
-   "symbol": "IOC.NS",
-   "effect": "headwind",
-   "link": "OPEC+ oil output → Crude oil price → Indian Oil",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.01807,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "OPEC oil supply fell 610,000 barrels a day in N...",
-   "published": "2026-12-08T09:20:12+00:00",
-   "company": "BPCL",
-   "symbol": "BPCL.NS",
-   "effect": "headwind",
-   "link": "OPEC+ oil output → Crude oil price → BPCL",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.01955,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "OPEC oil supply fell 610,000 barrels a day in N...",
-   "published": "2026-12-08T09:20:12+00:00",
-   "company": "HPCL",
-   "symbol": "HINDPETRO.NS",
-   "effect": "headwind",
-   "link": "OPEC+ oil output → Crude oil price → HPCL",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.01649,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "OPEC oil supply fell 610,000 barrels a day in N...",
-   "published": "2026-12-08T09:20:12+00:00",
-   "company": "ONGC",
-   "symbol": "ONGC.NS",
-   "effect": "tailwind",
-   "link": "OPEC+ oil output → Crude oil price → ONGC",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": -0.00488,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "OPEC oil supply fell 610,000 barrels a day in N...",
-   "published": "2026-12-08T09:20:12+00:00",
-   "company": "IndiGo (InterGlobe Aviation)",
-   "symbol": "INDIGO.NS",
-   "effect": "headwind",
-   "link": "OPEC+ oil output → Crude oil price → IndiGo (InterGlobe Aviation)",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.01648,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "OPEC oil supply fell 610,000 barrels a day in N...",
-   "published": "2026-12-08T09:20:12+00:00",
-   "company": "Asian Paints",
-   "symbol": "ASIANPAINT.NS",
-   "effect": "headwind",
-   "link": "OPEC+ oil output → Crude oil price → Asian Paints",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.01771,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "OPEC oil supply fell 610,000 barrels a day in N...",
-   "published": "2026-12-08T09:20:12+00:00",
-   "company": "TCS",
-   "symbol": "TCS.NS",
-   "effect": "tailwind",
-   "link": "OPEC+ oil output → Crude oil price → Indian rupee strength → TCS",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.00039,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "What comes next for Bitcoin and Gold? Understanding all macro prior to the Fed rate hike pricing",
-   "published": "2026-12-08T08:28:17+00:00",
+   "alert": "Gold prices near ₹1.30 lakh, silver at ₹1.58 lakh: Bullion could rally tonight despite US Fed rate hike, expert says",
+   "published": "2026-12-09T08:32:14+00:00",
    "company": "TCS",
    "symbol": "TCS.NS",
    "effect": "tailwind",
@@ -1554,14 +1119,14 @@
    "cross_market": true,
    "results": {
     "1": {
-     "excess": 0.00039,
+     "excess": 0.00863,
      "hit": true
     }
    }
   },
   {
-   "alert": "What comes next for Bitcoin and Gold? Understanding all macro prior to the Fed rate hike pricing",
-   "published": "2026-12-08T08:28:17+00:00",
+   "alert": "Gold prices near ₹1.30 lakh, silver at ₹1.58 lakh: Bullion could rally tonight despite US Fed rate hike, expert says",
+   "published": "2026-12-09T08:32:14+00:00",
    "company": "Infosys",
    "symbol": "INFY.NS",
    "effect": "tailwind",
@@ -1569,14 +1134,14 @@
    "cross_market": true,
    "results": {
     "1": {
-     "excess": 0.00518,
+     "excess": 0.01837,
      "hit": true
     }
    }
   },
   {
-   "alert": "What comes next for Bitcoin and Gold? Understanding all macro prior to the Fed rate hike pricing",
-   "published": "2026-12-08T08:28:17+00:00",
+   "alert": "Gold prices near ₹1.30 lakh, silver at ₹1.58 lakh: Bullion could rally tonight despite US Fed rate hike, expert says",
+   "published": "2026-12-09T08:32:14+00:00",
    "company": "Wipro",
    "symbol": "WIPRO.NS",
    "effect": "tailwind",
@@ -1584,14 +1149,14 @@
    "cross_market": true,
    "results": {
     "1": {
-     "excess": 0.00672,
+     "excess": 0.00846,
      "hit": true
     }
    }
   },
   {
-   "alert": "What comes next for Bitcoin and Gold? Understanding all macro prior to the Fed rate hike pricing",
-   "published": "2026-12-08T08:28:17+00:00",
+   "alert": "Gold prices near ₹1.30 lakh, silver at ₹1.58 lakh: Bullion could rally tonight despite US Fed rate hike, expert says",
+   "published": "2026-12-09T08:32:14+00:00",
    "company": "HCLTech",
    "symbol": "HCLTECH.NS",
    "effect": "tailwind",
@@ -1599,7 +1164,442 @@
    "cross_market": true,
    "results": {
     "1": {
-     "excess": 0.02789,
+     "excess": 0.03082,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "Gold prices near ₹1.30 lakh, silver at ₹1.58 lakh: Bullion could rally tonight despite US Fed rate hike, expert says",
+   "published": "2026-12-09T08:32:14+00:00",
+   "company": "Tech Mahindra",
+   "symbol": "TECHM.NS",
+   "effect": "tailwind",
+   "link": "US interest rates (Fed) → US dollar strength → Indian rupee strength → Tech Mahindra",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": 0.00289,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "OPEC oil output falls in November as Saudi Arabia cuts production",
+   "published": "2026-12-09T07:41:36+00:00",
+   "company": "Indian Oil",
+   "symbol": "IOC.NS",
+   "effect": "headwind",
+   "link": "OPEC+ oil output → Crude oil price → Indian Oil",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": 0.0061,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "OPEC oil output falls in November as Saudi Arabia cuts production",
+   "published": "2026-12-09T07:41:36+00:00",
+   "company": "BPCL",
+   "symbol": "BPCL.NS",
+   "effect": "headwind",
+   "link": "OPEC+ oil output → Crude oil price → BPCL",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": -0.00893,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "OPEC oil output falls in November as Saudi Arabia cuts production",
+   "published": "2026-12-09T07:41:36+00:00",
+   "company": "HPCL",
+   "symbol": "HINDPETRO.NS",
+   "effect": "headwind",
+   "link": "OPEC+ oil output → Crude oil price → HPCL",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": 0.00369,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "OPEC oil output falls in November as Saudi Arabia cuts production",
+   "published": "2026-12-09T07:41:36+00:00",
+   "company": "ONGC",
+   "symbol": "ONGC.NS",
+   "effect": "tailwind",
+   "link": "OPEC+ oil output → Crude oil price → ONGC",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": -0.01624,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "OPEC oil output falls in November as Saudi Arabia cuts production",
+   "published": "2026-12-09T07:41:36+00:00",
+   "company": "IndiGo (InterGlobe Aviation)",
+   "symbol": "INDIGO.NS",
+   "effect": "headwind",
+   "link": "OPEC+ oil output → Crude oil price → IndiGo (InterGlobe Aviation)",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": -0.0046,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "OPEC oil output falls in November as Saudi Arabia cuts production",
+   "published": "2026-12-09T07:41:36+00:00",
+   "company": "Asian Paints",
+   "symbol": "ASIANPAINT.NS",
+   "effect": "headwind",
+   "link": "OPEC+ oil output → Crude oil price → Asian Paints",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": -0.01023,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "OPEC oil output falls in November as Saudi Arabia cuts production",
+   "published": "2026-12-09T07:41:36+00:00",
+   "company": "TCS",
+   "symbol": "TCS.NS",
+   "effect": "tailwind",
+   "link": "OPEC+ oil output → Crude oil price → Indian rupee strength → TCS",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": 0.00863,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "Newly Obtained Data Shows Employers Use the H-1B Program to Reduce Labor Costs",
+   "published": "2026-12-09T06:38:29+00:00",
+   "company": "TCS",
+   "symbol": "TCS.NS",
+   "effect": "tailwind",
+   "link": "US work-visa (H-1B) restrictions → TCS",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": 0.00863,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "Newly Obtained Data Shows Employers Use the H-1B Program to Reduce Labor Costs",
+   "published": "2026-12-09T06:38:29+00:00",
+   "company": "Infosys",
+   "symbol": "INFY.NS",
+   "effect": "tailwind",
+   "link": "US work-visa (H-1B) restrictions → Infosys",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": 0.01837,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "Newly Obtained Data Shows Employers Use the H-1B Program to Reduce Labor Costs",
+   "published": "2026-12-09T06:38:29+00:00",
+   "company": "Wipro",
+   "symbol": "WIPRO.NS",
+   "effect": "tailwind",
+   "link": "US work-visa (H-1B) restrictions → Wipro",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": 0.00846,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "Newly Obtained Data Shows Employers Use the H-1B Program to Reduce Labor Costs",
+   "published": "2026-12-09T06:38:29+00:00",
+   "company": "HCLTech",
+   "symbol": "HCLTECH.NS",
+   "effect": "tailwind",
+   "link": "US work-visa (H-1B) restrictions → HCLTech",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": 0.03082,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "Newly Obtained Data Shows Employers Use the H-1B Program to Reduce Labor Costs",
+   "published": "2026-12-09T06:38:29+00:00",
+   "company": "Tech Mahindra",
+   "symbol": "TECHM.NS",
+   "effect": "tailwind",
+   "link": "US work-visa (H-1B) restrictions → Tech Mahindra",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": 0.00289,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "Middle East latest: At least 13 injured as Saudi Arabia's Kingdom Tower damaged in latest Houthi attack",
+   "published": "2026-12-09T05:44:16+00:00",
+   "company": "Welspun Living",
+   "symbol": "WELSPUNLIV.NS",
+   "effect": "headwind",
+   "link": "Red Sea shipping disruption → Global shipping costs → Welspun Living",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": 0.01475,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Middle East latest: At least 13 injured as Saudi Arabia's Kingdom Tower damaged in latest Houthi attack",
+   "published": "2026-12-09T05:44:16+00:00",
+   "company": "Avanti Feeds",
+   "symbol": "AVANTIFEED.NS",
+   "effect": "headwind",
+   "link": "Red Sea shipping disruption → Global shipping costs → Avanti Feeds",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": 0.01795,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Middle East latest: At least 13 injured as Saudi Arabia's Kingdom Tower damaged in latest Houthi attack",
+   "published": "2026-12-09T05:44:16+00:00",
+   "company": "Indian Oil",
+   "symbol": "IOC.NS",
+   "effect": "headwind",
+   "link": "Red Sea shipping disruption → Crude oil price → Indian Oil",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": 0.0061,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Middle East latest: At least 13 injured as Saudi Arabia's Kingdom Tower damaged in latest Houthi attack",
+   "published": "2026-12-09T05:44:16+00:00",
+   "company": "BPCL",
+   "symbol": "BPCL.NS",
+   "effect": "headwind",
+   "link": "Red Sea shipping disruption → Crude oil price → BPCL",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": -0.00893,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "Middle East latest: At least 13 injured as Saudi Arabia's Kingdom Tower damaged in latest Houthi attack",
+   "published": "2026-12-09T05:44:16+00:00",
+   "company": "HPCL",
+   "symbol": "HINDPETRO.NS",
+   "effect": "headwind",
+   "link": "Red Sea shipping disruption → Crude oil price → HPCL",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": 0.00369,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Middle East latest: At least 13 injured as Saudi Arabia's Kingdom Tower damaged in latest Houthi attack",
+   "published": "2026-12-09T05:44:16+00:00",
+   "company": "ONGC",
+   "symbol": "ONGC.NS",
+   "effect": "tailwind",
+   "link": "Red Sea shipping disruption → Crude oil price → ONGC",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": -0.01624,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Middle East latest: At least 13 injured as Saudi Arabia's Kingdom Tower damaged in latest Houthi attack",
+   "published": "2026-12-09T05:44:16+00:00",
+   "company": "IndiGo (InterGlobe Aviation)",
+   "symbol": "INDIGO.NS",
+   "effect": "headwind",
+   "link": "Red Sea shipping disruption → Crude oil price → IndiGo (InterGlobe Aviation)",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": -0.0046,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "Middle East latest: At least 13 injured as Saudi Arabia's Kingdom Tower damaged in latest Houthi attack",
+   "published": "2026-12-09T05:44:16+00:00",
+   "company": "Asian Paints",
+   "symbol": "ASIANPAINT.NS",
+   "effect": "headwind",
+   "link": "Red Sea shipping disruption → Crude oil price → Asian Paints",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": -0.01023,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "Trump Sent Email To Federal Reserve Board Members Demanding Interest Rate Cuts, Reports Say",
+   "published": "2026-12-09T05:33:43+00:00",
+   "company": "TCS",
+   "symbol": "TCS.NS",
+   "effect": "headwind",
+   "link": "US interest rates (Fed) → US dollar strength → Indian rupee strength → TCS",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": 0.00863,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Trump Sent Email To Federal Reserve Board Members Demanding Interest Rate Cuts, Reports Say",
+   "published": "2026-12-09T05:33:43+00:00",
+   "company": "Infosys",
+   "symbol": "INFY.NS",
+   "effect": "headwind",
+   "link": "US interest rates (Fed) → US dollar strength → Indian rupee strength → Infosys",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": 0.01837,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Trump Sent Email To Federal Reserve Board Members Demanding Interest Rate Cuts, Reports Say",
+   "published": "2026-12-09T05:33:43+00:00",
+   "company": "Wipro",
+   "symbol": "WIPRO.NS",
+   "effect": "headwind",
+   "link": "US interest rates (Fed) → US dollar strength → Indian rupee strength → Wipro",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": 0.00846,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Trump Sent Email To Federal Reserve Board Members Demanding Interest Rate Cuts, Reports Say",
+   "published": "2026-12-09T05:33:43+00:00",
+   "company": "HCLTech",
+   "symbol": "HCLTECH.NS",
+   "effect": "headwind",
+   "link": "US interest rates (Fed) → US dollar strength → Indian rupee strength → HCLTech",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": 0.03082,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Trump Sent Email To Federal Reserve Board Members Demanding Interest Rate Cuts, Reports Say",
+   "published": "2026-12-09T05:33:43+00:00",
+   "company": "Tech Mahindra",
+   "symbol": "TECHM.NS",
+   "effect": "headwind",
+   "link": "US interest rates (Fed) → US dollar strength → Indian rupee strength → Tech Mahindra",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": 0.00289,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Global Oil Prices Fall as US Crude Inventories Rise",
+   "published": "2026-12-09T05:25:40+00:00",
+   "company": "Indian Oil",
+   "symbol": "IOC.NS",
+   "effect": "tailwind",
+   "link": "Crude oil price → Indian Oil",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": 0.0061,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "Global Oil Prices Fall as US Crude Inventories Rise",
+   "published": "2026-12-09T05:25:40+00:00",
+   "company": "BPCL",
+   "symbol": "BPCL.NS",
+   "effect": "tailwind",
+   "link": "Crude oil price → BPCL",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": -0.00893,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Global Oil Prices Fall as US Crude Inventories Rise",
+   "published": "2026-12-09T05:25:40+00:00",
+   "company": "HPCL",
+   "symbol": "HINDPETRO.NS",
+   "effect": "tailwind",
+   "link": "Crude oil price → HPCL",
+   "cross_market": true,
+   "results": {
+    "1": {
+     "excess": 0.00369,
      "hit": true
     }
    }
@@ -1611,6 +1611,6 @@
   3,
   7
  ],
- "generated": "2026-12-08T11:53:09.596812+00:00",
- "alerts_logged": 2099
+ "generated": "2026-12-09T12:47:32.768226+00:00",
+ "alerts_logged": 2193
 }

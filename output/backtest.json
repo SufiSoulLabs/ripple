@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-08T11:53:39.190417+00:00",
+ "generated": "2026-12-09T12:48:03.011962+00:00",
  "cost_round_trip_pct": 0.06,
  "note": "Days where Yahoo's Indian open equals the previous close are excluded as possibly stale.",
  "errors": [],
  "strategies": [
   {
    "name": "Accenture move \u2192 Indian IT basket",
-   "days": 927,
-   "from": "2021-12-10",
+   "days": 926,
+   "from": "2021-12-13",
    "to": "2026-12-08",
    "corr_gap": 0.517,
    "corr_intraday": 0.111,
@@ -33,12 +33,12 @@
      },
      "all_thresholds_full_period": {
       "0.5%": {
-       "trades": 692,
-       "win_rate": 0.527,
-       "avg_net_pct": 0.077,
-       "total_pct": 62.2,
+       "trades": 691,
+       "win_rate": 0.528,
+       "avg_net_pct": 0.078,
+       "total_pct": 62.6,
        "max_drawdown_pct": -15.1,
-       "t_stat": 1.69
+       "t_stat": 1.7
       },
       "1%": {
        "trades": 492,
@@ -95,10 +95,10 @@
      },
      "all_thresholds_full_period": {
       "0.5%": {
-       "trades": 692,
+       "trades": 691,
        "win_rate": 0.548,
        "avg_net_pct": 0.096,
-       "total_pct": 87.9,
+       "total_pct": 88.0,
        "max_drawdown_pct": -14.3,
        "t_stat": 2.52
       },
@@ -141,8 +141,8 @@
   },
   {
    "name": "Accenture beyond the US market \u2192 Indian IT basket",
-   "days": 927,
-   "from": "2021-12-10",
+   "days": 926,
+   "from": "2021-12-13",
    "to": "2026-12-08",
    "corr_gap": 0.329,
    "corr_intraday": 0.116,
@@ -276,11 +276,11 @@
   },
   {
    "name": "Control: S&P 500 move \u2192 Indian IT basket",
-   "days": 927,
-   "from": "2021-12-10",
+   "days": 926,
+   "from": "2021-12-13",
    "to": "2026-12-08",
    "corr_gap": 0.433,
-   "corr_intraday": 0.014,
+   "corr_intraday": 0.015,
    "variants": [
     {
      "trade": "open \u2192 close",
@@ -303,10 +303,10 @@
      },
      "all_thresholds_full_period": {
       "0.5%": {
-       "trades": 552,
+       "trades": 551,
        "win_rate": 0.466,
        "avg_net_pct": -0.077,
-       "total_pct": -37.0,
+       "total_pct": -36.8,
        "max_drawdown_pct": -42.5,
        "t_stat": -1.56
       },
@@ -365,12 +365,12 @@
      },
      "all_thresholds_full_period": {
       "0.5%": {
-       "trades": 552,
-       "win_rate": 0.473,
+       "trades": 551,
+       "win_rate": 0.474,
        "avg_net_pct": -0.05,
        "total_pct": -26.0,
        "max_drawdown_pct": -27.3,
-       "t_stat": -1.23
+       "t_stat": -1.22
       },
       "1%": {
        "trades": 290,
@@ -412,10 +412,10 @@
   {
    "name": "Infosys US shares (ADR) \u2192 Infosys in India",
    "days": 1155,
-   "from": "2021-12-10",
-   "to": "2026-12-08",
+   "from": "2021-12-13",
+   "to": "2026-12-09",
    "corr_gap": 0.615,
-   "corr_intraday": 0.067,
+   "corr_intraday": 0.068,
    "variants": [
     {
      "trade": "open \u2192 close",
@@ -439,35 +439,35 @@
      "all_thresholds_full_period": {
       "0.5%": {
        "trades": 831,
-       "win_rate": 0.51,
-       "avg_net_pct": 0.071,
-       "total_pct": 68.0,
+       "win_rate": 0.511,
+       "avg_net_pct": 0.072,
+       "total_pct": 69.9,
        "max_drawdown_pct": -20.1,
-       "t_stat": 1.57
+       "t_stat": 1.6
       },
       "1%": {
-       "trades": 586,
-       "win_rate": 0.529,
-       "avg_net_pct": 0.084,
-       "total_pct": 55.4,
+       "trades": 587,
+       "win_rate": 0.53,
+       "avg_net_pct": 0.086,
+       "total_pct": 57.1,
        "max_drawdown_pct": -16.1,
-       "t_stat": 1.53
+       "t_stat": 1.57
       },
       "1.5%": {
-       "trades": 404,
-       "win_rate": 0.545,
-       "avg_net_pct": 0.094,
-       "total_pct": 40.5,
+       "trades": 405,
+       "win_rate": 0.546,
+       "avg_net_pct": 0.097,
+       "total_pct": 42.1,
        "max_drawdown_pct": -18.3,
-       "t_stat": 1.35
+       "t_stat": 1.39
       },
       "2%": {
-       "trades": 257,
-       "win_rate": 0.572,
-       "avg_net_pct": 0.125,
-       "total_pct": 34.0,
+       "trades": 258,
+       "win_rate": 0.574,
+       "avg_net_pct": 0.129,
+       "total_pct": 35.5,
        "max_drawdown_pct": -17.7,
-       "t_stat": 1.35
+       "t_stat": 1.39
       },
       "3%": {
        "trades": 106,
@@ -502,34 +502,34 @@
       "0.5%": {
        "trades": 831,
        "win_rate": 0.514,
-       "avg_net_pct": 0.1,
-       "total_pct": 116.0,
+       "avg_net_pct": 0.101,
+       "total_pct": 117.8,
        "max_drawdown_pct": -12.1,
-       "t_stat": 2.44
+       "t_stat": 2.47
       },
       "1%": {
-       "trades": 586,
+       "trades": 587,
        "win_rate": 0.538,
-       "avg_net_pct": 0.127,
-       "total_pct": 102.4,
+       "avg_net_pct": 0.129,
+       "total_pct": 104.4,
        "max_drawdown_pct": -11.4,
-       "t_stat": 2.62
+       "t_stat": 2.65
       },
       "1.5%": {
-       "trades": 404,
-       "win_rate": 0.535,
-       "avg_net_pct": 0.11,
-       "total_pct": 50.9,
+       "trades": 405,
+       "win_rate": 0.536,
+       "avg_net_pct": 0.112,
+       "total_pct": 52.4,
        "max_drawdown_pct": -15.0,
-       "t_stat": 1.77
+       "t_stat": 1.81
       },
       "2%": {
-       "trades": 257,
-       "win_rate": 0.56,
-       "avg_net_pct": 0.148,
-       "total_pct": 42.9,
+       "trades": 258,
+       "win_rate": 0.562,
+       "avg_net_pct": 0.151,
+       "total_pct": 44.4,
        "max_drawdown_pct": -13.5,
-       "t_stat": 1.81
+       "t_stat": 1.85
       },
       "3%": {
        "trades": 106,
@@ -547,10 +547,10 @@
   {
    "name": "Wipro US shares (ADR) \u2192 Wipro in India",
    "days": 1107,
-   "from": "2021-12-10",
-   "to": "2026-12-08",
+   "from": "2021-12-13",
+   "to": "2026-12-09",
    "corr_gap": 0.552,
-   "corr_intraday": 0.014,
+   "corr_intraday": 0.015,
    "variants": [
     {
      "trade": "open \u2192 close",
@@ -564,12 +564,12 @@
       "t_stat": 0.49
      },
      "newer_half": {
-      "trades": 158,
-      "win_rate": 0.468,
-      "avg_net_pct": 0.051,
-      "total_pct": 5.6,
+      "trades": 159,
+      "win_rate": 0.472,
+      "avg_net_pct": 0.054,
+      "total_pct": 6.1,
       "max_drawdown_pct": -18.1,
-      "t_stat": 0.35
+      "t_stat": 0.37
      },
      "all_thresholds_full_period": {
       "0.5%": {
@@ -581,28 +581,28 @@
        "t_stat": 0.47
       },
       "1%": {
-       "trades": 594,
-       "win_rate": 0.5,
-       "avg_net_pct": 0.037,
-       "total_pct": 16.3,
+       "trades": 595,
+       "win_rate": 0.501,
+       "avg_net_pct": 0.038,
+       "total_pct": 16.9,
        "max_drawdown_pct": -24.8,
-       "t_stat": 0.6
+       "t_stat": 0.61
       },
       "1.5%": {
-       "trades": 399,
-       "win_rate": 0.501,
-       "avg_net_pct": 0.047,
-       "total_pct": 14.4,
+       "trades": 400,
+       "win_rate": 0.502,
+       "avg_net_pct": 0.048,
+       "total_pct": 15.0,
        "max_drawdown_pct": -22.6,
-       "t_stat": 0.58
+       "t_stat": 0.6
       },
       "2%": {
-       "trades": 280,
-       "win_rate": 0.493,
-       "avg_net_pct": 0.058,
-       "total_pct": 13.0,
+       "trades": 281,
+       "win_rate": 0.495,
+       "avg_net_pct": 0.06,
+       "total_pct": 13.6,
        "max_drawdown_pct": -22.1,
-       "t_stat": 0.57
+       "t_stat": 0.59
       },
       "3%": {
        "trades": 115,
@@ -626,45 +626,45 @@
       "t_stat": 0.92
      },
      "newer_half": {
-      "trades": 212,
-      "win_rate": 0.491,
-      "avg_net_pct": 0.122,
-      "total_pct": 26.5,
+      "trades": 213,
+      "win_rate": 0.493,
+      "avg_net_pct": 0.124,
+      "total_pct": 27.0,
       "max_drawdown_pct": -14.4,
-      "t_stat": 1.16
+      "t_stat": 1.18
      },
      "all_thresholds_full_period": {
       "0.5%": {
        "trades": 803,
        "win_rate": 0.522,
        "avg_net_pct": 0.051,
-       "total_pct": 41.5,
+       "total_pct": 41.1,
        "max_drawdown_pct": -20.9,
        "t_stat": 1.14
       },
       "1%": {
-       "trades": 594,
+       "trades": 595,
        "win_rate": 0.534,
        "avg_net_pct": 0.092,
-       "total_pct": 64.1,
+       "total_pct": 64.7,
        "max_drawdown_pct": -18.0,
-       "t_stat": 1.71
+       "t_stat": 1.72
       },
       "1.5%": {
-       "trades": 399,
-       "win_rate": 0.519,
+       "trades": 400,
+       "win_rate": 0.52,
        "avg_net_pct": 0.104,
-       "total_pct": 45.5,
+       "total_pct": 46.1,
        "max_drawdown_pct": -14.4,
-       "t_stat": 1.49
+       "t_stat": 1.5
       },
       "2%": {
-       "trades": 280,
-       "win_rate": 0.507,
-       "avg_net_pct": 0.101,
-       "total_pct": 28.5,
+       "trades": 281,
+       "win_rate": 0.509,
+       "avg_net_pct": 0.102,
+       "total_pct": 29.0,
        "max_drawdown_pct": -11.7,
-       "t_stat": 1.12
+       "t_stat": 1.14
       },
       "3%": {
        "trades": 115,
@@ -681,22 +681,22 @@
   },
   {
    "name": "Brent crude \u2192 Indian fuel retailers (inverse)",
-   "days": 940,
-   "from": "2021-12-10",
+   "days": 939,
+   "from": "2021-12-13",
    "to": "2026-12-08",
    "corr_gap": 0.216,
-   "corr_intraday": 0.038,
+   "corr_intraday": 0.037,
    "variants": [
     {
      "trade": "open \u2192 close",
      "picked_threshold_pct": 1.5,
      "older_half": {
-      "trades": 228,
-      "win_rate": 0.513,
-      "avg_net_pct": 0.153,
-      "total_pct": 35.9,
+      "trades": 227,
+      "win_rate": 0.511,
+      "avg_net_pct": 0.15,
+      "total_pct": 35.0,
       "max_drawdown_pct": -20.7,
-      "t_stat": 1.22
+      "t_stat": 1.2
      },
      "newer_half": {
       "trades": 219,
@@ -708,28 +708,28 @@
      },
      "all_thresholds_full_period": {
       "0.5%": {
-       "trades": 758,
-       "win_rate": 0.491,
-       "avg_net_pct": 0.011,
-       "total_pct": -2.4,
+       "trades": 757,
+       "win_rate": 0.49,
+       "avg_net_pct": 0.01,
+       "total_pct": -3.1,
        "max_drawdown_pct": -42.2,
-       "t_stat": 0.18
+       "t_stat": 0.17
       },
       "1%": {
-       "trades": 595,
+       "trades": 594,
        "win_rate": 0.487,
-       "avg_net_pct": 0.054,
-       "total_pct": 27.2,
+       "avg_net_pct": 0.053,
+       "total_pct": 26.3,
        "max_drawdown_pct": -33.7,
-       "t_stat": 0.8
+       "t_stat": 0.78
       },
       "1.5%": {
-       "trades": 447,
-       "win_rate": 0.481,
-       "avg_net_pct": 0.038,
-       "total_pct": 10.8,
+       "trades": 446,
+       "win_rate": 0.48,
+       "avg_net_pct": 0.037,
+       "total_pct": 10.0,
        "max_drawdown_pct": -32.5,
-       "t_stat": 0.46
+       "t_stat": 0.44
       },
       "2%": {
        "trades": 319,
@@ -770,28 +770,28 @@
      },
      "all_thresholds_full_period": {
       "0.5%": {
-       "trades": 758,
+       "trades": 757,
        "win_rate": 0.526,
-       "avg_net_pct": 0.012,
-       "total_pct": 0.4,
+       "avg_net_pct": 0.011,
+       "total_pct": -0.1,
        "max_drawdown_pct": -42.5,
-       "t_stat": 0.22
+       "t_stat": 0.2
       },
       "1%": {
-       "trades": 595,
-       "win_rate": 0.528,
-       "avg_net_pct": 0.049,
-       "total_pct": 25.3,
+       "trades": 594,
+       "win_rate": 0.527,
+       "avg_net_pct": 0.048,
+       "total_pct": 24.7,
        "max_drawdown_pct": -34.6,
-       "t_stat": 0.81
+       "t_stat": 0.8
       },
       "1.5%": {
-       "trades": 447,
-       "win_rate": 0.512,
-       "avg_net_pct": 0.067,
-       "total_pct": 28.0,
+       "trades": 446,
+       "win_rate": 0.511,
+       "avg_net_pct": 0.066,
+       "total_pct": 27.4,
        "max_drawdown_pct": -32.0,
-       "t_stat": 0.94
+       "t_stat": 0.92
       },
       "2%": {
        "trades": 319,
