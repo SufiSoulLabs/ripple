@@ -1,10 +1,10 @@
-# Ripple posts — 2026-12-11 23:29 UTC
+# Ripple posts — 2026-12-12 14:47 UTC
 
-## Crude Prices Plunge to 4-Month Low as Traders Assess 2027 Oil Surplus
+## Brent falls 6% on Dec 11 after US House votes to curb US involvement in Iran war
 
 ### Post
 
-🌊 The news: Crude Prices Plunge to 4-Month Low as Traders Assess 2027 Oil Surplus
+🌊 The news: Brent falls 6% on Dec 11 after US House votes to curb US involvement in Iran war
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -21,8 +21,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Crude Prices Plunge to 4-Month Low as Traders Assess 2027 Oil Surplus
-Source: Nasdaq
+📰 Brent falls 6% on Dec 11 after US House votes to curb US involvement in Iran war
+Source: Nation Thailand
 
 ▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
 ▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
@@ -30,17 +30,53 @@ Source: Nasdaq
 ▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
 ▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMimwFBVV95cUxQTjJwdFNkbC03a2NrSEg0NHhNWlhGZGYyQm9LVHc4M3FfOGJWZHhNQ3QtaTRtQ1k0SWNoOHNfZElWQUtnZ1dTRVJ2TTRnc2pzWExtdUpPZ1diV2Vqell2SVI5RDBPSjQ4T2sxeTBHdEpnZDhYVzRDQjlLQmh2eHZqaEczSjczb1RKODBFS21BYlJJRTZudXliOVlndw?oc=5
+https://news.google.com/rss/articles/CBMiX0FVX3lxTE5YZWc4N1Y4MXZiWnlwVkd1WlQzVTIwa3ZXckVQdERCV2FjUUFlYjY5MWsxQ1UzcFJ5WHlZRHcyZVAtN2NfNnVwbXhrNHl3NnpsZUxleVQ5Ukp2VFk1Tk1N?oc=5
 
 Research & education only. Not investment advice.
 
 ---
 
-## Oil Prices Drop 4% after Qatar, Bessent Raise Hopes of a US-Iran Deal
+## US EIA Hikes Oil Price Forecasts Again as Iran War Drains Global Stockpile
 
 ### Post
 
-🌊 The news: Oil Prices Drop 4% after Qatar, Bessent Raise Hopes of a US-Iran Deal
+🌊 The news: US EIA Hikes Oil Price Forecasts Again as Iran War Drains Global Stockpile
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 US EIA Hikes Oil Price Forecasts Again as Iran War Drains Global Stockpile
+Source: EnergyNow.com
+
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMiqAFBVV95cUxPLUtNdFF5SVVvSHJ5clNhTTg2NGthUEM5UmNkYU95UENtUFdWTzRBUWJ3TDJ6ZE1Ibk55V3pGaU9nM2JoNVVaa2tmQ2RCb1haRnlRNUhqMkRHVkJPc2ZOcjJPV0pQbWROanNOWEtTYXJRbzJXTXh5c0FFdFFhZW1WaEJ2UEJxYzVCRm13YUFNMlZ2ZFQ4U1gxWVpJOE1IN3dRb1NmanJrMTA?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## Oil prices fall 4%, hitting lowest level since August
+
+### Post
+
+🌊 The news: Oil prices fall 4%, hitting lowest level since August
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -57,8 +93,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Oil Prices Drop 4% after Qatar, Bessent Raise Hopes of a US-Iran Deal
-Source: EnergyNow.com
+📰 Oil prices fall 4%, hitting lowest level since August
+Source: Fox News
 
 ▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
 ▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
@@ -66,7 +102,7 @@ Source: EnergyNow.com
 ▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
 ▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMilwFBVV95cUxPRjZicmtPeG9nUzk1bG9iLVhUS2ppUllzcGhEVDdGWUV5UkZtWUEwUUQyYmttTl81SFNxa3BOM09KaFpIU1VkcG84N0NhUW5oOTFNSkdHUHhka0drVDl6czUzdjRMd3F0djJhRWNNS3F2UEtrUDJNc3I2Z0dzWC1MS2g0Vk1kS0xoc2pQTHVQZ1pUTUl0dWw4?oc=5
+https://news.google.com/rss/articles/CBMiVkFVX3lxTFBobVNyYXRPRWxNMzRhdjlKeF9YX09tY1hRZlpDdFNuLUN0VDk1THNMbFVkd2pEYnJBV01xNnM2bmt5TWZpVjY0UHBialJxZzlBN2RUN01R?oc=5
 
 Research & education only. Not investment advice.
 
@@ -180,42 +216,6 @@ Research & education only. Not investment advice.
 
 ---
 
-## Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war
-
-### Post
-
-🌊 The news: Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Gadi Eisenkot’s rise to power in Israel sends oil prices tumbling as traders bet on end to Iran war
-Source: MarketWatch
-
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMi6AFBVV95cUxPbUpqTlplejM1ODlmLW5GUU9EOFZuZThnZEV2QjFuUTNNU3YwRV9rbjdHUVVONFBMNDBaTkxmN1N1X3IzVmdBMnRWSjJpeDRSLW1qaFdwb2hoazZ6OGJQQk8xZFAwaWxSZnBjcDJaSEs2VDR6TE85b1BuejNQREZ0NlVPM3dLVUhxeDVLR0xhUExmVE1rVWlaTEZ3V2JtWjhzZURVRHhobGFyeXJDX1JOTDlyOTVmMmk2aUNVNVdJek1CUWJ4Yko1eWFHTXpEaWpVdV95dlY1eGZPQzhiLWNiZ1dRb2dFQWFG?oc=5
-
-Research & education only. Not investment advice.
-
----
-
 ## BOE Report Daily Wrap – Tamarack’s Clearwater transformation, U.S. natural gas hits 10-month high and Barclays raises 2027 oil price forecast
 
 ### Post
@@ -252,82 +252,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Oil Prices Settle More Than 1% Higher, Log Strongest Month Since March
+## Algorithmic selling spree and fading geopolitical premium drive international oil prices down 6% overnight, hitting a four-month low.
 
 ### Post
 
-🌊 The news: Oil Prices Settle More Than 1% Higher, Log Strongest Month Since March
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Oil Prices Settle More Than 1% Higher, Log Strongest Month Since March
-Source: EnergyNow.com
-
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMikAFBVV95cUxPa1hxYUNYOVNkdlVySWM0cDd2VnBIOFY5MU56eWRhTzZvSjNBNDFjYzhzSnB2TS03V01tTUtRMU9pZURsaVdUR3BGa0VIS3VwMTA3QVR6ZWdEOGtyT1BNRUxqUXNyRnBsU2J1Mk10bjZtazlFelZCek8zSy1obXN5VzBGQlU3bnhzWHU2QU1xdGM?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## US Revises Foreign Worker Wage Rules, Raises H-1B Salary Thresholds
-
-### Post
-
-🌊 The news: US Revises Foreign Worker Wage Rules, Raises H-1B Salary Thresholds
-
-The hidden link nobody's talking about:
-US work-visa (H-1B) restrictions → TCS
-
-• Indian IT uses H-1B visas to staff US projects; tighter rules or higher fees raise costs.
-
-Also in the ripple: Infosys ▼, Wipro ▼, HCLTech ▼, Tech Mahindra ▼
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 US Revises Foreign Worker Wage Rules, Raises H-1B Salary Thresholds
-Source: BW Businessworld
-
-▼ TCS (NSE:TCS) [IN] — headwind, via US work-visa (H-1B) restrictions
-▼ Infosys (NSE:INFY) [IN] — headwind, via US work-visa (H-1B) restrictions
-▼ Wipro (NSE:WIPRO) [IN] — headwind, via US work-visa (H-1B) restrictions
-▼ HCLTech (NSE:HCLTECH) [IN] — headwind, via US work-visa (H-1B) restrictions
-▼ Tech Mahindra (NSE:TECHM) [IN] — headwind, via US work-visa (H-1B) restrictions
-
-https://news.google.com/rss/articles/CBMirgFBVV95cUxOZ09uNDdQSWpqckZnemRXaEdSRjYzTC1NSXNaeWtvYmZKTmFJZWNiby1pNlVBUlNaOXZsaTBRZWZWYWdPMHFRT2Q5WUpaRTRfbkF5Tk5maml4VFowRVZxalNDWUFDWHNXRENiV3Nnem9JdEt2NzBaM3FrZUJXOXdhQXczLWdDMXhTczhuSm9QeUdpTTNHOXRMbW9pRjlLNkpBN19GWWpTdkwtTGtpLVE?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Oil Price Plunge of 6% Sparks Rally as Nasdaq Closes Higher, Dow Sole Decliner
-
-### Post
-
-🌊 The news: Oil Price Plunge of 6% Sparks Rally as Nasdaq Closes Higher, Dow Sole Decliner
+🌊 The news: Algorithmic selling spree and fading geopolitical premium drive international oil prices down 6% overnight, hitting a four-month low.
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -344,8 +273,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Oil Price Plunge of 6% Sparks Rally as Nasdaq Closes Higher, Dow Sole Decliner
-Source: BigGo Finance
+📰 Algorithmic selling spree and fading geopolitical premium drive international oil prices down 6% overnight, hitting a four-month low.
+Source: 富途牛牛
 
 ◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
 ◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
@@ -353,7 +282,77 @@ Source: BigGo Finance
 ◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMidkFVX3lxTE11MWpkbHZEVThmZVpPQXM1aVdHNkVOeDhrNmcyek1xQjFLNm5uUEpLdWFvSDBJemhqVlozQTNvaUQ2WG5IcnJiekNDaFBqdFY0SFJSUFZhQ18teWZ0SkIzVVZybjh0cVlQdEJETnBLQU5XVmM5dWc?oc=5
+https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbllxNENMZTczSGJQemFCMjBINUJnQXR4a2lHM2dDMzNFNEdva0d4NFg3ZlFZcTNMT1FMRUkwaXhoWkFndEpnNWhiTGRDUWxtSWt6OFhHU2plUzF6dWJ1OEV6X3BSNzB2b3RYaWNxdl85VkhzcTQ2V01wMHN3eDRoWGstek1qMDZwdjNXM01tVWNFN0pHTnhxUkVrTXBJVk1kWEQ4Y3RuT3dnN0pwQW4tV085Rzhua3pwOVYtVTByWWcxZw?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## DOL Raises Prevailing Wages for H-1B and PERM Filings
+
+### Post
+
+🌊 The news: DOL Raises Prevailing Wages for H-1B and PERM Filings
+
+The hidden link nobody's talking about:
+US work-visa (H-1B) restrictions → TCS
+
+• Indian IT uses H-1B visas to staff US projects; tighter rules or higher fees raise costs.
+
+Also in the ripple: Infosys ▼, Wipro ▼, HCLTech ▼, Tech Mahindra ▼
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 DOL Raises Prevailing Wages for H-1B and PERM Filings
+Source: Immigration Blog
+
+▼ TCS (NSE:TCS) [IN] — headwind, via US work-visa (H-1B) restrictions
+▼ Infosys (NSE:INFY) [IN] — headwind, via US work-visa (H-1B) restrictions
+▼ Wipro (NSE:WIPRO) [IN] — headwind, via US work-visa (H-1B) restrictions
+▼ HCLTech (NSE:HCLTECH) [IN] — headwind, via US work-visa (H-1B) restrictions
+▼ Tech Mahindra (NSE:TECHM) [IN] — headwind, via US work-visa (H-1B) restrictions
+
+https://news.google.com/rss/articles/CBMiogFBVV95cUxQdU9hV2w3VGtRZVBBaDI4RWR4dlhoUHhLaVlNdDBLMndsVWsyZ3NyZ3pPLXd4MEZIWl9JRzRGMjVsYWdLQWF2OTJrYUU5NjhyWUZQTFdoU00tSlJnY2xybXVBNVc5d3QzTnpGX2JfYUltZmhYUHZBTEVSWmFuQmFNZHFZUkJueWxJcERfN2FtbXI3TVlCeVpGenk2RVpGZWtUcVE?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## Rupee Rises 8 Paise To 92.65 On Lower Oil Prices
+
+### Post
+
+🌊 The news: Rupee Rises 8 Paise To 92.65 On Lower Oil Prices
+
+The hidden link nobody's talking about:
+Crude oil price → Indian Oil
+
+• Fuel retailers' margins shrink when crude rises faster than pump prices.
+
+Also in the ripple: BPCL ▲, HPCL ▲, ONGC ▼, IndiGo (InterGlobe Aviation) ▲
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Rupee Rises 8 Paise To 92.65 On Lower Oil Prices
+Source: BW Businessworld
+
+▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
+▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
+▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
+▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
+▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMirAFBVV95cUxPenNPaXpkNjBtT193bGEyeDBNdjVuRFRmNHBZcXFaOTZoX181SEU3Y1JYOUxfOHlwWkFVam1PUEJHWEdfamFVXzlCRjN1R2tfNjBVUVpzY0RIeWxWUEkyRmplMFRxdU9NMUVGTTVnMUhCWEQ0TXB3ZUN3WWZuWnJIMVVhQ0JIU1BNZ1MyZHp1cWZ6b3ByQ1hQaEpRSGhsc0NfMkdyblp4TWwzVGNH?oc=5
 
 Research & education only. Not investment advice.
 
