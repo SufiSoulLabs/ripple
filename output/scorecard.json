@@ -1,19 +1,19 @@
 {
  "overall": {
   "1": {
-   "n": 6892,
+   "n": 6899,
    "hit_rate": 0.527,
    "avg_edge_pct": 0.21,
    "enough_data": true
   },
   "3": {
-   "n": 6310,
+   "n": 6315,
    "hit_rate": 0.54,
    "avg_edge_pct": 0.61,
    "enough_data": true
   },
   "7": {
-   "n": 4889,
+   "n": 4896,
    "hit_rate": 0.589,
    "avg_edge_pct": 0.91,
    "enough_data": true
@@ -22,40 +22,40 @@
  "by_effect": {
   "tailwind": {
    "1": {
-    "n": 3188,
+    "n": 3192,
     "hit_rate": 0.566,
-    "avg_edge_pct": 0.68,
+    "avg_edge_pct": 0.69,
     "enough_data": true
    },
    "3": {
     "n": 2877,
-    "hit_rate": 0.552,
+    "hit_rate": 0.553,
     "avg_edge_pct": 1.55,
     "enough_data": true
    },
    "7": {
-    "n": 2169,
-    "hit_rate": 0.576,
+    "n": 2174,
+    "hit_rate": 0.577,
     "avg_edge_pct": 1.39,
     "enough_data": true
    }
   },
   "headwind": {
    "1": {
-    "n": 3704,
+    "n": 3707,
     "hit_rate": 0.494,
-    "avg_edge_pct": -0.19,
+    "avg_edge_pct": -0.2,
     "enough_data": true
    },
    "3": {
-    "n": 3433,
-    "hit_rate": 0.531,
+    "n": 3438,
+    "hit_rate": 0.53,
     "avg_edge_pct": -0.18,
     "enough_data": true
    },
    "7": {
-    "n": 2720,
-    "hit_rate": 0.599,
+    "n": 2722,
+    "hit_rate": 0.598,
     "avg_edge_pct": 0.52,
     "enough_data": true
    }
@@ -571,19 +571,19 @@
     "1": {
      "n": 85,
      "hit_rate": 0.541,
-     "avg_edge_pct": 0.09,
+     "avg_edge_pct": 0.07,
      "enough_data": true
     },
     "3": {
      "n": 77,
-     "hit_rate": 0.494,
-     "avg_edge_pct": 0.06,
+     "hit_rate": 0.506,
+     "avg_edge_pct": 0.08,
      "enough_data": true
     },
     "7": {
      "n": 54,
      "hit_rate": 0.444,
-     "avg_edge_pct": -0.8,
+     "avg_edge_pct": -0.78,
      "enough_data": true
     }
    }
@@ -824,13 +824,13 @@
     "1": {
      "n": 60,
      "hit_rate": 0.5,
-     "avg_edge_pct": 0.18,
+     "avg_edge_pct": 0.17,
      "enough_data": true
     },
     "3": {
      "n": 54,
      "hit_rate": 0.5,
-     "avg_edge_pct": -0.04,
+     "avg_edge_pct": -0.03,
      "enough_data": true
     },
     "7": {
@@ -980,24 +980,24 @@
    }
   },
   {
-   "link": "Nvidia → TSMC → Semiconductor supply → Apple",
+   "link": "TSMC → Semiconductor supply → Apple → Foxconn",
    "stats": {
     "1": {
-     "n": 50,
-     "hit_rate": 0.5,
-     "avg_edge_pct": -0.03,
+     "n": 54,
+     "hit_rate": 0.463,
+     "avg_edge_pct": 0.18,
      "enough_data": true
     },
     "3": {
-     "n": 46,
-     "hit_rate": 0.5,
-     "avg_edge_pct": -0.02,
+     "n": 49,
+     "hit_rate": 0.408,
+     "avg_edge_pct": 0.44,
      "enough_data": true
     },
     "7": {
-     "n": 36,
-     "hit_rate": 0.5,
-     "avg_edge_pct": 0.03,
+     "n": 31,
+     "hit_rate": 0.516,
+     "avg_edge_pct": 0.92,
      "enough_data": true
     }
    }
@@ -1014,7 +1014,7 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": 0.00195,
+     "excess": 0.01283,
      "hit": true
     }
    }
@@ -1029,7 +1029,7 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": 0.00684,
+     "excess": 0.01791,
      "hit": true
     }
    }
@@ -1044,7 +1044,7 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": -0.01014,
+     "excess": -0.01092,
      "hit": true
     }
    }
@@ -1059,7 +1059,7 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": -0.01014,
+     "excess": -0.01092,
      "hit": true
     }
    }
@@ -1074,7 +1074,7 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": 0.00684,
+     "excess": 0.01791,
      "hit": false
     }
    }
@@ -1089,7 +1089,7 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": -0.01014,
+     "excess": -0.01092,
      "hit": false
     }
    }
@@ -1179,7 +1179,7 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": 0.00195,
+     "excess": 0.01283,
      "hit": false
     }
    }
@@ -1209,7 +1209,7 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": 0.00684,
+     "excess": 0.01791,
      "hit": false
     }
    }
@@ -1611,6 +1611,6 @@
   3,
   7
  ],
- "generated": "2026-12-11T16:26:37.165111+00:00",
- "alerts_logged": 2405
+ "generated": "2026-12-12T15:36:58.658448+00:00",
+ "alerts_logged": 2473
 }
