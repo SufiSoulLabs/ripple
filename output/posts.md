@@ -1,4 +1,40 @@
-# Ripple posts — 2026-12-13 05:57 UTC
+# Ripple posts — 2026-12-13 21:33 UTC
+
+## JetBlue Airways (JBLU) Could Be 15% Undervalued Following The Oil Price Drop
+
+### Post
+
+🌊 The news: JetBlue Airways (JBLU) Could Be 15% Undervalued Following The Oil Price Drop
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 JetBlue Airways (JBLU) Could Be 15% Undervalued Following The Oil Price Drop
+Source: Yahoo! Finance Canada
+
+▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
+▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
+▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
+▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
+▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMihAFBVV95cUxQR3FXWGt4UlhJM01rWDBSZ2dhUVc3Uk1qRHZWQTBoYVRDR0Mxbi1jdFBiMmxfdXlTRUVBbFlnckxsek9MbWF6T2tfVldZY1NnaUpYRkRneFlXajlrcmVMRnh3bEJkYURuN0d4X2kwbUtaZ0pKOUEtbkUwc3JmbUdSQW1wbjI?oc=5
+
+Research & education only. Not investment advice.
+
+---
 
 ## Brent Crude Drops 7% to $84 as Middle East Risks Ease
 
@@ -180,11 +216,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Global crude oil prices witness mixed trend in international markets
+## Australian Shares Set to Rise on Falling Oil Prices
 
 ### Post
 
-🌊 The news: Global crude oil prices witness mixed trend in international markets
+🌊 The news: Australian Shares Set to Rise on Falling Oil Prices
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -201,8 +237,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Global crude oil prices witness mixed trend in international markets
-Source: News On AIR
+📰 Australian Shares Set to Rise on Falling Oil Prices
+Source: Sharecafe
 
 ◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
 ◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
@@ -210,7 +246,7 @@ Source: News On AIR
 ◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMimgFBVV95cUxQYW4xOHB2YXdDWUx3OWQzVzAxelJPSHNjeTZGVEpISEJkeEVjWjZET2JwNDhYaXBCNkEyNnhtRURXTnp0eUZKM0Z5OTZCVk5UR0FrTkFXSlFsZXN3STJRcU16WWotQXp3ektsZHB4TDZKS3BEdnl2UUVqeFNiTkdqM3BWZEVPNnBIOTV0WDRqTTlDOHVqYS0zLWJn?oc=5
+https://news.google.com/rss/articles/CBMilwFBVV95cUxNYTEwYWJTNDFHbWFWVWdfYTRuMUc0TjcwVm1tcFlEUVN1THltTmc5Qk53Y3RRQVZRYmk5cEQ0Sm9oZW1LZmJEejFWLUxNRVJzQ2V6MVRQRDQ5QlEzMlU4Qkpaak1SZFJvcFRuRWRuVkxkVXdiVFN1Nlc5OWNZdjlMMFd5YVFtS3NMVmI5TjhSVlhJMU9iMXZV?oc=5
 
 Research & education only. Not investment advice.
 
@@ -287,16 +323,15 @@ Research & education only. Not investment advice.
 
 ---
 
-## Hormuz tensions escalate as tankers come under attack, Iran faces wartime energy crunch
+## China fuels surge in Russian oil price to fund Putin’s war machine
 
 ### Post
 
-🌊 The news: Hormuz tensions escalate as tankers come under attack, Iran faces wartime energy crunch
+🌊 The news: China fuels surge in Russian oil price to fund Putin’s war machine
 
 The hidden link nobody's talking about:
-Strait of Hormuz tension → Crude oil price → Indian rupee strength → TCS
+Crude oil price → Indian rupee strength → TCS
 
-• About a fifth of the world's oil passes through the Strait of Hormuz.
 • India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
 • IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
 
@@ -309,51 +344,16 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Hormuz tensions escalate as tankers come under attack, Iran faces wartime energy crunch
-Source: Pakistan Today
+📰 China fuels surge in Russian oil price to fund Putin’s war machine
+Source: The Telegraph
 
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Strait of Hormuz tension → Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMiygFBVV95cUxNVUxVb0JENnFUTFJjVWdIeEkwamRTVVRXRlYyaWRWZWZlRTJ2UmRlWk1zeVdBQk1SWmZ2VUZkT3FETWVkT09xR2VHT0dNZ3JDMDJwMFc0cHpOMlE1Tk9va3hyRDMzV2FTaE5xTTJwOVhLU29ZSGx3UWx4LUdkQklid0xERlh5UWctVlFfQ01jQ1NEYzMzQmJJQ21POWdMYUQxeE1BdW9aUGRWYWpoT1luWmNDQ0NmcnJMOW9TU2hVZ2V2blpmYk1faHVn?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## US raises wage requirements for H-1B, employment visas
-
-### Post
-
-🌊 The news: US raises wage requirements for H-1B, employment visas
-
-The hidden link nobody's talking about:
-US work-visa (H-1B) restrictions → TCS
-
-• Indian IT uses H-1B visas to staff US projects; tighter rules or higher fees raise costs.
-
-Also in the ripple: Infosys ▼, Wipro ▼, HCLTech ▼, Tech Mahindra ▼
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 US raises wage requirements for H-1B, employment visas
-Source: New India Abroad
-
-▼ TCS (NSE:TCS) [IN] — headwind, via US work-visa (H-1B) restrictions
-▼ Infosys (NSE:INFY) [IN] — headwind, via US work-visa (H-1B) restrictions
-▼ Wipro (NSE:WIPRO) [IN] — headwind, via US work-visa (H-1B) restrictions
-▼ HCLTech (NSE:HCLTECH) [IN] — headwind, via US work-visa (H-1B) restrictions
-▼ Tech Mahindra (NSE:TECHM) [IN] — headwind, via US work-visa (H-1B) restrictions
-
-https://news.google.com/rss/articles/CBMipwFBVV95cUxNLWx6TURPcE1pYWR0dXYxdFd2RXR0WExNTWhYN3Nqd3BJR2JLcGtjMy10bzVLNF80clhzM0pFRTA5OUtVUHMwdFVURUFzZnVheGJXM1RPdGVvc1BBVHB1eU5FbUloZ2liclEwelhOUG9kTklKR05BN29LUng3RG1CZGJldzhjVHltNlNNekxRQWIwblVEMk9YV1FVTXU1YUh6VW94bHBKTQ?oc=5
+https://news.google.com/rss/articles/CBMirAFBVV95cUxOcEluaVphLWFUZ19TbXdQMUJUdFRncTEwbEJOcnFVUkhNc0JWVHhhcWp2ZHRsS29ZVUpjSC1CSDVkM3BJbjdWUm5TTGp6MURURWY4OFl0R085dWlfR1owQVRBcjQ4Umd2Y1Jxd1pOeTUzaUJMcXZuYlJ0MjhTRkFGUzFFaFdQTFBHZ3Y4ZVhRTzNsdS15Q1hiZnB6Umlkd1YtMmVRejZkbjZvb1h0?oc=5
 
 Research & education only. Not investment advice.
 
