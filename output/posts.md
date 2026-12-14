@@ -1,10 +1,10 @@
-# Ripple posts — 2026-12-13 21:33 UTC
+# Ripple posts — 2026-12-14 14:02 UTC
 
-## JetBlue Airways (JBLU) Could Be 15% Undervalued Following The Oil Price Drop
+## Fossil fuels: 3 calls as oil & gas prices move lower
 
 ### Post
 
-🌊 The news: JetBlue Airways (JBLU) Could Be 15% Undervalued Following The Oil Price Drop
+🌊 The news: Fossil fuels: 3 calls as oil & gas prices move lower
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -21,8 +21,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 JetBlue Airways (JBLU) Could Be 15% Undervalued Following The Oil Price Drop
-Source: Yahoo! Finance Canada
+📰 Fossil fuels: 3 calls as oil & gas prices move lower
+Source: ing think
 
 ▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
 ▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
@@ -30,79 +30,7 @@ Source: Yahoo! Finance Canada
 ▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
 ▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMihAFBVV95cUxQR3FXWGt4UlhJM01rWDBSZ2dhUVc3Uk1qRHZWQTBoYVRDR0Mxbi1jdFBiMmxfdXlTRUVBbFlnckxsek9MbWF6T2tfVldZY1NnaUpYRkRneFlXajlrcmVMRnh3bEJkYURuN0d4X2kwbUtaZ0pKOUEtbkUwc3JmbUdSQW1wbjI?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Brent Crude Drops 7% to $84 as Middle East Risks Ease
-
-### Post
-
-🌊 The news: Brent Crude Drops 7% to $84 as Middle East Risks Ease
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Brent Crude Drops 7% to $84 as Middle East Risks Ease
-Source: Dosya Haber
-
-▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
-▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
-▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
-▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
-▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMimgFBVV95cUxQVXAyN2pjN2hMOFZkZGc2LWtoVl9wTGtoVjdDNmIySzluRzg3MGEyaktkTnJabG9CejA5c0gxRGU4c3ZrYjdrM2lWQ3FSanNJZ0VRa3g3ZEdjSGFLdTFnT0FXaEppaF9uSE90a01CMjZsN2x5QnhDZ3YtNkxHTXpmamVzdWE5X3lTUDA5MG9kcnhoYjlkR0MtR3NB?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Citi Cuts Brent Forecasts as U.S.-Iran MoU Points to Strait of Hormuz Flow Normalization
-
-### Post
-
-🌊 The news: Citi Cuts Brent Forecasts as U.S.-Iran MoU Points to Strait of Hormuz Flow Normalization
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Citi Cuts Brent Forecasts as U.S.-Iran MoU Points to Strait of Hormuz Flow Normalization
-Source: EnergyNow.com
-
-▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
-▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
-▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
-▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
-▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMiugFBVV95cUxQWU1tQ1dtUFdyRTVQMmt4V0NUUEMwT19PTnVIcE5xd1ZaSjNrWDYzay1uejNFNUhaX0dOaWNxQUx0X3ZZNlZrR2ZXdHdiUnluYm4tYlhaeU4wUFRnRnVPb0FzS3lMWnY5UXNwbWtDdENCOWF6eHV4Sl96RDQtNVRxQ2lRUmZhOGFRSjRQYm1mN3NnTnVfaFRXU2VfT25XVGd6Sk5fdnd6TW5ablpPZHV5b1ZPd1Vjd0VTbWc?oc=5
+https://news.google.com/rss/articles/CBMimwFBVV95cUxPUFpvVEtlcnlYbkdUYTIzVENIaHluclo4aUtjZGVXeUZlUXlVMXAwSEwzYmFaY2ZHTzlCR3l1Xy1LVFVJRDJzQUhtcjhlZHBRU2JpNmdkY1ZzNUlFQXZndENON0xpZ0ptMEdvSHM0TDBheWpGTk9vRTM0WHdGbWd2RnFpT2p3YlpWTHlCbVRLR2QxYmpOcVdWRjh5QQ?oc=5
 
 Research & education only. Not investment advice.
 
@@ -180,11 +108,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## BOE Report Daily Wrap – Tamarack’s Clearwater transformation, U.S. natural gas hits 10-month high and Barclays raises 2027 oil price forecast
+## Brent Crude Drops 7% to $84 as Middle East Risks Ease
 
 ### Post
 
-🌊 The news: BOE Report Daily Wrap – Tamarack’s Clearwater transformation, U.S. natural gas hits 10-month high and Barclays raises 2027 oil price forecast
+🌊 The news: Brent Crude Drops 7% to $84 as Middle East Risks Ease
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -192,7 +120,7 @@ Crude oil price → Indian rupee strength → TCS
 • India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
 • IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
 
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
 
 ▲ possible tailwind ▼ possible headwind ◆ exposed
 Research & education only. Not investment advice.
@@ -201,26 +129,62 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 BOE Report Daily Wrap – Tamarack’s Clearwater transformation, U.S. natural gas hits 10-month high and Barclays raises 2027 oil price forecast
-Source: BOE Report
+📰 Brent Crude Drops 7% to $84 as Middle East Risks Ease
+Source: Dosya Haber
 
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
+▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
+▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
+▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
+▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
+▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMi_wFBVV95cUxQbk5QYWRrUmdVaGdDQWlLMENBVEpRcGE1ejBfUEFWQ1BvVmp4b0IyRVRFLTJmLVVIRzNUTTBEcVFBNkdyREVXLWlqY3hQbkVxaEtXVVVONUhSN1JfN1daVVV1cXhDbW5MQ1FtSWphZFp1Zy03N05XYUxkZ0Y2eUF2cThQSUowX2xsTVhFdzkxTEl4MUthRF9XYXJnX21LVWFIeVlLdlpianA0SGtHWXpQSnBfbGFHcU8tQndXQkRZby1iSlVWYk1XX1poZVBRWW5rSFpsRGhkejdNdWUwR2JMRWxsNmw3YWVkd1lRZmUxbGEwbk1IeERPYUJvUmVnejTSAYQCQVVfeXFMT3MxXzlVLU1HMzBQekZXMl8tcXFkb0hyUmlrbENEUEdSX25JS0JvUXd6VVY5dkNpY0xEb0g4VUkyUzRaS05qQXUwUERSeE1zY2ZzZ0lZang4ekNmcndPSjVzSnQ3Z0lmamtObHpEZG5hM1h3NE84ODdXNXFJcmNaVnc4WEpuekpkOEotZnNuYjRHemQ5VDhLdlcxcm85NldIbFdIaWZ5X1FzQzZMcXhaX3BMX3gzLVNSVjB2RkxEUEwzZnc1elVoSnBjOXBlRDB5Zy1JNzBtWVJ3WWNaSmZmRW1jckVtMHlsWW82bTFrLVdwNFFWaTlaXzZPT28tbnZZUm83T20?oc=5
+https://news.google.com/rss/articles/CBMimgFBVV95cUxQVXAyN2pjN2hMOFZkZGc2LWtoVl9wTGtoVjdDNmIySzluRzg3MGEyaktkTnJabG9CejA5c0gxRGU4c3ZrYjdrM2lWQ3FSanNJZ0VRa3g3ZEdjSGFLdTFnT0FXaEppaF9uSE90a01CMjZsN2x5QnhDZ3YtNkxHTXpmamVzdWE5X3lTUDA5MG9kcnhoYjlkR0MtR3NB?oc=5
 
 Research & education only. Not investment advice.
 
 ---
 
-## Australian Shares Set to Rise on Falling Oil Prices
+## JetBlue Airways (JBLU) Could Be 15% Undervalued Following The Oil Price Drop
 
 ### Post
 
-🌊 The news: Australian Shares Set to Rise on Falling Oil Prices
+🌊 The news: JetBlue Airways (JBLU) Could Be 15% Undervalued Following The Oil Price Drop
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 JetBlue Airways (JBLU) Could Be 15% Undervalued Following The Oil Price Drop
+Source: Yahoo! Finance Canada
+
+▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
+▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
+▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
+▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
+▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMihAFBVV95cUxQR3FXWGt4UlhJM01rWDBSZ2dhUVc3Uk1qRHZWQTBoYVRDR0Mxbi1jdFBiMmxfdXlTRUVBbFlnckxsek9MbWF6T2tfVldZY1NnaUpYRkRneFlXajlrcmVMRnh3bEJkYURuN0d4X2kwbUtaZ0pKOUEtbkUwc3JmbUdSQW1wbjI?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## Oil prices rebound from 4-month lows on renewed attacks in the Middle East region
+
+### Post
+
+🌊 The news: Oil prices rebound from 4-month lows on renewed attacks in the Middle East region
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -237,8 +201,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Australian Shares Set to Rise on Falling Oil Prices
-Source: Sharecafe
+📰 Oil prices rebound from 4-month lows on renewed attacks in the Middle East region
+Source: Yahoo Finance
 
 ◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
 ◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
@@ -246,7 +210,7 @@ Source: Sharecafe
 ◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMilwFBVV95cUxNYTEwYWJTNDFHbWFWVWdfYTRuMUc0TjcwVm1tcFlEUVN1THltTmc5Qk53Y3RRQVZRYmk5cEQ0Sm9oZW1LZmJEejFWLUxNRVJzQ2V6MVRQRDQ5QlEzMlU4Qkpaak1SZFJvcFRuRWRuVkxkVXdiVFN1Nlc5OWNZdjlMMFd5YVFtS3NMVmI5TjhSVlhJMU9iMXZV?oc=5
+https://news.google.com/rss/articles/CBMipAFBVV95cUxOWUp4MHRLNVBFdmZNTzRHNTEtNmNhbk5nMHRBMlJZZ0NvTVk2SUU1QjBxdEJacUtwMlRJSVg4YW9NYm0xQ2o1bGd1Qk14REdDR1FhMFVwMGVieG1qX0dqUFIwdzExamlSeDkybGxSUWozNHZVcVdTMEpMaWpFMzlPajRheGk1OEZ1ZWlMWm9ydUttLTduZV9RUXgyeWhhUUpEN2FrWA?oc=5
 
 Research & education only. Not investment advice.
 
@@ -354,6 +318,42 @@ Source: The Telegraph
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
 https://news.google.com/rss/articles/CBMirAFBVV95cUxOcEluaVphLWFUZ19TbXdQMUJUdFRncTEwbEJOcnFVUkhNc0JWVHhhcWp2ZHRsS29ZVUpjSC1CSDVkM3BJbjdWUm5TTGp6MURURWY4OFl0R085dWlfR1owQVRBcjQ4Umd2Y1Jxd1pOeTUzaUJMcXZuYlJ0MjhTRkFGUzFFaFdQTFBHZ3Y4ZVhRTzNsdS15Q1hiZnB6Umlkd1YtMmVRejZkbjZvb1h0?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## WTI Crude Oil Faces $80 Retest Raises Short Risk
+
+### Post
+
+🌊 The news: WTI Crude Oil Faces $80 Retest Raises Short Risk
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 WTI Crude Oil Faces $80 Retest Raises Short Risk
+Source: FXEmpire
+
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMinwFBVV95cUxONXZqUHhLY2w3azJYc285bXQteUJHTkw3MGNMZFV4OE5SSXJISU04c0FwekJfVFhGS1hMZGY4NnBIeW5KYW15bU9BdDE4Wml5bmhocktLYnNnOFRCY1VleHpySC1zY0t6b1ljbXlibzhjVUtLcnVaRFpxdFFnRmh2SXBTUmU3SGhqNlF0RmQ1TzFQaTZWWDFRb0ZFTnJBQ28?oc=5
 
 Research & education only. Not investment advice.
 
