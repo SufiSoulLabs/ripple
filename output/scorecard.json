@@ -1,62 +1,62 @@
 {
  "overall": {
   "1": {
-   "n": 7458,
-   "hit_rate": 0.523,
+   "n": 7481,
+   "hit_rate": 0.522,
    "avg_edge_pct": 0.19,
    "enough_data": true
   },
   "3": {
-   "n": 6626,
+   "n": 6642,
    "hit_rate": 0.539,
    "avg_edge_pct": 0.58,
    "enough_data": true
   },
   "7": {
-   "n": 5174,
-   "hit_rate": 0.586,
-   "avg_edge_pct": 0.88,
+   "n": 5207,
+   "hit_rate": 0.584,
+   "avg_edge_pct": 0.87,
    "enough_data": true
   }
  },
  "by_effect": {
   "tailwind": {
    "1": {
-    "n": 3483,
-    "hit_rate": 0.54,
-    "avg_edge_pct": 0.6,
+    "n": 3498,
+    "hit_rate": 0.538,
+    "avg_edge_pct": 0.59,
     "enough_data": true
    },
    "3": {
-    "n": 3025,
+    "n": 3031,
     "hit_rate": 0.544,
-    "avg_edge_pct": 1.42,
+    "avg_edge_pct": 1.41,
     "enough_data": true
    },
    "7": {
-    "n": 2328,
-    "hit_rate": 0.593,
-    "avg_edge_pct": 1.47,
+    "n": 2341,
+    "hit_rate": 0.592,
+    "avg_edge_pct": 1.44,
     "enough_data": true
    }
   },
   "headwind": {
    "1": {
-    "n": 3975,
-    "hit_rate": 0.507,
+    "n": 3983,
+    "hit_rate": 0.508,
     "avg_edge_pct": -0.17,
     "enough_data": true
    },
    "3": {
-    "n": 3601,
+    "n": 3611,
     "hit_rate": 0.535,
-    "avg_edge_pct": -0.12,
+    "avg_edge_pct": -0.11,
     "enough_data": true
    },
    "7": {
-    "n": 2846,
-    "hit_rate": 0.58,
-    "avg_edge_pct": 0.4,
+    "n": 2866,
+    "hit_rate": 0.579,
+    "avg_edge_pct": 0.41,
     "enough_data": true
    }
   }
@@ -569,21 +569,21 @@
    "link": "Nvidia → TSMC",
    "stats": {
     "1": {
-     "n": 91,
-     "hit_rate": 0.549,
-     "avg_edge_pct": 0.07,
+     "n": 95,
+     "hit_rate": 0.558,
+     "avg_edge_pct": 0.1,
      "enough_data": true
     },
     "3": {
-     "n": 82,
-     "hit_rate": 0.512,
+     "n": 85,
+     "hit_rate": 0.506,
      "avg_edge_pct": 0.08,
      "enough_data": true
     },
     "7": {
-     "n": 58,
-     "hit_rate": 0.448,
-     "avg_edge_pct": -0.72,
+     "n": 67,
+     "hit_rate": 0.493,
+     "avg_edge_pct": -0.19,
      "enough_data": true
     }
    }
@@ -796,6 +796,29 @@
    }
   },
   {
+   "link": "TSMC → Semiconductor supply → Apple",
+   "stats": {
+    "1": {
+     "n": 68,
+     "hit_rate": 0.5,
+     "avg_edge_pct": 0.15,
+     "enough_data": true
+    },
+    "3": {
+     "n": 60,
+     "hit_rate": 0.483,
+     "avg_edge_pct": -0.09,
+     "enough_data": true
+    },
+    "7": {
+     "n": 50,
+     "hit_rate": 0.48,
+     "avg_edge_pct": 0.28,
+     "enough_data": true
+    }
+   }
+  },
+  {
    "link": "TSMC → Semiconductor supply → Maruti Suzuki",
    "stats": {
     "1": {
@@ -814,29 +837,6 @@
      "n": 41,
      "hit_rate": 0.537,
      "avg_edge_pct": -0.06,
-     "enough_data": true
-    }
-   }
-  },
-  {
-   "link": "TSMC → Semiconductor supply → Apple",
-   "stats": {
-    "1": {
-     "n": 66,
-     "hit_rate": 0.5,
-     "avg_edge_pct": 0.16,
-     "enough_data": true
-    },
-    "3": {
-     "n": 57,
-     "hit_rate": 0.491,
-     "avg_edge_pct": -0.07,
-     "enough_data": true
-    },
-    "7": {
-     "n": 40,
-     "hit_rate": 0.525,
-     "avg_edge_pct": 0.38,
      "enough_data": true
     }
    }
@@ -1005,6 +1005,321 @@
  ],
  "recent": [
   {
+   "alert": "TSMC Stocks Fall 1.21% as Nvidia China Shipment Report Hits Taiwan Chip Shares",
+   "published": "2026-12-15T18:57:34+00:00",
+   "company": "Apple",
+   "symbol": "AAPL",
+   "effect": "headwind",
+   "link": "TSMC → Semiconductor supply → Apple",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.0016,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "Trade deal: India gets the certainty it needs – but that doesn’t mean lower US tariffs",
+   "published": "2026-12-15T12:56:43+00:00",
+   "company": "Apple",
+   "symbol": "AAPL",
+   "effect": "tailwind",
+   "link": "US import tariffs (general) → Apple",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.0016,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Nvidia Shares Erase Gains After Jensen Huang Returns as CEO",
+   "published": "2026-12-15T11:34:25+00:00",
+   "company": "TSMC",
+   "symbol": "TSM",
+   "effect": "tailwind",
+   "link": "Nvidia → TSMC",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.00365,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Nvidia Shares Erase Gains After Jensen Huang Returns as CEO",
+   "published": "2026-12-15T11:34:25+00:00",
+   "company": "Apple",
+   "symbol": "AAPL",
+   "effect": "tailwind",
+   "link": "Nvidia → TSMC → Semiconductor supply → Apple",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.0016,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Nvidia Shares Fall to Lowest Close Since May 2025",
+   "published": "2026-12-15T11:33:53+00:00",
+   "company": "TSMC",
+   "symbol": "TSM",
+   "effect": "headwind",
+   "link": "Nvidia → TSMC",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.00365,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "Nvidia Shares Fall to Lowest Close Since May 2025",
+   "published": "2026-12-15T11:33:53+00:00",
+   "company": "Apple",
+   "symbol": "AAPL",
+   "effect": "headwind",
+   "link": "Nvidia → TSMC → Semiconductor supply → Apple",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.0016,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "India’s 17% US tariff may give exporters an edge over Asian rivals",
+   "published": "2026-12-15T10:59:25+00:00",
+   "company": "Apple",
+   "symbol": "AAPL",
+   "effect": "headwind",
+   "link": "US import tariffs (general) → Apple",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.0016,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "Amazon eyes $8B Nvidia chip sale and leaseback deal to ease AI spending strain",
+   "published": "2026-12-15T09:17:48+00:00",
+   "company": "TSMC",
+   "symbol": "TSM",
+   "effect": "headwind",
+   "link": "Nvidia → TSMC",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.00365,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "AI spending boom continues, but investor concerns mount over funding and Nvidia support",
+   "published": "2026-12-15T09:06:15+00:00",
+   "company": "TSMC",
+   "symbol": "TSM",
+   "effect": "tailwind",
+   "link": "AI / data-centre spending → TSMC",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.00365,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Copper Falls to One-Year Low on AI Spending Doubts and Fed Hikes",
+   "published": "2026-12-15T07:47:00+00:00",
+   "company": "Nvidia",
+   "symbol": "NVDA",
+   "effect": "tailwind",
+   "link": "AI / data-centre spending → Nvidia",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.01852,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Copper Falls to One-Year Low on AI Spending Doubts and Fed Hikes",
+   "published": "2026-12-15T07:47:00+00:00",
+   "company": "TSMC",
+   "symbol": "TSM",
+   "effect": "tailwind",
+   "link": "AI / data-centre spending → TSMC",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.00365,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "India-US trade deal: 17% US tariff on eligible Indian goods, USD 500 billion trade goal and what the first-phase pact means for exporters and jobs",
+   "published": "2026-12-15T07:25:00+00:00",
+   "company": "Apple",
+   "symbol": "AAPL",
+   "effect": "headwind",
+   "link": "US import tariffs (general) → Apple",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.0016,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "India-US Trade Deal Impact: Avanti Feeds Share Price Climbs; Gokaldas Exports Gain On Lower US Tariffs",
+   "published": "2026-12-15T06:12:57+00:00",
+   "company": "Apple",
+   "symbol": "AAPL",
+   "effect": "tailwind",
+   "link": "US import tariffs (general) → Apple",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.0016,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "US tariffs lift prices, curb consumer buying: Fed",
+   "published": "2026-12-15T03:33:35+00:00",
+   "company": "Apple",
+   "symbol": "AAPL",
+   "effect": "headwind",
+   "link": "US import tariffs (general) → Apple",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.0016,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "TSMC reports November revenue jumped 63.5% from a year earlier",
+   "published": "2026-12-15T02:16:01+00:00",
+   "company": "Apple",
+   "symbol": "AAPL",
+   "effect": "tailwind",
+   "link": "TSMC → Semiconductor supply → Apple",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.0016,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Huawei chip surge to drive domestic shift in China AI spending: Nomura",
+   "published": "2026-12-15T02:00:13+00:00",
+   "company": "Nvidia",
+   "symbol": "NVDA",
+   "effect": "tailwind",
+   "link": "AI / data-centre spending → Nvidia",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.01852,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Huawei chip surge to drive domestic shift in China AI spending: Nomura",
+   "published": "2026-12-15T02:00:13+00:00",
+   "company": "TSMC",
+   "symbol": "TSM",
+   "effect": "tailwind",
+   "link": "AI / data-centre spending → TSMC",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.00365,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Market Today: Oracle Beats Guidance, Nvidia Slides, AI Spending Debate",
+   "published": "2026-12-14T23:01:56+00:00",
+   "company": "TSMC",
+   "symbol": "TSM",
+   "effect": "headwind",
+   "link": "Nvidia → TSMC",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.00365,
+     "hit": true
+    }
+   }
+  },
+  {
+   "alert": "JPMorgan Warns Big Tech's $780 Billion AI Spending Boom Could Peak in 2027",
+   "published": "2026-12-14T21:11:11+00:00",
+   "company": "Nvidia",
+   "symbol": "NVDA",
+   "effect": "tailwind",
+   "link": "AI / data-centre spending → Nvidia",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.01852,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "JPMorgan Warns Big Tech's $780 Billion AI Spending Boom Could Peak in 2027",
+   "published": "2026-12-14T21:11:11+00:00",
+   "company": "TSMC",
+   "symbol": "TSM",
+   "effect": "tailwind",
+   "link": "AI / data-centre spending → TSMC",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.00365,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "Chip shortage prompts MeitY to ease hardware rules for certified CCTV cameras",
+   "published": "2026-12-14T16:02:03+00:00",
+   "company": "Apple",
+   "symbol": "AAPL",
+   "effect": "tailwind",
+   "link": "Chip shortage → Semiconductor supply → Apple",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.00611,
+     "hit": false
+    }
+   }
+  },
+  {
    "alert": "TSMC Arizona Manager Said Women Are ‘Weak,’ Lawsuit Alleges Amid $265B Expansion",
    "published": "2026-12-14T15:26:49+00:00",
    "company": "Apple",
@@ -1014,7 +1329,7 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": -0.00703,
+     "excess": -0.00611,
      "hit": true
     }
    }
@@ -1029,7 +1344,7 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": -0.00185,
+     "excess": -0.01911,
      "hit": true
     }
    }
@@ -1044,8 +1359,38 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": -0.00075,
+     "excess": -0.01193,
      "hit": true
+    }
+   }
+  },
+  {
+   "alert": "AI Chip Boom Could Face a Massive Data Center Shortage by 2030",
+   "published": "2026-12-14T15:13:41+00:00",
+   "company": "Nvidia",
+   "symbol": "NVDA",
+   "effect": "tailwind",
+   "link": "AI / data-centre spending → Nvidia",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.01911,
+     "hit": false
+    }
+   }
+  },
+  {
+   "alert": "AI Chip Boom Could Face a Massive Data Center Shortage by 2030",
+   "published": "2026-12-14T15:13:41+00:00",
+   "company": "TSMC",
+   "symbol": "TSM",
+   "effect": "tailwind",
+   "link": "AI / data-centre spending → TSMC",
+   "cross_market": false,
+   "results": {
+    "1": {
+     "excess": -0.01193,
+     "hit": false
     }
    }
   },
@@ -1059,7 +1404,7 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": -0.00703,
+     "excess": -0.00611,
      "hit": true
     }
    }
@@ -1074,7 +1419,7 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": -0.00075,
+     "excess": -0.01193,
      "hit": false
     }
    }
@@ -1089,7 +1434,7 @@
    "cross_market": false,
    "results": {
     "1": {
-     "excess": -0.00703,
+     "excess": -0.00611,
      "hit": false
     }
    }
@@ -1258,351 +1603,6 @@
      "hit": false
     }
    }
-  },
-  {
-   "alert": "Oil Prices Rise As Iran-Backed Houthis Threaten Saudi Arabia",
-   "published": "2026-12-14T09:49:53+00:00",
-   "company": "TCS",
-   "symbol": "TCS.NS",
-   "effect": "tailwind",
-   "link": "Crude oil price → Indian rupee strength → TCS",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": -0.0125,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "TSMC reportedly plans 10% mature-node wafer price hike next quarter",
-   "published": "2026-12-14T09:33:45+00:00",
-   "company": "Maruti Suzuki",
-   "symbol": "MARUTI.NS",
-   "effect": "tailwind",
-   "link": "TSMC → Semiconductor supply → Maruti Suzuki",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": -0.00728,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "TSMC reportedly plans 10% mature-node wafer price hike next quarter",
-   "published": "2026-12-14T09:33:45+00:00",
-   "company": "Apple",
-   "symbol": "AAPL",
-   "effect": "tailwind",
-   "link": "TSMC → Semiconductor supply → Apple",
-   "cross_market": false,
-   "results": {
-    "1": {
-     "excess": -0.00703,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "Canada and India Rebuild Ties With Major Trade Deal Amid US Tariff Pressure",
-   "published": "2026-12-14T09:28:02+00:00",
-   "company": "Apple",
-   "symbol": "AAPL",
-   "effect": "headwind",
-   "link": "US import tariffs (general) → Apple",
-   "cross_market": false,
-   "results": {
-    "1": {
-     "excess": -0.00703,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Gold falls as rising oil prices stoke rate hike fears",
-   "published": "2026-12-14T09:11:57+00:00",
-   "company": "Indian Oil",
-   "symbol": "IOC.NS",
-   "effect": "headwind",
-   "link": "Crude oil price → Indian Oil",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": -0.00643,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Gold falls as rising oil prices stoke rate hike fears",
-   "published": "2026-12-14T09:11:57+00:00",
-   "company": "BPCL",
-   "symbol": "BPCL.NS",
-   "effect": "headwind",
-   "link": "Crude oil price → BPCL",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": -0.0148,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Gold falls as rising oil prices stoke rate hike fears",
-   "published": "2026-12-14T09:11:57+00:00",
-   "company": "HPCL",
-   "symbol": "HINDPETRO.NS",
-   "effect": "headwind",
-   "link": "Crude oil price → HPCL",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": -0.0094,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Gold falls as rising oil prices stoke rate hike fears",
-   "published": "2026-12-14T09:11:57+00:00",
-   "company": "ONGC",
-   "symbol": "ONGC.NS",
-   "effect": "tailwind",
-   "link": "Crude oil price → ONGC",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.00286,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Gold falls as rising oil prices stoke rate hike fears",
-   "published": "2026-12-14T09:11:57+00:00",
-   "company": "IndiGo (InterGlobe Aviation)",
-   "symbol": "INDIGO.NS",
-   "effect": "headwind",
-   "link": "Crude oil price → IndiGo (InterGlobe Aviation)",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": -0.01378,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Gold falls as rising oil prices stoke rate hike fears",
-   "published": "2026-12-14T09:11:57+00:00",
-   "company": "Asian Paints",
-   "symbol": "ASIANPAINT.NS",
-   "effect": "headwind",
-   "link": "Crude oil price → Asian Paints",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.00425,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "Fresh tanker strike sparks fire in Strait of Hormuz",
-   "published": "2026-12-14T08:14:30+00:00",
-   "company": "Indian Oil",
-   "symbol": "IOC.NS",
-   "effect": "tailwind",
-   "link": "Strait of Hormuz tension → Crude oil price → Indian Oil",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": -0.00643,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "Fresh tanker strike sparks fire in Strait of Hormuz",
-   "published": "2026-12-14T08:14:30+00:00",
-   "company": "BPCL",
-   "symbol": "BPCL.NS",
-   "effect": "tailwind",
-   "link": "Strait of Hormuz tension → Crude oil price → BPCL",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": -0.0148,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "Fresh tanker strike sparks fire in Strait of Hormuz",
-   "published": "2026-12-14T08:14:30+00:00",
-   "company": "HPCL",
-   "symbol": "HINDPETRO.NS",
-   "effect": "tailwind",
-   "link": "Strait of Hormuz tension → Crude oil price → HPCL",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": -0.0094,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "Fresh tanker strike sparks fire in Strait of Hormuz",
-   "published": "2026-12-14T08:14:30+00:00",
-   "company": "ONGC",
-   "symbol": "ONGC.NS",
-   "effect": "headwind",
-   "link": "Strait of Hormuz tension → Crude oil price → ONGC",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.00286,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "Fresh tanker strike sparks fire in Strait of Hormuz",
-   "published": "2026-12-14T08:14:30+00:00",
-   "company": "IndiGo (InterGlobe Aviation)",
-   "symbol": "INDIGO.NS",
-   "effect": "tailwind",
-   "link": "Strait of Hormuz tension → Crude oil price → IndiGo (InterGlobe Aviation)",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": -0.01378,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "Fresh tanker strike sparks fire in Strait of Hormuz",
-   "published": "2026-12-14T08:14:30+00:00",
-   "company": "Asian Paints",
-   "symbol": "ASIANPAINT.NS",
-   "effect": "tailwind",
-   "link": "Strait of Hormuz tension → Crude oil price → Asian Paints",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.00425,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Fresh tanker strike sparks fire in Strait of Hormuz",
-   "published": "2026-12-14T08:14:30+00:00",
-   "company": "TCS",
-   "symbol": "TCS.NS",
-   "effect": "headwind",
-   "link": "Strait of Hormuz tension → Crude oil price → Indian rupee strength → TCS",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": -0.0125,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Nvidia Urged to Slash Growth Forecast as Chip Stocks Reel",
-   "published": "2026-12-14T07:32:10+00:00",
-   "company": "TSMC",
-   "symbol": "TSM",
-   "effect": "headwind",
-   "link": "Nvidia → TSMC",
-   "cross_market": false,
-   "results": {
-    "1": {
-     "excess": -0.00075,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Nvidia Urged to Slash Growth Forecast as Chip Stocks Reel",
-   "published": "2026-12-14T07:32:10+00:00",
-   "company": "Maruti Suzuki",
-   "symbol": "MARUTI.NS",
-   "effect": "headwind",
-   "link": "Nvidia → TSMC → Semiconductor supply → Maruti Suzuki",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": -0.00728,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Nvidia Urged to Slash Growth Forecast as Chip Stocks Reel",
-   "published": "2026-12-14T07:32:10+00:00",
-   "company": "Apple",
-   "symbol": "AAPL",
-   "effect": "headwind",
-   "link": "Nvidia → TSMC → Semiconductor supply → Apple",
-   "cross_market": false,
-   "results": {
-    "1": {
-     "excess": -0.00703,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Rising temperatures and erratic rainfall put India’s tea industry under pressure",
-   "published": "2026-12-14T06:43:47+00:00",
-   "company": "Mahindra & Mahindra",
-   "symbol": "M&M.NS",
-   "effect": "tailwind",
-   "link": "Indian monsoon strength → Mahindra & Mahindra",
-   "cross_market": false,
-   "results": {
-    "1": {
-     "excess": 0.01256,
-     "hit": true
-    }
-   }
-  },
-  {
-   "alert": "Rising temperatures and erratic rainfall put India’s tea industry under pressure",
-   "published": "2026-12-14T06:43:47+00:00",
-   "company": "Hindustan Unilever",
-   "symbol": "HINDUNILVR.NS",
-   "effect": "tailwind",
-   "link": "Indian monsoon strength → Hindustan Unilever",
-   "cross_market": false,
-   "results": {
-    "1": {
-     "excess": -0.00674,
-     "hit": false
-    }
-   }
-  },
-  {
-   "alert": "Houthi Attacks Rattle Saudi Arabia, Threaten Crown Prince's Economic Vision",
-   "published": "2026-12-14T06:42:24+00:00",
-   "company": "Welspun Living",
-   "symbol": "WELSPUNLIV.NS",
-   "effect": "headwind",
-   "link": "Red Sea shipping disruption → Global shipping costs → Welspun Living",
-   "cross_market": true,
-   "results": {
-    "1": {
-     "excess": 0.00351,
-     "hit": false
-    }
-   }
   }
  ],
  "min_sample": 20,
@@ -1611,6 +1611,6 @@
   3,
   7
  ],
- "generated": "2026-12-14T15:39:41.197442+00:00",
- "alerts_logged": 2635
+ "generated": "2026-12-15T20:21:48.507413+00:00",
+ "alerts_logged": 2742
 }
