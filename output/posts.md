@@ -1,4 +1,40 @@
-# Ripple posts — 2026-12-16 12:21 UTC
+# Ripple posts — 2026-12-16 17:14 UTC
+
+## Oil Prices Rise More Than 2% on US Crude Stock Draw, Middle East Tanker Attacks
+
+### Post
+
+🌊 The news: Oil Prices Rise More Than 2% on US Crude Stock Draw, Middle East Tanker Attacks
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Oil Prices Rise More Than 2% on US Crude Stock Draw, Middle East Tanker Attacks
+Source: GV Wire
+
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMirAFBVV95cUxPQmJaODZXbHFtZ1J3T2ZKbVlGRXVYTkNiR3BHOEtGVmhOQ21KMTByc1J0Q2dmdHh1bXRnTGNON04xcFpSM1ktRlpTdEY3UmtaSmdxRm5ScWJHVUJweTlFZEhaTDNwUGd4V3BDajVrdUNRbzhsNnhpcGRlRXJYRnJPUjJjRHlsNlg2bEhGYXRTVkFFX2Q4R3VOWmlPMExwTGN5QUMtLWRqekhoeVZ0?oc=5
+
+Research & education only. Not investment advice.
+
+---
 
 ## Oil Prices Fall After US and Iran Receive Framework Ceasefire Proposal
 
@@ -36,11 +72,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Oil price drop: why stocks aren't rallying this time
+## Airline Stocks In 2027: The Lower Oil Price Trade Is Overrated (NYSEARCA:USO)
 
 ### Post
 
-🌊 The news: Oil price drop: why stocks aren't rallying this time
+🌊 The news: Airline Stocks In 2027: The Lower Oil Price Trade Is Overrated (NYSEARCA:USO)
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -57,8 +93,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Oil price drop: why stocks aren't rallying this time
-Source: Opening Bell Daily
+📰 Airline Stocks In 2027: The Lower Oil Price Trade Is Overrated (NYSEARCA:USO)
+Source: Seeking Alpha
 
 ▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
 ▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
@@ -66,7 +102,7 @@ Source: Opening Bell Daily
 ▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
 ▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMimgFBVV95cUxOZ3ItTmk5Wm5oaVZEdmZTNVI4NHVxa2VDcC0zcVIxSUxPNzNZTnBreHhzbURUUlNoMm5OQlpOM0p5alRBM3BEYWMxWjFxRnF4ZVB2b2czanRzZmdQY0hnanBZeU5rd0ZyakRXOTdQVkR5MDI4OXJpMUpqUl9SVzhkZXpIMnNXYXZvWDltZVJRLUpWTnRVZjRsOHN3?oc=5
+https://news.google.com/rss/articles/CBMinwFBVV95cUxPM1RYcTZoaElOT0FaSGlpVk5LQng2NGdMWVR1R0VDQU1JYUFyTm4xSV9CNkNzNjVNNTBfaWRZd1FFQVVsdFpjckxqc215cGh4SnFvTkJOR2VULVVoVDN3UXVlSGNiZ1hvMTM3cHdJNkJ0WkNEZ3B3SnJleV9TWVl3NTlyS2RsYW1FQkpJRmFnRlM1NW5sMVl3S2xLdktOd00?oc=5
 
 Research & education only. Not investment advice.
 
@@ -180,42 +216,6 @@ Research & education only. Not investment advice.
 
 ---
 
-## Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts By Reuters
-
-### Post
-
-🌊 The news: Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts By Reuters
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts By Reuters
-Source: Investing.com
-
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMi1AFBVV95cUxOeTdhanZwUHdrQTI2SzFJUVNFUFFvVEsyN0lHRldIZDBiRV9HMHJWdnpwTEM3WWZ6QWJscVNtOUlJUFN3aGh1ZVFvdkxjU1lqcHpWalJEZ0pDSmNqd3VzLVF4SlQxZ0xPN1Bqb1ZmQW9HRWFza1lNUXotTDk3b2NwXzN6OUxHZkZCVDdxZ0RWLVRCSlUtVmtvR29MTUxhQ3pXYlJMXy1jZ1ZJRFZHdjZSTGJEY2NVam9yZlh6WFJZb0NJZjVERlFGc1hSdHJJWkdGRm52Yw?oc=5
-
-Research & education only. Not investment advice.
-
----
-
 ## Oil Prices Rise for a Fifth Day on Supply Concerns Amid Chokepoint Threats
 
 ### Post
@@ -252,11 +252,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## WTI Oil ticks up amid lower US stocks but remains capped below $77.00
+## Canadian Oil and Gas M&A Hits Highest Level Since 2014
 
 ### Post
 
-🌊 The news: WTI Oil ticks up amid lower US stocks but remains capped below $77.00
+🌊 The news: Canadian Oil and Gas M&A Hits Highest Level Since 2014
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -273,8 +273,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 WTI Oil ticks up amid lower US stocks but remains capped below $77.00
-Source: FXStreet
+📰 Canadian Oil and Gas M&A Hits Highest Level Since 2014
+Source: Crude Oil Prices Today | OilPrice.com
 
 ◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
 ◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
@@ -282,17 +282,17 @@ Source: FXStreet
 ◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMirwFBVV95cUxPc0piM2IyT2VjcjZjVjU1dkZ6ZkM3VTZpNFY5S0hwVkJDM05ZRDBwU2R3N0FRU3JFUFhVWjNISTJ1WXBMYlUwejVSU2MyUGJYOXhkM3gtQzYyQTUtaDFEVUU4M3A0azg1MjJ2S0xwdk9YNmloa0x2THlMcDdkZ3ZkRjhtRnVFaWQ2YlE0a0ZLTUZqNmtyWS1Scll0MmhJaDdONzVKMXVPN0VaRFg2NTEw?oc=5
+https://news.google.com/rss/articles/CBMirgFBVV95cUxObHlITGdVMkNQZFNBRVB3RUwySXU2OUFlelpDN2FfNDdWZTg3ZzQ5aUtzSHp5WGcyRXVFOU04eHNMeS1NYndFcDdfYWZiLXdnNjdaMENWYWlMYzZkRUJ2SXNNbmdOcHIzODN0WTVYSUFyOXVYX1p6SVRscnoxNy03anhETVFzSjNxOXppWGlYLVgzd0stbXV4X0pEMk5ZNmRUTnoxdER1TGc5ZDZaNWfSAbMBQVVfeXFMT0dfQmZLUm5oZWtEYWo4aWVkMG5RcDJCXzZOdU9VUDdvajhoR2d2M183T0pVeDJrd004eGtWQy1ReU44OE0zVTJUZDBuMHhSbmlSTDVxb3R5ZkpYdkNSWm8yLTFGUUU2Y1dVMlNzRnBhWlFpSEkxX2VLellKV1ZTa0hQOEo1SXFYOGc3a3k4Tk1RR3pab2hUN05vSS05M2t4OG1jUzR0LVA2aTRFUFZOZmhoaW8?oc=5
 
 Research & education only. Not investment advice.
 
 ---
 
-## India-US trade deal: A tactical truce, but the real test lies ahead
+## SKM Rejects India-US Trade Deal, Cites Threat to Farmers
 
 ### Post
 
-🌊 The news: India-US trade deal: A tactical truce, but the real test lies ahead
+🌊 The news: SKM Rejects India-US Trade Deal, Cites Threat to Farmers
 
 The hidden link nobody's talking about:
 US tariffs on Indian goods → Indian rupee strength → TCS
@@ -309,8 +309,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 India-US trade deal: A tactical truce, but the real test lies ahead
-Source: The Statesman
+📰 SKM Rejects India-US Trade Deal, Cites Threat to Farmers
+Source: Rediff MoneyWiz
 
 ▼ Welspun Living (NSE:WELSPUNLIV) [IN] — headwind, via US tariffs on Indian goods
 ▼ Avanti Feeds (NSE:AVANTIFEED) [IN] — headwind, via US tariffs on Indian goods
@@ -318,17 +318,17 @@ Source: The Statesman
 ◆ Dr. Reddy's (NSE:DRREDDY) [IN] — exposed, via US tariffs on Indian goods
 ◆ Cipla (NSE:CIPLA) [IN] — exposed, via US tariffs on Indian goods
 
-https://news.google.com/rss/articles/CBMiugFBVV95cUxNWFNUckRnRjVnWjM2enNDUmczMy1zTG5PU1pXaXdLb21VV3ltOUQweHo2LUpzRVNjejNQaHFEck1ReGZhdmJNSGRZTGR3ajNqYzUwRWRYcFAxSjF6R3ozeWJ2ay1xM3RKeFpnRjhxYlVUbnh5ZlpFckdlblNoUndneFpHMm9LX0FXQU1zSURFSy1FUnM1TFBkeWRwUHRKYXZKQ2xsYTBsV0RzdVJVWlk2bzI2N1BWRUQwaFHSAb8BQVVfeXFMT0o3b0s4cDBydDhhSE1sQ3JxT2lkNi1ubHMwalVJVnRHN0dnX1dFM0JKcFVySTRmbXczN1ZVTVBodnI3eGc1WEF1UHNaOUs1WmpoYzROOVRBZ2ppMTlCX21lNDBYQzFUOFN0aG5KdW50dlFmQVZQZ0plcXUza0Qtb2dLNk9Odm03cEN3aGI1YTlPcHRTSU5pU3ZfQ2Q1NEQtVGxmVXlrWGx1WVkwUmJDcWZHZE15VGMyUHBjYVR0a0E?oc=5
+https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ0d4TFQyQmNrbk9OVlBmTGpIakYyTW5qenRaRkxaMkpEdGFxOWZ4N0ZSUkFHMTRkRlFEazJMMENtTFlnb002ZFRCM21Pa0VJcVZZbmJmQVlHcm5feGxULXVsR1hodkk2WGxid1NEZzZWUk1RNjlrZzh6ZW42S2dOZGNyaklxZkRwV1V0YXpsdnoyTEdEeTZrSV90YmFUOWtSMWxkZzdXTGZRQ0nSAbABQVVfeXFMT3U0V2hHcnduWExTdmc2NXdTNmxzdG4xbVNaOTZqZG1XMVZUejdpb0czTTBxYjIxejZETENsZUpLekIxUTl0blpCWjJBMERnWWFXclJoWHB4aDg4b05JM2Y5cEpvalhnSlpVWUZRNlNOMzREQV91akwyMmJqQVA5SGgtcFV6VkZKYWZTSkEzYm1RVkZTX2trMVNCOXRaT0tpUjhwbi1nNTVqemt0aVZSZjk?oc=5
 
 Research & education only. Not investment advice.
 
 ---
 
-## Retail Investors Sell Net ₩45.3 Billion of Crude Oil Inverse ETNs as Forecasts Point to $50 Oil
+## RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank
 
 ### Post
 
-🌊 The news: Retail Investors Sell Net ₩45.3 Billion of Crude Oil Inverse ETNs as Forecasts Point to $50 Oil
+🌊 The news: RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -345,8 +345,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Retail Investors Sell Net ₩45.3 Billion of Crude Oil Inverse ETNs as Forecasts Point to $50 Oil
-Source: BigGo Finance
+📰 RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank
+Source: EnergyNow.com
 
 ◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
 ◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
@@ -354,7 +354,7 @@ Source: BigGo Finance
 ◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMidkFVX3lxTFB1S2ctS2VoQUlVY0JCVXplcXFwV1d0cTNPR1k2TzVhSFdRWlAxT2p6VXhwOWl2Q0RrTmxvZE9pcjRvYmlWZUJncmtLLW5uVVVaOWlTT0p0SFpRMjdiTzBBMGhNc3NIbW9DY0RuSVVWandHVFZUNFE?oc=5
+https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5
 
 Research & education only. Not investment advice.
 
