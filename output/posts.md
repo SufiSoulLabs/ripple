@@ -1,10 +1,10 @@
-# Ripple posts — 2026-12-17 13:01 UTC
+# Ripple posts — 2026-12-17 19:44 UTC
 
-## Oil Price Jumps 3% After New Tanker Attacks in the Gulf
+## Oil prices surge 4% as Iran escalates attacks on Middle East tankers
 
 ### Post
 
-🌊 The news: Oil Price Jumps 3% After New Tanker Attacks in the Gulf
+🌊 The news: Oil prices surge 4% as Iran escalates attacks on Middle East tankers
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -21,8 +21,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Oil Price Jumps 3% After New Tanker Attacks in the Gulf
-Source: Gotrade
+📰 Oil prices surge 4% as Iran escalates attacks on Middle East tankers
+Source: cnbc.com
 
 ▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
 ▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
@@ -30,7 +30,7 @@ Source: Gotrade
 ▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMihwFBVV95cUxOVTdkdThKUmp4TXllbzNuTWF6MVVYR2thWUcyTkhxaFBfcFY4cnNfTjFvTTQ2WmdmWHNoWXkwMUlLT1JLN09odXJ5MDFKbWRlbFVRSFI1UzRkTnVsUkJxUTlVcUxuRFZsYmdqZEJFQzA2aXdOeUhJMEhCZlZkU194N2JwbWx4WnM?oc=5
+https://www.cnbc.com/2026/12/17/oil-price-iran-war-strait-hormuz-tanker-attack.html
 
 Research & education only. Not investment advice.
 
@@ -67,42 +67,6 @@ Source: Nasdaq
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
 https://news.google.com/rss/articles/CBMikgFBVV95cUxOSDdzdkhFUmpJM1NBUXdtVmxISVFtZ3pjbExMQjFJZ0ZrTEtBMVRYUjdsU0t5bEFoMDRvbVNnY2Z1Z1pwWDVLcEdYVWRwNlNvcjhDdzZ1ZUlFSmhvX01WbzVsTU5GOXlseW9lZ29SdGN2NDZZMFJxMjVpRER2VWk4RXR2ZkotYkFLVzNIanpmd0cyQQ?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Oil Prices Drop 4% after Qatar, Bessent Raise Hopes of a US-Iran Deal
-
-### Post
-
-🌊 The news: Oil Prices Drop 4% after Qatar, Bessent Raise Hopes of a US-Iran Deal
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Oil Prices Drop 4% after Qatar, Bessent Raise Hopes of a US-Iran Deal
-Source: EnergyNow.com
-
-▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
-▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
-▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
-▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
-▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMilwFBVV95cUxPRjZicmtPeG9nUzk1bG9iLVhUS2ppUllzcGhEVDdGWUV5UkZtWUEwUUQyYmttTl81SFNxa3BOM09KaFpIU1VkcG84N0NhUW5oOTFNSkdHUHhka0drVDl6czUzdjRMd3F0djJhRWNNS3F2UEtrUDJNc3I2Z0dzWC1MS2g0Vk1kS0xoc2pQTHVQZ1pUTUl0dWw4?oc=5
 
 Research & education only. Not investment advice.
 
@@ -252,11 +216,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Oil prices extend gains on closure of Strait of Hormuz
+## West of Suez: Brent, LSGO cracks extend rally on Hormuz attacks
 
 ### Post
 
-🌊 The news: Oil prices extend gains on closure of Strait of Hormuz
+🌊 The news: West of Suez: Brent, LSGO cracks extend rally on Hormuz attacks
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -273,8 +237,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Oil prices extend gains on closure of Strait of Hormuz
-Source: Mehr News Agency
+📰 West of Suez: Brent, LSGO cracks extend rally on Hormuz attacks
+Source: Quantum Commodity Intelligence
 
 ▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
 ▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
@@ -282,7 +246,7 @@ Source: Mehr News Agency
 ▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXpoYXZiZVJxbld6dmJEVGg1TVViSmRJRm9wUnc2X1FkWE10dGFlQk5vbldmdEt4UllfYWNLMnFCX3ZrQUhVZWo3OEFQVVdnLXRYWGd5SjdBSWhqWjF1aDlwM3BwczVFVnFoVF9PVW5BNlJYMnRqcnUxaHRmVlNkRmJTcjhPMWprSUs5LTEyYUlvUEh1?oc=5
+https://news.google.com/rss/articles/CBMipwFBVV95cUxNaC1Gb3E1RGxJQS1QMFM1cmg0V2RZNTBCTUVuWVdKajBmandqVkxFYnBKWlV3ejdBQmxzdmdlLWZ2NTk1UlVTQzZNdEZXQmhJNWExLUNDV2RZNmt5QlBTWC01ZUVDeVgwemU2SF9sV0tWN1M4UjNaTlZyY3dGQTFIRUlQeVpvbnNZX0plMkdJTkI4OHYtV0FRTEFMdFBuZkpWQWQ1b2JIQQ?oc=5
 
 Research & education only. Not investment advice.
 
@@ -324,11 +288,47 @@ Research & education only. Not investment advice.
 
 ---
 
-## RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank
+## India-US Trade Deal: Textile, Jewellery And Footwear Exporters Look To Reclaim US Market
 
 ### Post
 
-🌊 The news: RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank
+🌊 The news: India-US Trade Deal: Textile, Jewellery And Footwear Exporters Look To Reclaim US Market
+
+The hidden link nobody's talking about:
+US tariffs on Indian goods → Indian rupee strength → TCS
+
+• Trade friction can hit export earnings and sentiment on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Welspun Living ▼, Avanti Feeds ▼, Sun Pharma ◆, Dr. Reddy's ◆
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 India-US Trade Deal: Textile, Jewellery And Footwear Exporters Look To Reclaim US Market
+Source: BW Businessworld
+
+▼ Welspun Living (NSE:WELSPUNLIV) [IN] — headwind, via US tariffs on Indian goods
+▼ Avanti Feeds (NSE:AVANTIFEED) [IN] — headwind, via US tariffs on Indian goods
+◆ Sun Pharma (NSE:SUNPHARMA) [IN] — exposed, via US tariffs on Indian goods
+◆ Dr. Reddy's (NSE:DRREDDY) [IN] — exposed, via US tariffs on Indian goods
+◆ Cipla (NSE:CIPLA) [IN] — exposed, via US tariffs on Indian goods
+
+https://news.google.com/rss/articles/CBMiygFBVV95cUxOUXlnUWh0M1k0REtiV0lkdUt6QzY2YmUyemRoazVXMkgzZjdNTXk3Rl9hbTRxTHpZcGZPQlNLY1hzalp5R0IxYmVoYThOUk1qY1pidVJiRlQtdWM1QldXXzVubkl1a3dqOVo1OGl6LVpsYnBXdnBVdGlZNVhPeFJTbHVhaVRoVDZlbXVXUWp6Tjl0RzVwYkRGR1V3V08yTFBIbUl1UVFqcmtsLXpiWHdrYjFEOGpldEZqZDRMV3g3dkNvWHNpTTFEMXZR?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## Oil prices up more than $3 as Middle East tanker attacks fan supply concerns
+
+### Post
+
+🌊 The news: Oil prices up more than $3 as Middle East tanker attacks fan supply concerns
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -345,8 +345,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank
-Source: EnergyNow.com
+📰 Oil prices up more than $3 as Middle East tanker attacks fan supply concerns
+Source: Reuters
 
 ◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
 ◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
@@ -354,7 +354,7 @@ Source: EnergyNow.com
 ◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5
 
 Research & education only. Not investment advice.
 
