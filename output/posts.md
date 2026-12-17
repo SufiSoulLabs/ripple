@@ -1,4 +1,4 @@
-# Ripple posts — 2026-12-17 05:50 UTC
+# Ripple posts — 2026-12-17 07:16 UTC
 
 ## Dollar Soars on Crude Oil Strength and Higher T-Note Yields
 
@@ -36,11 +36,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Oil Prices Rise as Tanker Attacks Overshadow Glut Fears
+## Brent crude rises 4.8% as supply concerns push prices higher on December 17
 
 ### Post
 
-🌊 The news: Oil Prices Rise as Tanker Attacks Overshadow Glut Fears
+🌊 The news: Brent crude rises 4.8% as supply concerns push prices higher on December 17
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -57,8 +57,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Oil Prices Rise as Tanker Attacks Overshadow Glut Fears
-Source: Crude Oil Prices Today | OilPrice.com
+📰 Brent crude rises 4.8% as supply concerns push prices higher on December 17
+Source: UkrMedia News
 
 ▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
 ▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
@@ -66,7 +66,7 @@ Source: Crude Oil Prices Today | OilPrice.com
 ▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMisAFBVV95cUxOSjBYbnZwSGtnUmZyX3RCSkhRX3hJRGtwYk5qZlltS3c5Z29fNHY2d2N5R19FdlRvUnVDeWh0YXdPMW52UVdwVXZ2X1RxWHN4Q21FMzZlbjluWTA4cEhYajc0cVE4djJNSjlJNjYweUFNVnZ6c1N5dnVHMFVqQmJMTlRKeG9Wc0k0dXpTLTFIcjVNWTJ3UVg0S2tfdmFWbDM3SUc5QVdSRGdqdTl3Z2pfUNIBtgFBVV95cUxNQWNvR0pUOEJCczZSMFNIWG9qWGYxaDB2bnNKT0lKRzFMbVFlUnJpSEU5ZzJIUTlPT0JScVk1ZnZHZWdsOVZmOTBObldScThUOFVORzdkRDJSZm52UEVXd3Y5dUVxU2pYdXlkbmdMVDBYRkl5V19QVWN6WWRDWWp2UWNKdC1qallDQjdGcWlaWVBTZUNfSHlFN1I2SUd1NnExQ3ZRQ05YaFhQd3BGYnJ5bzdtclVlZw?oc=5
+https://news.google.com/rss/articles/CBMieEFVX3lxTE9Gb0tIU3ZLc2tpMWJwOUNPMXRFakowMEt6VHRjdFNTbXJqd3JjLXRzb2pKaHpwV2pMMFNRYVJGVHU4QjNPMmRxeklJY0dENjEzTWV0X2VTMTZvd2FqRkNPOENDV1FSeTRIZEtCMGtjVkRyem8waXZVQw?oc=5
 
 Research & education only. Not investment advice.
 
@@ -252,11 +252,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Saudi Arabia’s April Crude Exports Extend Fall to Lowest on Record, JODI Data Shows
+## RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank
 
 ### Post
 
-🌊 The news: Saudi Arabia’s April Crude Exports Extend Fall to Lowest on Record, JODI Data Shows
+🌊 The news: RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -273,7 +273,7 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Saudi Arabia’s April Crude Exports Extend Fall to Lowest on Record, JODI Data Shows
+📰 RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank
 Source: EnergyNow.com
 
 ◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
@@ -282,7 +282,7 @@ Source: EnergyNow.com
 ◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMisgFBVV95cUxOd2lsRXJYekZ6YU43dEpKQUlKWnJmOXh5SXEtM2gza0VBVktrdFp0Z0NXdFdnNVlvaUMwN1NOQ2tEd2x1Qlc4YUJta3hoS0lBQ3VxclJTdXpWcUgwb0NIOXZCY2FTUWUyZjZuS18yYnVocy1Hb0FpSHEwWE53MDl2dDZSNlVmOE9oZVVLcUpkSEV4WmZka3JJYkRxcTlmdWdYcDFMc05iYW9Tc3lvLW5uX1ln?oc=5
+https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5
 
 Research & education only. Not investment advice.
 
