@@ -1,4 +1,4 @@
-# Ripple posts — 2026-12-18 00:34 UTC
+# Ripple posts — 2026-12-18 06:32 UTC
 
 ## Crude Oil Prices Rise in Middle East, 17 Dec 2026
 
@@ -31,42 +31,6 @@ Source: CMB News
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
 https://news.google.com/rss/articles/CBMilgFBVV95cUxQMFdTdzJXbXlpTkJ0Y2hpM19IbF9Cd3Z0cWEteWJMUHVRTmFWSHpINmpiQW1ITENnbG9LdnBaSjJJcWxtOVdTLVNNSDF4RXdyNHF1ZnlrR1hON3ZucVA1VVBZWWVuSmtqTWtmVUExR3c0VUZYSGhCRlE0N3dXaC1qUWI0dVZqdWFObFFMTnQ0SmVDZUp3VXc?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Dollar Soars on Crude Oil Strength and Higher T-Note Yields
-
-### Post
-
-🌊 The news: Dollar Soars on Crude Oil Strength and Higher T-Note Yields
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Dollar Soars on Crude Oil Strength and Higher T-Note Yields
-Source: Nasdaq
-
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMikgFBVV95cUxOSDdzdkhFUmpJM1NBUXdtVmxISVFtZ3pjbExMQjFJZ0ZrTEtBMVRYUjdsU0t5bEFoMDRvbVNnY2Z1Z1pwWDVLcEdYVWRwNlNvcjhDdzZ1ZUlFSmhvX01WbzVsTU5GOXlseW9lZ29SdGN2NDZZMFJxMjVpRER2VWk4RXR2ZkotYkFLVzNIanpmd0cyQQ?oc=5
 
 Research & education only. Not investment advice.
 
@@ -180,6 +144,42 @@ Research & education only. Not investment advice.
 
 ---
 
+## Dollar Soars on Crude Oil Strength and Higher T-Note Yields
+
+### Post
+
+🌊 The news: Dollar Soars on Crude Oil Strength and Higher T-Note Yields
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Dollar Soars on Crude Oil Strength and Higher T-Note Yields
+Source: Nasdaq
+
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMikgFBVV95cUxOSDdzdkhFUmpJM1NBUXdtVmxISVFtZ3pjbExMQjFJZ0ZrTEtBMVRYUjdsU0t5bEFoMDRvbVNnY2Z1Z1pwWDVLcEdYVWRwNlNvcjhDdzZ1ZUlFSmhvX01WbzVsTU5GOXlseW9lZ29SdGN2NDZZMFJxMjVpRER2VWk4RXR2ZkotYkFLVzNIanpmd0cyQQ?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
 ## West of Suez: Brent, LSGO cracks extend rally on Hormuz attacks
 
 ### Post
@@ -211,6 +211,42 @@ Source: Quantum Commodity Intelligence
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
 https://news.google.com/rss/articles/CBMipwFBVV95cUxNaC1Gb3E1RGxJQS1QMFM1cmg0V2RZNTBCTUVuWVdKajBmandqVkxFYnBKWlV3ejdBQmxzdmdlLWZ2NTk1UlVTQzZNdEZXQmhJNWExLUNDV2RZNmt5QlBTWC01ZUVDeVgwemU2SF9sV0tWN1M4UjNaTlZyY3dGQTFIRUlQeVpvbnNZX0plMkdJTkI4OHYtV0FRTEFMdFBuZkpWQWQ1b2JIQQ?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks
+
+### Post
+
+🌊 The news: Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks
+Source: Crude Oil Prices Today | OilPrice.com
+
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMivgFBVV95cUxNYy12U04tRUVxMFFscnRBaEJOTG9JUkx5RC04RzNFVWxBOFRaN2Nta2I5NFBLUzkxX0JJTkxwS2lKXzd0OTQxZlRTRHRsNEZ1X2NIZmtDNDBKY1MtZXhvRzNCQ1BuWnlnWnRseVY4YjA0VUdJMUxHOGF5RG1jYXQ1WjFPTV9UVlYxelJWMWl6ajZFUkM4cHkwVWh4WHBjNHdUdXpZSXVKckhCdkVmUGJENENmN21RUnZVOTcyREl30gHDAUFVX3lxTE9ya3o5dGs3QkIxYURMcUkybVJfMXkxS3Zva1dZQW9kQUZlcy1jMXRQQml5YkJKZ0x4SGJNQzVJam1JdGxSWFFDMVBoVy1fNHNUYVFrWU51Z1dJcWVlbnJ2amFaNmJGX0hqNzJ1c3lzWDlGbThpdXJsY3hXUEhsQ3VHMEx2dzFESHhQRGxycHVzb3MwTnBGMGNYdDZxVWZOdEwyRVNoVy1XVVJsdDlsaXRSbV9Ga0ZnWlNRdnpjYW1wa0JMQQ?oc=5
 
 Research & education only. Not investment advice.
 
@@ -319,43 +355,6 @@ Source: The Economic Times
 ◆ Cipla (NSE:CIPLA) [IN] — exposed, via US tariffs on Indian goods
 
 https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeHFWbFNscGhxN1lFQ3FHaDJ5Z05HWkFYVUh0a1F1SHVsWVB6ZGpjXzBQcjl4VlJEeXFaY01CSDBnUEhkemVVU3FzRU9RN1RLcTZQWEw2NlNWQWdCZ2hYZ3M4blk0YWY0d0l2UXpRb0Q3WWJQUVJ0amw2aUJlODN4TmFqUEM3SUZMbks5dlVnVTZuQUZ4WC1NcVNBRWJSSmV2Q0lxek1GcGZOb1UtU0s2YlR6X0FoUFpYbnhXZjNVTGtHVjdoTzF4LUFkNWZKVmRFa2wyc2Y3N2xwQWVPU0hDOGtnS0RlT3RZVDlDVWl2S3TSAfYBQVVfeXFMT0ktQUFfWFh3TzRuaUJDdnFPeVptUU11bkwyOHJibzhwN0QzbG9zSmFZTUZrSnhLSzBBMzh4dVlMZ0pucjh2Zk1ZVzZJeDV3b29pVDVTM25WUlRmM2NxR1NQc0Q5ZmNvUDZWS2k5dDVBQnpMQnNfNy0wNlNHVXVqVlVpaHI3R2ktdWtxUFlURWVwZl82Smg3bTM3WXpNMF9xYlR5bFZPbS1COG4zdXBzS1ZoY3oxeEhKeFNTazRqZElRbkl3c2I0anFuRWhTRzdweGpCdTYzbE9DcG14Z1JfLUN5cDFSYlotNU9xUm9WcVlQUmpGS1Bn?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Hormuz crisis to push global coal demand to record high
-
-### Post
-
-🌊 The news: Hormuz crisis to push global coal demand to record high
-
-The hidden link nobody's talking about:
-Strait of Hormuz tension → Crude oil price → Indian rupee strength → TCS
-
-• About a fifth of the world's oil passes through the Strait of Hormuz.
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Hormuz crisis to push global coal demand to record high
-Source: The Northern Miner
-
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Strait of Hormuz tension → Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-
-https://news.google.com/rss/articles/CBMipAFBVV95cUxPQXN0WUtlM09FZjVyUmFNZFduaXNJQ3UxWTlhMVp5NU5JYVpUU2o0NmtLWXlRUWs4QVFmUVhUanc3SGRQbnNWTDloWnRZNVFnVDN5STJTMXphNVVpMHYteXM3WVBvT0NUQTJQbDY3Yl9iNkxLMkhJREJoTG5FOHZVR1doc1hOUmlTeEFzZ00tOGVLZWQ2cmhPZ0taQWoxSGNZZGx4NA?oc=5
 
 Research & education only. Not investment advice.
 
