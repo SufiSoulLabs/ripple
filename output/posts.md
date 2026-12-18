@@ -1,4 +1,4 @@
-# Ripple posts — 2026-12-18 06:32 UTC
+# Ripple posts — 2026-12-18 09:34 UTC
 
 ## Crude Oil Prices Rise in Middle East, 17 Dec 2026
 
@@ -252,42 +252,6 @@ Research & education only. Not investment advice.
 
 ---
 
-## WTI Price Forecast: $81.97 Breakout Eyes 20-Day Average
-
-### Post
-
-🌊 The news: WTI Price Forecast: $81.97 Breakout Eyes 20-Day Average
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ◆, BPCL ◆, HPCL ◆, ONGC ◆
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 WTI Price Forecast: $81.97 Breakout Eyes 20-Day Average
-Source: FXEmpire
-
-◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
-◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
-◆ HPCL (NSE:HINDPETRO) [IN] — exposed, via Crude oil price
-◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
-◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
-
-https://news.google.com/rss/articles/CBMipwFBVV95cUxPdmlfdjNxOTgtRmVlaHgtTFNpMnRabEcxWDVHZG1kQW9XNXloUW9Qbl9jQTdDa2xSOTFYaDBXc2ZKNTRjNnRIemxSLUtjSkxBdDVKZV9qd190REZ1LWQzcUNSWjVnYnhYd2dISnFDTGVHLWEzenYtRllGV21KTW5DeDdKeFFzYzBSOU9CcmYtMXprN3d3U3pmT2VHSHZJX0ZXZjZCOE1FOA?oc=5
-
-Research & education only. Not investment advice.
-
----
-
 ## Oil Prices to Trend Lower as Supplies Grow
 
 ### Post
@@ -324,11 +288,47 @@ Research & education only. Not investment advice.
 
 ---
 
-## India-US trade deal: Govt sources take critics head-on with a fine print defence
+## Brent crude may remain at $80-90 a barrel through 2027, fall below $80 only in Q4: ICICI Report
 
 ### Post
 
-🌊 The news: India-US trade deal: Govt sources take critics head-on with a fine print defence
+🌊 The news: Brent crude may remain at $80-90 a barrel through 2027, fall below $80 only in Q4: ICICI Report
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Brent crude may remain at $80-90 a barrel through 2027, fall below $80 only in Q4: ICICI Report
+Source: ET EnergyWorld
+
+▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
+▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
+▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
+▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
+▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMirgJBVV95cUxPamo2QjhjZmctUnJHb2VET0h3TjIxSG5nbG14LUdoYWNnLS1JdjNKZUE1VzdBMUotaWZwdWs4alFsMy1pbFkxMVo2LUJmTENwQlBGbkswOG5ud3JFcmJOR09tUkZ2cGp2S2ZNZHBWMjh0VlZpVmxzNkJjRjNRMElzRjd4WDJsZzNVLWY1eXJ6NzZmNHJKcUMwc3lmYTBybnlNVEdCbmhpczFzNzl6N3doNGdTeW1qNU5sVHZtQUVmQWdhQ3V3WDFENzk5eHBSOXBFRTVwWk5tczV3VlJPcWUtRWVoRkhiQUpVclFZTDVFdjhoTXhlTzRzUDN2NHE5bHZIOVMyblYwSVNhY3JWUU1qOS02dXdXN2NwaFFabXAyUnRxUFVSdnFlMVE3QUpBUdIB-gFBVV95cUxObkRobnh5MmNZMUlWNnN0azVscDI1eG9hMXNfczlQVWVfWE9RM2kwb0xBNVR6dGs3TFhBZEhVREpOR0lrdmR0SXQ3TVU0OUplXzdySTJSUzhEQkx4MHdDa193NWdJb1dLWlRKcHNxZ0YwRk9ybkh0dVN2WkRFaVNPbnNiaVkteFZaLURMbXZHU0IwVU1uaXZUYmk3MWFXWUwwdnNyTnFHVGJTMVM3aEQtVWhjd0lsVGFrY1VON0lRZ1VwQ3I4OUFiaVFmalc1M2JwLWFZWGVORTlCNVZmWkt0RjhfN0lKRDJSSU11bVpHTnQ5V1dCZnJTZ3Jn?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## Scurry to count losses and gains as India-US trade deal raises questions over 'US tilt'
+
+### Post
+
+🌊 The news: Scurry to count losses and gains as India-US trade deal raises questions over 'US tilt'
 
 The hidden link nobody's talking about:
 US tariffs on Indian goods → Indian rupee strength → TCS
@@ -345,8 +345,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 India-US trade deal: Govt sources take critics head-on with a fine print defence
-Source: The Economic Times
+📰 Scurry to count losses and gains as India-US trade deal raises questions over 'US tilt'
+Source: Telegraph India
 
 ▼ Welspun Living (NSE:WELSPUNLIV) [IN] — headwind, via US tariffs on Indian goods
 ▼ Avanti Feeds (NSE:AVANTIFEED) [IN] — headwind, via US tariffs on Indian goods
@@ -354,7 +354,7 @@ Source: The Economic Times
 ◆ Dr. Reddy's (NSE:DRREDDY) [IN] — exposed, via US tariffs on Indian goods
 ◆ Cipla (NSE:CIPLA) [IN] — exposed, via US tariffs on Indian goods
 
-https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeHFWbFNscGhxN1lFQ3FHaDJ5Z05HWkFYVUh0a1F1SHVsWVB6ZGpjXzBQcjl4VlJEeXFaY01CSDBnUEhkemVVU3FzRU9RN1RLcTZQWEw2NlNWQWdCZ2hYZ3M4blk0YWY0d0l2UXpRb0Q3WWJQUVJ0amw2aUJlODN4TmFqUEM3SUZMbks5dlVnVTZuQUZ4WC1NcVNBRWJSSmV2Q0lxek1GcGZOb1UtU0s2YlR6X0FoUFpYbnhXZjNVTGtHVjdoTzF4LUFkNWZKVmRFa2wyc2Y3N2xwQWVPU0hDOGtnS0RlT3RZVDlDVWl2S3TSAfYBQVVfeXFMT0ktQUFfWFh3TzRuaUJDdnFPeVptUU11bkwyOHJibzhwN0QzbG9zSmFZTUZrSnhLSzBBMzh4dVlMZ0pucjh2Zk1ZVzZJeDV3b29pVDVTM25WUlRmM2NxR1NQc0Q5ZmNvUDZWS2k5dDVBQnpMQnNfNy0wNlNHVXVqVlVpaHI3R2ktdWtxUFlURWVwZl82Smg3bTM3WXpNMF9xYlR5bFZPbS1COG4zdXBzS1ZoY3oxeEhKeFNTazRqZElRbkl3c2I0anFuRWhTRzdweGpCdTYzbE9DcG14Z1JfLUN5cDFSYlotNU9xUm9WcVlQUmpGS1Bn?oc=5
+https://news.google.com/rss/articles/CBMi2wFBVV95cUxNekh6VkdHUDRwNENvVjVXeGZZUjNRcWZGYUcwejJObWoyaDlmVDBUekpQbktzcEY0N0otMV9uU1JjdjFUOG9DMnkybXdmM3huWUdDcm5UWkU0cThiVV94eUdjaWNMX3c1dXlyX3JSWEpveWY1bTZXZEhacmlha2ZyNTNBOXFobUxCVTBCQ2Y0NWU2ZWJ5bEl1NjRDMDE0RjAtRFBQdk9sdGJlRGpCa0c0LWU1UEMyU0dCVnFSVWVfRWMyQ3pRbkxIa2puS3gwNU0zMVV0RWRMNHRNWHPSAeABQVVfeXFMTkx2WkREWERkbkZmZ0xjd3pEQVlWLUFrSzZybVlKaFA3Sm5pS3A0Mzc2S3dEbWZzSUlZUldFU3pqbUQ4OGJjbmhOMW5iLTl3Tmg0cWlKUTJwcEg4Nzc2dzNHYmpGZVBJeExUY2xkQlROMGhpc2tBeFpBUTM1V2lwRWY4SnFoVkdhR2h0R3NYWnJiMTFNWTk0NDVST2xfUnJfRmt1UW9tTXluUDdJYVk4UW4xQW9lNHVSeDlrZGZzSG4yRmRwWEdjU3lyOTNQM0hVS1Y3ZWV3UUZidEtXNGFsUTY?oc=5
 
 Research & education only. Not investment advice.
 
