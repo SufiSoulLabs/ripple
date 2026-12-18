@@ -323517,5 +323517,202 @@
 ]
 }
 ]
+},
+{
+"id": "de3a293814a6",
+"title": "Fed President John Williams Signals Higher Rates as AI Spending Fuels Inflation",
+"url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5EdTNBSEZjOUU5VkEtN0sxV3V6eFJrQUhtWFkxaF9vZmkwS1F6SERGYWJwaGVUX3loU20tbF80TVNOTk9BcC1xRW9CcEtBbDMySV9IYjE4dFg3aU1vUmlMaU1EREttYk1UaGRWT2tTQnJNd182R3VKSVln?oc=5",
+"published": "2026-12-18T19:46:49+00:00",
+"logged": "2026-12-18T21:58:22.245338+00:00",
+"impacts": [
+{
+"id": "nvidia",
+"name": "Nvidia",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "AI / data-centre spending",
+"to": "Nvidia",
+"why": "Data-centre buildouts run on Nvidia GPUs"
+}
+]
+},
+{
+"id": "tsmc",
+"name": "TSMC",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "AI / data-centre spending",
+"to": "TSMC",
+"why": "TSMC manufactures most advanced AI chips"
+}
+]
+},
+{
+"id": "tcs",
+"name": "TCS",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "AI / data-centre spending",
+"to": "TCS",
+"why": "AI can bring new deals but also shrink traditional services work"
+}
+]
+},
+{
+"id": "infosys",
+"name": "Infosys",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "AI / data-centre spending",
+"to": "Infosys",
+"why": "AI can bring new deals but also shrink traditional services work"
+}
+]
+},
+{
+"id": "wipro",
+"name": "Wipro",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "AI / data-centre spending",
+"to": "Wipro",
+"why": "AI can bring new deals but also shrink traditional services work"
+}
+]
+},
+{
+"id": "hcltech",
+"name": "HCLTech",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "AI / data-centre spending",
+"to": "HCLTech",
+"why": "AI can bring new deals but also shrink traditional services work"
+}
+]
+},
+{
+"id": "techm",
+"name": "Tech Mahindra",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "AI / data-centre spending",
+"to": "Tech Mahindra",
+"why": "AI can bring new deals but also shrink traditional services work"
+}
+]
+},
+{
+"id": "maruti",
+"name": "Maruti Suzuki",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "AI / data-centre spending",
+"to": "TSMC",
+"why": "TSMC manufactures most advanced AI chips"
+},
+{
+"from": "TSMC",
+"to": "Semiconductor supply",
+"why": "TSMC is the world's largest contract chipmaker"
+},
+{
+"from": "Semiconductor supply",
+"to": "Maruti Suzuki",
+"why": "The 2021 chip shortage forced carmakers, including Maruti, to cut production"
+}
+]
+}
+]
+},
+{
+"id": "5e324188e360",
+"title": "Indices 2027 Outlook: Rate Hikes, Recession Fears and the Fed’s Abandon of the Third Mandate",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWGZoalZRU3c5MnZ4SjVPdlFfenI1dHBHVmpRQVhRRXBMSkJncGh1SVhxcm13T3dsLXdpZ1hfcVRDYUZJOUxUSkpWeUE1VENwTXc5VTlmRy1SZElkcVhlQVR6VDI4UXpKUUtjaUJsSkRJWkdGcEZHRmtwb25GUDdsWHl3dmFDWS1ZWFlRc1RmaEpHdE10V2Q1ZDRTVFFCVXdxdFB4MFZpN05DakdPRlpiRGlyMVR0NFVfNlhKTm02emhrMHpDTEF3d29YSUw3OE9fcUlj?oc=5",
+"published": "2026-12-18T20:58:54+00:00",
+"logged": "2026-12-18T21:58:22.245338+00:00",
+"impacts": [
+{
+"id": "tcs",
+"name": "TCS",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "US economic slowdown risk",
+"to": "TCS",
+"why": "North America is roughly half of revenue for big Indian IT firms; clients cut tech budgets in a slowdown"
+}
+]
+},
+{
+"id": "infosys",
+"name": "Infosys",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "US economic slowdown risk",
+"to": "Infosys",
+"why": "North America is roughly half of revenue for big Indian IT firms; clients cut tech budgets in a slowdown"
+}
+]
+},
+{
+"id": "wipro",
+"name": "Wipro",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "US economic slowdown risk",
+"to": "Wipro",
+"why": "North America is roughly half of revenue for big Indian IT firms; clients cut tech budgets in a slowdown"
+}
+]
+},
+{
+"id": "hcltech",
+"name": "HCLTech",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "US economic slowdown risk",
+"to": "HCLTech",
+"why": "North America is roughly half of revenue for big Indian IT firms; clients cut tech budgets in a slowdown"
+}
+]
+},
+{
+"id": "techm",
+"name": "Tech Mahindra",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "US economic slowdown risk",
+"to": "Tech Mahindra",
+"why": "North America is roughly half of revenue for big Indian IT firms; clients cut tech budgets in a slowdown"
+}
+]
+}
+]
 }
 ]
