@@ -1,4 +1,40 @@
-# Ripple posts — 2026-12-18 09:34 UTC
+# Ripple posts — 2026-12-18 17:42 UTC
+
+## Iran's Escalation Threatens to Send Oil Prices Even Higher
+
+### Post
+
+🌊 The news: Iran's Escalation Threatens to Send Oil Prices Even Higher
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Iran's Escalation Threatens to Send Oil Prices Even Higher
+Source: Crude Oil Prices Today | OilPrice.com
+
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMiogFBVV95cUxNbkNjeWRWQmUxalliSkgxellHMkpwS1FYSUlUUDVncGhFU1ZvMVQyZlN5VTRKcG9xQ2NyTFhjRHd5VlBRSzZpcExuQXRISURfSXplYmp2QXU0TERlaDhVZm9scUpFN1p4NTJBcEY1X252SHF3VDlqcHNtam53U0EzUzI5elRPamJnczJYR2hqLUxubW5idWdONkxsZks1bG1qNWfSAacBQVVfeXFMTlVib05TMmJfeHp3VmkycXlQM1pYWWdpOC1pZ2lEclhPenFzZnRqdDFzamIxd0lUUWVlRnZ1cDJzbkswd3Bjc2Q4NnV1ZzJabVlUYUdUVzhQNFNxeU5UaG02elY5VlU0SlVlckxBWUJtMmNtWmxuZTk3VG1obEZMSHdFRFFBLXhGTGhQTlBlQU9BRDAyWDdQR3pIUm1aQkhiUmMyUnhObjQ?oc=5
+
+Research & education only. Not investment advice.
+
+---
 
 ## Crude Oil Prices Rise in Middle East, 17 Dec 2026
 
@@ -180,6 +216,42 @@ Research & education only. Not investment advice.
 
 ---
 
+## Brent crude may remain at $80-90 a barrel through 2027, fall below $80 only in Q4: ICICI Report
+
+### Post
+
+🌊 The news: Brent crude may remain at $80-90 a barrel through 2027, fall below $80 only in Q4: ICICI Report
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Brent crude may remain at $80-90 a barrel through 2027, fall below $80 only in Q4: ICICI Report
+Source: ET EnergyWorld
+
+▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
+▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
+▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
+▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
+▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMi9AFBVV95cUxNeXJSb2hWeG90Si1veWhRYWE1YlhwNVd5SHFreTJNSzlqb0VCT2Eyc0xiUlNSYVFLTFJBVTZTWldRNWRKTDZjNGRqZWpVSkJWSDZfc1BsMklPM1dPb2cyNFREbzBqOXVxb0xFVzYyUzNHZTktYlZ6MWhDZnVMTmlNWmhVM0hVRWw1Y3duY3VEZGRVdHZwaWR2MERmMVJLZVRlX2RJb2hZb1k5OExqUjJqMjFINlRwUkRiSHNNTFh3OVJLYmxxcmVyeUROZFBwS0psUmk1SksxTjdPUXFPTWtkazI2blFaM2lhc3dKODFXX3JieDFk0gH6AUFVX3lxTE5uRGhueHkyY1kxSVY2c3RrNWxwMjV4b2Exc19zOVBVZV9YT1EzaTBvTEE1VHp0azdMWEFkSFVESk5HSWt2ZHRJdDdNVTQ5SmVfN3JJMlJTOERCTHgwd0NrX3c1Z0lvV0taVEpwc3FnRjBGT3JuSHR1U3ZaREVpU09uc2JpWS14VlotRExtdkdTQjBVTW5pdlRiaTcxYVdZTDB2c3JOcUdUYlMxUzdoRC1VaGN3SWxUYWtjVU43SVFnVXBDcjg5QWJpUWZqVzUzYnAtYVlYZU5FOUI1VmZaS3RGOF83SUpEMlJJTXVtWkdOdDlXV0JmclNncmc?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
 ## West of Suez: Brent, LSGO cracks extend rally on Hormuz attacks
 
 ### Post
@@ -216,11 +288,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks
+## Crude Oil holds above $80 as tanker attacks feed a recovery
 
 ### Post
 
-🌊 The news: Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks
+🌊 The news: Crude Oil holds above $80 as tanker attacks feed a recovery
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -228,7 +300,7 @@ Crude oil price → Indian rupee strength → TCS
 • India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
 • IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
 
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+Also in the ripple: Indian Oil ◆, BPCL ◆, HPCL ◆, ONGC ◆
 
 ▲ possible tailwind ▼ possible headwind ◆ exposed
 Research & education only. Not investment advice.
@@ -237,16 +309,16 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Oil Prices Set for 5% Weekly Gain as Iran Escalates Tanker Attacks
-Source: Crude Oil Prices Today | OilPrice.com
+📰 Crude Oil holds above $80 as tanker attacks feed a recovery
+Source: FXStreet
 
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
+◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
+◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
+◆ HPCL (NSE:HINDPETRO) [IN] — exposed, via Crude oil price
+◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
+◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMivgFBVV95cUxNYy12U04tRUVxMFFscnRBaEJOTG9JUkx5RC04RzNFVWxBOFRaN2Nta2I5NFBLUzkxX0JJTkxwS2lKXzd0OTQxZlRTRHRsNEZ1X2NIZmtDNDBKY1MtZXhvRzNCQ1BuWnlnWnRseVY4YjA0VUdJMUxHOGF5RG1jYXQ1WjFPTV9UVlYxelJWMWl6ajZFUkM4cHkwVWh4WHBjNHdUdXpZSXVKckhCdkVmUGJENENmN21RUnZVOTcyREl30gHDAUFVX3lxTE9ya3o5dGs3QkIxYURMcUkybVJfMXkxS3Zva1dZQW9kQUZlcy1jMXRQQml5YkJKZ0x4SGJNQzVJam1JdGxSWFFDMVBoVy1fNHNUYVFrWU51Z1dJcWVlbnJ2amFaNmJGX0hqNzJ1c3lzWDlGbThpdXJsY3hXUEhsQ3VHMEx2dzFESHhQRGxycHVzb3MwTnBGMGNYdDZxVWZOdEwyRVNoVy1XVVJsdDlsaXRSbV9Ga0ZnWlNRdnpjYW1wa0JMQQ?oc=5
+https://news.google.com/rss/articles/CBMiowFBVV95cUxQMXh6UVpLUzFMSGpFWDVJamEtbHpWRXZrM3FvSHpIOF9rR09aZVQyOTlucnpkcmUyWHNOSkRHMTlKQnMtNXlZV3h5NjlLamFta19SRHQ0S2l0SXZLcXJPQl9FTTQ2Y3ZhNHNHRjYtS0hKYnN1SXpIXzUzc3ZwOXlvR1RxdDNjSjk5ODg0VnB3Y3NfQjNNUnZUaktvNW42MUdqQkhZ?oc=5
 
 Research & education only. Not investment advice.
 
@@ -283,78 +355,6 @@ Source: WSJ
 ▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
 
 https://news.google.com/rss/articles/CBMinwFBVV95cUxOQmdReFhPUmx3bWkxa3VJSWQxSkZpVWk3WnIzSmtvMkNtOFFXdmVvdXl1NXJmRFVNSFhSWmQyemdhRkVoMmdOODNjanotbXN3dEFWY2E2NUZ4Qnc2M3pvbml2M1lUZ1FyN2ZmTUtKUGMxeDdpRlR0TVNaWndVd0dMWWZWeE1BZnJubXU1eUFoT3U4dkIydi1ZZWRyeTQ1eFE?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Brent crude may remain at $80-90 a barrel through 2027, fall below $80 only in Q4: ICICI Report
-
-### Post
-
-🌊 The news: Brent crude may remain at $80-90 a barrel through 2027, fall below $80 only in Q4: ICICI Report
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Brent crude may remain at $80-90 a barrel through 2027, fall below $80 only in Q4: ICICI Report
-Source: ET EnergyWorld
-
-▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
-▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
-▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
-▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
-▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMirgJBVV95cUxPamo2QjhjZmctUnJHb2VET0h3TjIxSG5nbG14LUdoYWNnLS1JdjNKZUE1VzdBMUotaWZwdWs4alFsMy1pbFkxMVo2LUJmTENwQlBGbkswOG5ud3JFcmJOR09tUkZ2cGp2S2ZNZHBWMjh0VlZpVmxzNkJjRjNRMElzRjd4WDJsZzNVLWY1eXJ6NzZmNHJKcUMwc3lmYTBybnlNVEdCbmhpczFzNzl6N3doNGdTeW1qNU5sVHZtQUVmQWdhQ3V3WDFENzk5eHBSOXBFRTVwWk5tczV3VlJPcWUtRWVoRkhiQUpVclFZTDVFdjhoTXhlTzRzUDN2NHE5bHZIOVMyblYwSVNhY3JWUU1qOS02dXdXN2NwaFFabXAyUnRxUFVSdnFlMVE3QUpBUdIB-gFBVV95cUxObkRobnh5MmNZMUlWNnN0azVscDI1eG9hMXNfczlQVWVfWE9RM2kwb0xBNVR6dGs3TFhBZEhVREpOR0lrdmR0SXQ3TVU0OUplXzdySTJSUzhEQkx4MHdDa193NWdJb1dLWlRKcHNxZ0YwRk9ybkh0dVN2WkRFaVNPbnNiaVkteFZaLURMbXZHU0IwVU1uaXZUYmk3MWFXWUwwdnNyTnFHVGJTMVM3aEQtVWhjd0lsVGFrY1VON0lRZ1VwQ3I4OUFiaVFmalc1M2JwLWFZWGVORTlCNVZmWkt0RjhfN0lKRDJSSU11bVpHTnQ5V1dCZnJTZ3Jn?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Scurry to count losses and gains as India-US trade deal raises questions over 'US tilt'
-
-### Post
-
-🌊 The news: Scurry to count losses and gains as India-US trade deal raises questions over 'US tilt'
-
-The hidden link nobody's talking about:
-US tariffs on Indian goods → Indian rupee strength → TCS
-
-• Trade friction can hit export earnings and sentiment on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Welspun Living ▼, Avanti Feeds ▼, Sun Pharma ◆, Dr. Reddy's ◆
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Scurry to count losses and gains as India-US trade deal raises questions over 'US tilt'
-Source: Telegraph India
-
-▼ Welspun Living (NSE:WELSPUNLIV) [IN] — headwind, via US tariffs on Indian goods
-▼ Avanti Feeds (NSE:AVANTIFEED) [IN] — headwind, via US tariffs on Indian goods
-◆ Sun Pharma (NSE:SUNPHARMA) [IN] — exposed, via US tariffs on Indian goods
-◆ Dr. Reddy's (NSE:DRREDDY) [IN] — exposed, via US tariffs on Indian goods
-◆ Cipla (NSE:CIPLA) [IN] — exposed, via US tariffs on Indian goods
-
-https://news.google.com/rss/articles/CBMi2wFBVV95cUxNekh6VkdHUDRwNENvVjVXeGZZUjNRcWZGYUcwejJObWoyaDlmVDBUekpQbktzcEY0N0otMV9uU1JjdjFUOG9DMnkybXdmM3huWUdDcm5UWkU0cThiVV94eUdjaWNMX3c1dXlyX3JSWEpveWY1bTZXZEhacmlha2ZyNTNBOXFobUxCVTBCQ2Y0NWU2ZWJ5bEl1NjRDMDE0RjAtRFBQdk9sdGJlRGpCa0c0LWU1UEMyU0dCVnFSVWVfRWMyQ3pRbkxIa2puS3gwNU0zMVV0RWRMNHRNWHPSAeABQVVfeXFMTkx2WkREWERkbkZmZ0xjd3pEQVlWLUFrSzZybVlKaFA3Sm5pS3A0Mzc2S3dEbWZzSUlZUldFU3pqbUQ4OGJjbmhOMW5iLTl3Tmg0cWlKUTJwcEg4Nzc2dzNHYmpGZVBJeExUY2xkQlROMGhpc2tBeFpBUTM1V2lwRWY4SnFoVkdhR2h0R3NYWnJiMTFNWTk0NDVST2xfUnJfRmt1UW9tTXluUDdJYVk4UW4xQW9lNHVSeDlrZGZzSG4yRmRwWEdjU3lyOTNQM0hVS1Y3ZWV3UUZidEtXNGFsUTY?oc=5
 
 Research & education only. Not investment advice.
 
