@@ -1,4 +1,4 @@
-# Ripple posts — 2026-12-19 17:03 UTC
+# Ripple posts — 2026-12-19 21:16 UTC
 
 ## Brent rises 6.2% in week to Dec 18 after tanker attacks
 
@@ -144,42 +144,6 @@ Research & education only. Not investment advice.
 
 ---
 
-## West of Suez: Brent, LSGO cracks extend rally on Hormuz attacks
-
-### Post
-
-🌊 The news: West of Suez: Brent, LSGO cracks extend rally on Hormuz attacks
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 West of Suez: Brent, LSGO cracks extend rally on Hormuz attacks
-Source: Quantum Commodity Intelligence
-
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMipwFBVV95cUxNaC1Gb3E1RGxJQS1QMFM1cmg0V2RZNTBCTUVuWVdKajBmandqVkxFYnBKWlV3ejdBQmxzdmdlLWZ2NTk1UlVTQzZNdEZXQmhJNWExLUNDV2RZNmt5QlBTWC01ZUVDeVgwemU2SF9sV0tWN1M4UjNaTlZyY3dGQTFIRUlQeVpvbnNZX0plMkdJTkI4OHYtV0FRTEFMdFBuZkpWQWQ1b2JIQQ?oc=5
-
-Research & education only. Not investment advice.
-
----
-
 ## Higher oil prices seen in Haynes Boone Fall price deck - Midland Reporter-Telegram
 
 ### Post
@@ -216,11 +180,47 @@ Research & education only. Not investment advice.
 
 ---
 
-## Crude Oil Murban Feb '27 Futures Price History
+## West of Suez: Brent, LSGO cracks extend rally on Hormuz attacks
 
 ### Post
 
-🌊 The news: Crude Oil Murban Feb '27 Futures Price History
+🌊 The news: West of Suez: Brent, LSGO cracks extend rally on Hormuz attacks
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 West of Suez: Brent, LSGO cracks extend rally on Hormuz attacks
+Source: Quantum Commodity Intelligence
+
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMipwFBVV95cUxNaC1Gb3E1RGxJQS1QMFM1cmg0V2RZNTBCTUVuWVdKajBmandqVkxFYnBKWlV3ejdBQmxzdmdlLWZ2NTk1UlVTQzZNdEZXQmhJNWExLUNDV2RZNmt5QlBTWC01ZUVDeVgwemU2SF9sV0tWN1M4UjNaTlZyY3dGQTFIRUlQeVpvbnNZX0plMkdJTkI4OHYtV0FRTEFMdFBuZkpWQWQ1b2JIQQ?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## Crude futures settle mixed Oil prices settled mixed on Friday. The West Texas Intermediate (WTI) for January delivery lost 26 cents, or 0.32 percent, to settle at 81.25 U.S. dollars a barrel on the New York Mercantile Exchange. Brent crude for February delivery i
+
+### Post
+
+🌊 The news: Crude futures settle mixed Oil prices settled mixed on Friday. The West Texas Intermediate (WTI) for January delivery lost 26 cents, or 0.32 percent, to settle at 81.25 U.S. dollars a barrel on the New York Mercantile Exchange. Brent crude for February delivery i
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -237,8 +237,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Crude Oil Murban Feb '27 Futures Price History
-Source: Barchart.com
+📰 Crude futures settle mixed Oil prices settled mixed on Friday. The West Texas Intermediate (WTI) for January delivery lost 26 cents, or 0.32 percent, to settle at 81.25 U.S. dollars a barrel on the New York Mercantile Exchange. Brent crude for February delivery i
+Source: LinkedIn
 
 ◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
 ◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
@@ -246,7 +246,7 @@ Source: Barchart.com
 ◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMifkFVX3lxTE5BdVhWLTZpZDc1TGdaSTlWbFM3MWFWRVBOTFpGemhpdTFtRVhZYnlCMHZacE9QZ29lV0N3SmV5WDR2SERhNzdOQVQ5bHRoV3hIVktNeklBcVNYSXE3ZTlRTmx4eEoyRGFxRW9kR0Y3V2lkeUlhVnBFZTE0UzVzdw?oc=5
+https://news.google.com/rss/articles/CBMixgFBVV95cUxQdm1CZG1XUE9leTR4TnIzNXcxa3Rsb1AyOU5ZU213Y3VhdDd3Q3UzMVFSWDBQVjUtdHFJQ2pjZEk0UHhUWHd6U0lTa01keDE2NnN0UXZuWE11b2lHM3ZBR2d4Nml2OUtTUDhXeGNkWHlsSVdzMmVwS2llWHMxQTRKNTN6Z0dfOEFJWUJWQUpRb2dQU0E3SE9xSHZPWXYwOXBNUVFNQUJPN3huLUdLdU9SMU5HeUViYVB1OS1ZWFpNX3VqVEttTUE?oc=5
 
 Research & education only. Not investment advice.
 
@@ -288,11 +288,47 @@ Research & education only. Not investment advice.
 
 ---
 
-## Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor
+## Crude Oil Murban Feb '27 Futures Price History
 
 ### Post
 
-🌊 The news: Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor
+🌊 The news: Crude Oil Murban Feb '27 Futures Price History
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ◆, BPCL ◆, HPCL ◆, ONGC ◆
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Crude Oil Murban Feb '27 Futures Price History
+Source: Barchart.com
+
+◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
+◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
+◆ HPCL (NSE:HINDPETRO) [IN] — exposed, via Crude oil price
+◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
+◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
+
+https://news.google.com/rss/articles/CBMifkFVX3lxTE5BdVhWLTZpZDc1TGdaSTlWbFM3MWFWRVBOTFpGemhpdTFtRVhZYnlCMHZacE9QZ29lV0N3SmV5WDR2SERhNzdOQVQ5bHRoV3hIVktNeklBcVNYSXE3ZTlRTmx4eEoyRGFxRW9kR0Y3V2lkeUlhVnBFZTE0UzVzdw?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## Why is Strait of Hormuz closed again? Here's what Iran authorities are saying
+
+### Post
+
+🌊 The news: Why is Strait of Hormuz closed again? Here's what Iran authorities are saying
 
 The hidden link nobody's talking about:
 Strait of Hormuz tension → Crude oil price → Indian rupee strength → TCS
@@ -310,8 +346,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Iran widens maritime war beyond Strait of Hormuz, targeting ships at anchor
-Source: New York Post
+📰 Why is Strait of Hormuz closed again? Here's what Iran authorities are saying
+Source: The Economic Times
 
 ▼ Indian Oil (NSE:IOC) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
 ▼ BPCL (NSE:BPCL) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
@@ -319,43 +355,7 @@ Source: New York Post
 ▲ ONGC (NSE:ONGC) [IN] — tailwind, via Strait of Hormuz tension → Crude oil price
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
 
-https://news.google.com/rss/articles/CBMiogFBVV95cUxQQVVjUzNMajJNVk82NDdoVXRYNWlvRDJORGNHMzhMXzNjYnJ0VHF3dmlCWE5yekM3MjFLaTRzUm0zNkpkOWFyNnNxVllHZGNkallzem40NmNIMTgxYXlYcG1GN2F6aUtid01UT055akg1ajJCcUVLRUdobC16LW9yekxFSXFPRUVkQkxDRG9vNk1tc3c2aUUxeUl4VmxqcVhwNXc?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report
-
-### Post
-
-🌊 The news: Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ◆, BPCL ◆, HPCL ◆, ONGC ◆
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Iraq clears preliminary Chevron, Exxon oilfield deals tied to oil prices - report
-Source: Investing.com
-
-◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
-◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
-◆ HPCL (NSE:HINDPETRO) [IN] — exposed, via Crude oil price
-◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
-◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
-
-https://news.google.com/rss/articles/CBMi0gFBVV95cUxNbU5GOEJ2RHd1X1haUWJIOU5kTHpLWVZpMzg5eGw0UjlRY0NKaEhvNmNpejdRbTJHR2tjdnRqSnc3Vm9MUG5kZmVpSDIzazdlRHNTOUFDX0oxNkFyNUk2ZTZEajdMdG9yTFBCeTNjMURvdFNEMGpUSlVCY192OHJfaG9wd2VRLUpXTTR2ckstOFYyTWtpVHl3cm1aTTFEMmlSMkZfX0xaSWJEV1R1U003MkRxaTFsc2o1TFcxb3p5aUZBZ2NseHNYYVgwUWlzRDUxWWc?oc=5
+https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMDVkbzUxc1pjX01wYXk5ZjViVUE5QVcxenVnMHR2X2dYTUVJN0VVNGFmZGhENWZDcHVPLVliSllYNC1UaGxSMjZnSnRnc0Z5dF9USUZJbXpsaERSTDFsX0xEWUxPSUNzRm1zMzJMTGdpVTVxTGFrcTVMb2dxcXpxeFRHU1ZpUmJORTBvdE1sdnI5REZmTFp1RUtIS1E0LU9EUlprQldtX1hsSXN5OTlxTFdIdXVQVDJzQ0xtZWNIV1kzeENXbXg2RzM0a201OXdQSkNDX9IB2gFBVV95cUxNVHVZSkhfOXBabzZESmVKcXo1ckJvdmZJMHpHSC1oWUcwSko1Tm5QMFFvTjN4aVd2SHNYaEVIbjc1UUNHNE1RdG1Fb3JXZGFNYThCaXduR1ZUSExZVzI5aHhGaFhIY0Q1TThXR1g2TEdTLVFYRnJzQ2o0QkszZmVVVkt3TnV6dUg4TUpHcDlHbWFuVWwxVVRSQWpIOFppXzN1MXFSLUdZb0pyaHpnd094d2NQd0lONExISGtQbkRTT1p2RWxfRmVzOHpqYjNuOFpPeXhJZ1pFOEEzUQ?oc=5
 
 Research & education only. Not investment advice.
 
