@@ -1,4 +1,4 @@
-# Ripple posts — 2026-12-19 05:10 UTC
+# Ripple posts — 2026-12-19 06:10 UTC
 
 ## Brent rises 6.2% in week to Dec 18 after tanker attacks
 
@@ -72,42 +72,6 @@ Research & education only. Not investment advice.
 
 ---
 
-## Oil prices unlikely to fall sharply as China rebuilds diesel stocks
-
-### Post
-
-🌊 The news: Oil prices unlikely to fall sharply as China rebuilds diesel stocks
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Oil prices unlikely to fall sharply as China rebuilds diesel stocks
-Source: TOKENPOST
-
-▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
-▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
-▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
-▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
-▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rTnNQcEhkZXFHc0REcVVyWGlXNGJaTTE3ckRPVDlpbkx2R01yNmgwWXpOZXlnb1JBWHlrZ0FlZEpkQW5CRjlKU00wRk04ZmdEWEhxNW1CYkRvUQ?oc=5
-
-Research & education only. Not investment advice.
-
----
-
 ## Airline Stocks In 2027: The Lower Oil Price Trade Is Overrated (NYSEARCA:USO)
 
 ### Post
@@ -175,6 +139,42 @@ Source: Nasdaq
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
 https://news.google.com/rss/articles/CBMikgFBVV95cUxOSDdzdkhFUmpJM1NBUXdtVmxISVFtZ3pjbExMQjFJZ0ZrTEtBMVRYUjdsU0t5bEFoMDRvbVNnY2Z1Z1pwWDVLcEdYVWRwNlNvcjhDdzZ1ZUlFSmhvX01WbzVsTU5GOXlseW9lZ29SdGN2NDZZMFJxMjVpRER2VWk4RXR2ZkotYkFLVzNIanpmd0cyQQ?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## Oil prices unlikely to fall sharply as China rebuilds diesel stocks
+
+### Post
+
+🌊 The news: Oil prices unlikely to fall sharply as China rebuilds diesel stocks
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Oil prices unlikely to fall sharply as China rebuilds diesel stocks
+Source: TOKENPOST
+
+▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
+▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
+▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
+▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
+▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rTnNQcEhkZXFHc0REcVVyWGlXNGJaTTE3ckRPVDlpbkx2R01yNmgwWXpOZXlnb1JBWHlrZ0FlZEpkQW5CRjlKU00wRk04ZmdEWEhxNW1CYkRvUQ?oc=5
 
 Research & education only. Not investment advice.
 
