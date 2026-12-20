@@ -1,4 +1,4 @@
-# Ripple posts — 2026-12-19 23:55 UTC
+# Ripple posts — 2026-12-20 04:58 UTC
 
 ## Higher oil prices seen in Haynes Boone Fall price deck - Midland Reporter-Telegram
 
@@ -180,11 +180,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Crude futures settle mixed Oil prices settled mixed on Friday. The West Texas Intermediate (WTI) for January delivery lost 26 cents, or 0.32 percent, to settle at 81.25 U.S. dollars a barrel on the New York Mercantile Exchange. Brent crude for February delivery i
+## US in Talks with China for Crude Oil Export: Energy Secretary
 
 ### Post
 
-🌊 The news: Crude futures settle mixed Oil prices settled mixed on Friday. The West Texas Intermediate (WTI) for January delivery lost 26 cents, or 0.32 percent, to settle at 81.25 U.S. dollars a barrel on the New York Mercantile Exchange. Brent crude for February delivery i
+🌊 The news: US in Talks with China for Crude Oil Export: Energy Secretary
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -201,8 +201,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Crude futures settle mixed Oil prices settled mixed on Friday. The West Texas Intermediate (WTI) for January delivery lost 26 cents, or 0.32 percent, to settle at 81.25 U.S. dollars a barrel on the New York Mercantile Exchange. Brent crude for February delivery i
-Source: LinkedIn
+📰 US in Talks with China for Crude Oil Export: Energy Secretary
+Source: Vision Times
 
 ◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
 ◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
@@ -210,7 +210,7 @@ Source: LinkedIn
 ◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMixgFBVV95cUxQdm1CZG1XUE9leTR4TnIzNXcxa3Rsb1AyOU5ZU213Y3VhdDd3Q3UzMVFSWDBQVjUtdHFJQ2pjZEk0UHhUWHd6U0lTa01keDE2NnN0UXZuWE11b2lHM3ZBR2d4Nml2OUtTUDhXeGNkWHlsSVdzMmVwS2llWHMxQTRKNTN6Z0dfOEFJWUJWQUpRb2dQU0E3SE9xSHZPWXYwOXBNUVFNQUJPN3huLUdLdU9SMU5HeUViYVB1OS1ZWFpNX3VqVEttTUE?oc=5
+https://news.google.com/rss/articles/CBMipwFBVV95cUxPSUhjdS1xTXI4dE81N1ViNlZWQXREcEVLRTlTNWJuWnBrQlVOZHhhRC0yN0xxNkx3YUtGVWpLRkg2LUNRd0dBZi14U1BqZDEwOG0zMVBZMHF6WW5VNktiN212Ml9YQWpiLTFnOGY4ZmFtMm9nekJCY1VMT0ZrWmk4c18xUDJSM1Z3dUg2QWh5al9PRWJrNjZCb0FWS0VHV3JVOHJuMGtfdw?oc=5
 
 Research & education only. Not investment advice.
 
@@ -252,6 +252,42 @@ Research & education only. Not investment advice.
 
 ---
 
+## Markets today | Oil prices slide further as hopes of US-Iran deal lift global stocks
+
+### Post
+
+🌊 The news: Markets today | Oil prices slide further as hopes of US-Iran deal lift global stocks
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Markets today | Oil prices slide further as hopes of US-Iran deal lift global stocks
+Source: Cape Argus
+
+▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
+▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
+▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
+▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
+▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQnB6T21KOUJHRjNIa3R3OGdmM2J6d2xVMFYtQkZZcDNIT19nWTRlV0tON1hZSjJncEtVTExZb0wwZWdNSDFSTWJVN0s1MzVWTFlnd19XSnRjRlRNYnhLaWtiVTFjclNmay1oR3pxV2lrMVIyVFhiUUtFUDQ0OGFwUEk3Sm9KVXJGY3gtaGNjNUN2Sl8wUW52WkhTeDRwZ2YxcW9DWnEtRnRIY0RuYS13V3RwZ0wtUUY4Y2QwLTVJM3d3UjdWd3VxSGU1SEJ1Wkdm?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
 ## Iran says 4 tankers exploded in Strait of Hormuz amid maritime crackdown
 
 ### Post
@@ -284,42 +320,6 @@ Source: Chosunbiz
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
 
 https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLWZmVUliR1k1MlFFcHZoeUJiVk9KM0YtUElDVjhUa044R0I1NDhFU2VqelVvYWdxNmlvWHdGaXJ2bEFDN0tiTHpUT1cxcTBZUVdjYmVQQVlQUG5qS0xiM0JuTTJnUUhFNEQyb2Q0WEZ1S2NSQUdJcGJFeHVIbDl3MGJFVUFEbmZS0gGcAUFVX3lxTE9pZ0pfYjRlQVg0OGRISHRYY0tPRVc2LTdFblZiakhTODVjSThVa2N0VF9zWFJ5WXFRNXRQNVVNVkxDWUNua0xtSG40amhKUnIwaFVWUkpVV2tsWWFOc3o2aTd4bkhZcjNia3V3NlFWVkV0TkJNVVp4by1wXzM5bnRrdE1IT0dzbXh1MlNTeGVsYUFpanZSU0dyYS1LYg?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Oil prices up over Saudi output cut, vaccine hopes
-
-### Post
-
-🌊 The news: Oil prices up over Saudi output cut, vaccine hopes
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Oil prices up over Saudi output cut, vaccine hopes
-Source: Yeni Safak English
-
-▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
-▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
-▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
-▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
-▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMilAFBVV95cUxOMnlyVVRJdnZaSFdnRTRqXzgwc25CLWdrbktjR3NadjZVUjRGc0VMaVM3WVlrNFl2aXQ0S29WR21jbUZURGFRSjBTekphYjR4aVRZTUI1S21FT3UtSDRtOUtEQTE4UzVzNjMxVU9yRW1nQWZrY191WlZ0RnhCLTR5ZW9PS3k4XzRCM1lna2VpZlZvY2VZ?oc=5
 
 Research & education only. Not investment advice.
 
