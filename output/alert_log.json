@@ -341918,6 +341918,92 @@
 ]
 },
 {
+"id": "d24a8c12c813",
+"title": "Taiwan Semiconductor Manufacturing Posts Record Q3 Profit of NT$763 Billion, EPS NT$29.43 Beats Estimates",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1QcGdTaFlmOVVNUXRKaDJENmNEMHkzVk5kejNscGJaN3NZdVZlSTRxSEYyM0tIQ2t5ZW53N2poVUpGR1hNWU0wTV9xUndGdE9BNTNVa0NfWUhYcm1kdDNiblRPNG54Y0c0bEZOaFBfLS1DTFJnZHc?oc=5",
+"published": "2026-12-21T01:36:30+00:00",
+"logged": "2026-12-22T00:34:55.620026+00:00",
+"impacts": [
+{
+"id": "maruti",
+"name": "Maruti Suzuki",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "TSMC",
+"to": "Semiconductor supply",
+"why": "TSMC is the world's largest contract chipmaker"
+},
+{
+"from": "Semiconductor supply",
+"to": "Maruti Suzuki",
+"why": "The 2021 chip shortage forced carmakers, including Maruti, to cut production"
+}
+]
+},
+{
+"id": "tatamotors",
+"name": "Tata Motors (JLR parent)",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "TSMC",
+"to": "Semiconductor supply",
+"why": "TSMC is the world's largest contract chipmaker"
+},
+{
+"from": "Semiconductor supply",
+"to": "Tata Motors (JLR parent)",
+"why": "Chip shortages have previously cut JLR and Tata Motors output"
+}
+]
+},
+{
+"id": "apple",
+"name": "Apple",
+"effect": "tailwind",
+"cross_market": false,
+"path": [
+{
+"from": "TSMC",
+"to": "Semiconductor supply",
+"why": "TSMC is the world's largest contract chipmaker"
+},
+{
+"from": "Semiconductor supply",
+"to": "Apple",
+"why": "iPhones depend on a steady supply of advanced chips"
+}
+]
+},
+{
+"id": "foxconn",
+"name": "Foxconn",
+"effect": "tailwind",
+"cross_market": false,
+"path": [
+{
+"from": "TSMC",
+"to": "Semiconductor supply",
+"why": "TSMC is the world's largest contract chipmaker"
+},
+{
+"from": "Semiconductor supply",
+"to": "Apple",
+"why": "iPhones depend on a steady supply of advanced chips"
+},
+{
+"from": "Apple",
+"to": "Foxconn",
+"why": "Foxconn is Apple's largest iPhone assembler, including at plants in India"
+}
+]
+}
+]
+},
+{
 "id": "14fe9f4e862f",
 "title": "Commodity Corner: Crude oil rises, gold steadies ahead of key US inflation data",
 "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZGlLNXVNYUo5MUVvc0tvVWxsY2lYb3ZYLXpib3dRc2VkbnNYb1l2MW5YM09LYjlGTk9XdmRoYzd6U1pMNEdxTGw5THVQZXdfUm54X1RiazVIQmdVekxsb2ZtRkozdllqRmNXeVdRMzFleEFMQXVDU29uS2tRbG0tWVJ4ekdWc3NVRDVuUVp5ZjIxb082dk9uUTlWblo1TGxPeGUzQy1rME9MZm14SUpNdjdQWHZTYWRDaGxiamwxZk9hYmJUZFBpaExjbGtuTEQzRmllVDQydktHRFpFYlZv0gHkAUFVX3lxTE9lNEwtX1h2T1FDUHNFYlFsYjdlaktoYmU2N1FhOFFvcmtNSDllOFVhMTdhR0JpN0FDWWlfbnhLenp5LVVlRDhaSnFjOTZQYXhjZVFaRmh0RDNYNEdUVG1KMlhzUWZ1MVZiZ2UtRm1BVlpxS1JWcWZLakJVT2pqMGloNGt1elBVRDNsbnFMTUtMVGJlMHc1am1iZlQzanhNTWJPcUVrSHJNVFp6X3FnSlZqRVVkRmluMGRxQUVtZDkyMW4yV1Iwcm55MHhNX0RyWVltWkMtUEI5WDBNNDZFeERPUjNlUg?oc=5",
@@ -350670,6 +350756,80 @@
 ]
 },
 {
+"id": "3f19d938bf50",
+"title": "Safety-net hospitals and clinics brace for pilot project, cuts to drug pricing program",
+"url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMnd3WGdVb3RrcHBxaUxNNmtrdV9SRDlFbllRemR5TlJ0dkhKZ3N3X3g5T3g2bHUwY2FOUjd5bXloeUM2SnAyQng2SGs4Zi1HQTQwbld3cFVUd3B6eXFub2FzOEQ1S1Z2djF2LXNYUjJYY3VIOE9TSkZ1WHpCRW9LX1N6THQ4VGlhTUpZYTFEVXcyaW5YeWEtUk5EYk1adG1sSFdxU1RFZkFyZy16amJxVWF4RWxuUE5ma2x6SURfTGI0RzJ3NXFz?oc=5",
+"published": "2026-12-21T15:00:00+00:00",
+"logged": "2026-12-22T00:34:55.620026+00:00",
+"impacts": [
+{
+"id": "sunpharma",
+"name": "Sun Pharma",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "US drug-pricing / pharma tariff pressure",
+"to": "Sun Pharma",
+"why": "US pricing or tariff pressure hits companies with large US generics sales"
+}
+]
+},
+{
+"id": "drreddy",
+"name": "Dr. Reddy's",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "US drug-pricing / pharma tariff pressure",
+"to": "Dr. Reddy's",
+"why": "US pricing or tariff pressure hits companies with large US generics sales"
+}
+]
+},
+{
+"id": "cipla",
+"name": "Cipla",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "US drug-pricing / pharma tariff pressure",
+"to": "Cipla",
+"why": "US pricing or tariff pressure hits companies with large US generics sales"
+}
+]
+},
+{
+"id": "lupin",
+"name": "Lupin",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "US drug-pricing / pharma tariff pressure",
+"to": "Lupin",
+"why": "US pricing or tariff pressure hits companies with large US generics sales"
+}
+]
+},
+{
+"id": "aurobindo",
+"name": "Aurobindo Pharma",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "US drug-pricing / pharma tariff pressure",
+"to": "Aurobindo Pharma",
+"why": "US pricing or tariff pressure hits companies with large US generics sales"
+}
+]
+}
+]
+},
+{
 "id": "087cf58a3a26",
 "title": "Gold Price Outlook December 2026 After the Fed Hike",
 "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaW84c2RKN3RGd1JBRDU2akhNRWxWVGkwaXEzcHFSV252XzVjN3BDY2ZqVDlwdWE1X19SNTFldzdCT19fdzdOM3djZkV0T1pRVmhCOHdMMDNzTUpTaVJFbFJtcDZULW9STXhoOTFDaFBuN1AxemhIM2EzbVhlN3VSUUhtRQ?oc=5",
@@ -350801,6 +350961,1241 @@
 "from": "Indian rupee strength",
 "to": "Tech Mahindra",
 "why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+}
+]
+},
+{
+"id": "383db4252dd6",
+"title": "Iran's Hormuz ship attacks escalate, pushing 10-year Treasury yield past 5% and oil toward $91",
+"url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONHJ0ZVpETEdHT3hEeTlzZmR3anpLYnVYaVpNcjJldVN6VjEzUnplQnA2U2NrV0JOZVoyZlpGV3hxbFd0OXhRWHZOSnludjEycFduVUxpWU5iWFlQcDk4UENMTEE3dHc0NktQazNVVTNrQlFMOVpOZkRmNDZudFVMUThTNVlKcDlYZEZrVlMzWXZFZElYdDhLZ2lpMGpEV3Zfd2lz?oc=5",
+"published": "2026-12-21T16:13:13+00:00",
+"logged": "2026-12-22T00:34:55.620026+00:00",
+"impacts": [
+{
+"id": "ioc",
+"name": "Indian Oil",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "Strait of Hormuz tension",
+"to": "Crude oil price",
+"why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+},
+{
+"from": "Crude oil price",
+"to": "Indian Oil",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "bpcl",
+"name": "BPCL",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "Strait of Hormuz tension",
+"to": "Crude oil price",
+"why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+},
+{
+"from": "Crude oil price",
+"to": "BPCL",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "hpcl",
+"name": "HPCL",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "Strait of Hormuz tension",
+"to": "Crude oil price",
+"why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+},
+{
+"from": "Crude oil price",
+"to": "HPCL",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "ongc",
+"name": "ONGC",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "Strait of Hormuz tension",
+"to": "Crude oil price",
+"why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+},
+{
+"from": "Crude oil price",
+"to": "ONGC",
+"why": "As an oil producer, ONGC earns more when crude is higher"
+}
+]
+},
+{
+"id": "indigo",
+"name": "IndiGo (InterGlobe Aviation)",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "Strait of Hormuz tension",
+"to": "Crude oil price",
+"why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+},
+{
+"from": "Crude oil price",
+"to": "IndiGo (InterGlobe Aviation)",
+"why": "Jet fuel is an airline's single biggest cost"
+}
+]
+},
+{
+"id": "asianpaints",
+"name": "Asian Paints",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "Strait of Hormuz tension",
+"to": "Crude oil price",
+"why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+},
+{
+"from": "Crude oil price",
+"to": "Asian Paints",
+"why": "Many paint raw materials are crude-oil derivatives"
+}
+]
+},
+{
+"id": "reliance",
+"name": "Reliance Industries",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Strait of Hormuz tension",
+"to": "Crude oil price",
+"why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+},
+{
+"from": "Crude oil price",
+"to": "Reliance Industries",
+"why": "A refining and petrochemicals giant: the effect depends on refining margins"
+}
+]
+},
+{
+"id": "tcs",
+"name": "TCS",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "Strait of Hormuz tension",
+"to": "Crude oil price",
+"why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+},
+{
+"from": "Crude oil price",
+"to": "Indian rupee strength",
+"why": "India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "TCS",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+}
+]
+},
+{
+"id": "895251e3bfb8",
+"title": "Hormuz oil trade recovers to 17m BPD; can Middle East aluminium gain in 2027?",
+"url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaEhBcWtJTVc3TGk0Uy02RDZaY0N1M1M1d0psMmZITGk2aGVZQlFuQWZUSHNrTExjcDhzYXY5azZkT3dOUEtKbzd2dnk1WWxHMG5uSnlZY01LN2NuMElxWkpfd3pnaTRZRkFFYVR6RlR4MENQSUwxSjNTTnZTVVA3cVZ3SFk0b2dhdmFlTW4tSkM5STNpdGxhXzNyb3RDaFVDWVFVS052YlNVZl9KRmR5Z0J3?oc=5",
+"published": "2026-12-21T16:16:49+00:00",
+"logged": "2026-12-22T00:34:55.620026+00:00",
+"impacts": [
+{
+"id": "hindalco",
+"name": "Hindalco",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "Aluminium price",
+"to": "Hindalco",
+"why": "Hindalco is a major aluminium producer"
+}
+]
+}
+]
+},
+{
+"id": "7410878cb81d",
+"title": "Rupee Today: Indian Currency Opens Marginally Higher at 94.93 Against US Dollar",
+"url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM1FKNmZrbTdPQVNvOUhyTmF1WmFvOFdhWVduMUM5S25TanI2TDhlS19EZkNrdTBCTmtBanlWM3gxMzJaRkY1MHRoSTRYSnVtUTBONlpONmJHcUhVeFZ6Z2trc1A3d1lMblhwZXhhNl9uY0pGUWFfejdZOWtGSkVqZzZoU1VSd0NWYk9LSjdDOC12bWZTdlkxOVhiTDJ2VlJ2RlhjNVBtYkdIYjVoYXE4?oc=5",
+"published": "2026-12-21T16:22:39+00:00",
+"logged": "2026-12-22T00:34:55.620026+00:00",
+"impacts": [
+{
+"id": "tcs",
+"name": "TCS",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "Indian rupee strength",
+"to": "TCS",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "infosys",
+"name": "Infosys",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "Indian rupee strength",
+"to": "Infosys",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "wipro",
+"name": "Wipro",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "Indian rupee strength",
+"to": "Wipro",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "hcltech",
+"name": "HCLTech",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "Indian rupee strength",
+"to": "HCLTech",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "techm",
+"name": "Tech Mahindra",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "Indian rupee strength",
+"to": "Tech Mahindra",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "sunpharma",
+"name": "Sun Pharma",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "Indian rupee strength",
+"to": "Sun Pharma",
+"why": "Pharma exporters earn a big share in dollars"
+}
+]
+},
+{
+"id": "drreddy",
+"name": "Dr. Reddy's",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "Indian rupee strength",
+"to": "Dr. Reddy's",
+"why": "Pharma exporters earn a big share in dollars"
+}
+]
+},
+{
+"id": "cipla",
+"name": "Cipla",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "Indian rupee strength",
+"to": "Cipla",
+"why": "Pharma exporters earn a big share in dollars"
+}
+]
+}
+]
+},
+{
+"id": "01973b4523dd",
+"title": "China threatens ‘measures’ against US laws to restrict AI chip exports",
+"url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBnYW9fbEpQaElzUUhSdVk5YXZMek5nQ19IUkJWTFIxSjBNaXZUdzJWbkI3UFA1Rm5CT3RnOW1ISEE3MFBsQkNWUE1HRnF4ZXM?oc=5",
+"published": "2026-12-21T18:10:15+00:00",
+"logged": "2026-12-22T00:34:55.620026+00:00",
+"impacts": [
+{
+"id": "maruti",
+"name": "Maruti Suzuki",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Semiconductor supply",
+"to": "Maruti Suzuki",
+"why": "The 2021 chip shortage forced carmakers, including Maruti, to cut production"
+}
+]
+},
+{
+"id": "tatamotors",
+"name": "Tata Motors (JLR parent)",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Semiconductor supply",
+"to": "Tata Motors (JLR parent)",
+"why": "Chip shortages have previously cut JLR and Tata Motors output"
+}
+]
+},
+{
+"id": "apple",
+"name": "Apple",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "Semiconductor supply",
+"to": "Apple",
+"why": "iPhones depend on a steady supply of advanced chips"
+}
+]
+},
+{
+"id": "foxconn",
+"name": "Foxconn",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "Semiconductor supply",
+"to": "Apple",
+"why": "iPhones depend on a steady supply of advanced chips"
+},
+{
+"from": "Apple",
+"to": "Foxconn",
+"why": "Foxconn is Apple's largest iPhone assembler, including at plants in India"
+}
+]
+},
+{
+"id": "tata_elec",
+"name": "Tata Electronics",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Semiconductor supply",
+"to": "Apple",
+"why": "iPhones depend on a steady supply of advanced chips"
+},
+{
+"from": "Apple",
+"to": "Tata Electronics",
+"why": "Tata Electronics assembles iPhones in India"
+}
+]
+}
+]
+},
+{
+"id": "9a106b8df2b3",
+"title": "Gold Tumbles Amid Advancing Crude Oil Prices, Hawkish Fed Outlook",
+"url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPay1jYk51TUZZOVBxZUJNQURMa1J0OHhWTk00ZDdyd1dVWE9rMmY3MV9rV1VRdUwxNnFWQjBWT1JJblNLTG91cGVyQmMzREJxNk12X0ktS0VkSEg5ZWNGNDRGZm1GSGpDcDJoZUpuanBESHdZTlBnbGM1S2Q0RHZFQU9WTk5tc1FWeDR3S2YxWGk2aUdyU3AxUmQ4cEs?oc=5",
+"published": "2026-12-21T18:40:00+00:00",
+"logged": "2026-12-22T00:34:55.620026+00:00",
+"impacts": [
+{
+"id": "ioc",
+"name": "Indian Oil",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "Indian Oil",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "bpcl",
+"name": "BPCL",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "BPCL",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "hpcl",
+"name": "HPCL",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "HPCL",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "ongc",
+"name": "ONGC",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "ONGC",
+"why": "As an oil producer, ONGC earns more when crude is higher"
+}
+]
+},
+{
+"id": "indigo",
+"name": "IndiGo (InterGlobe Aviation)",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "IndiGo (InterGlobe Aviation)",
+"why": "Jet fuel is an airline's single biggest cost"
+}
+]
+},
+{
+"id": "asianpaints",
+"name": "Asian Paints",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "Asian Paints",
+"why": "Many paint raw materials are crude-oil derivatives"
+}
+]
+},
+{
+"id": "titan",
+"name": "Titan",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Gold price",
+"to": "Titan",
+"why": "Jewellery demand and inventory value both move with gold prices"
+}
+]
+},
+{
+"id": "reliance",
+"name": "Reliance Industries",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "Reliance Industries",
+"why": "A refining and petrochemicals giant: the effect depends on refining margins"
+}
+]
+}
+]
+},
+{
+"id": "0056f0e63262",
+"title": "Crude Oil Rebounds as Escalating Middle East Attacks Revive Supply Concerns; WTI in the $81 Range, Gold Extends Decline",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9uQjBqQk1hbVZNRGlwOEE2S1VUQnlJUTd5UVJJQXNHZ1RzUmk3RlZOQ0RnZFktc1hCRTZ5d2tpTGVKQ0RyMUNfVWM4Y1VacklhMnFwTnpydDBON1ZzeE9BM3VmdTU3RnFtaEJmc1kxV3l1RjQ3YUE?oc=5",
+"published": "2026-12-21T20:55:00+00:00",
+"logged": "2026-12-22T00:34:55.620026+00:00",
+"impacts": [
+{
+"id": "ioc",
+"name": "Indian Oil",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "Indian Oil",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "bpcl",
+"name": "BPCL",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "BPCL",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "hpcl",
+"name": "HPCL",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "HPCL",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "ongc",
+"name": "ONGC",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "ONGC",
+"why": "As an oil producer, ONGC earns more when crude is higher"
+}
+]
+},
+{
+"id": "indigo",
+"name": "IndiGo (InterGlobe Aviation)",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "IndiGo (InterGlobe Aviation)",
+"why": "Jet fuel is an airline's single biggest cost"
+}
+]
+},
+{
+"id": "asianpaints",
+"name": "Asian Paints",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "Asian Paints",
+"why": "Many paint raw materials are crude-oil derivatives"
+}
+]
+},
+{
+"id": "reliance",
+"name": "Reliance Industries",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "Reliance Industries",
+"why": "A refining and petrochemicals giant: the effect depends on refining margins"
+}
+]
+},
+{
+"id": "titan",
+"name": "Titan",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Gold price",
+"to": "Titan",
+"why": "Jewellery demand and inventory value both move with gold prices"
+}
+]
+}
+]
+},
+{
+"id": "2e2644047ff3",
+"title": "Gold will reach $4,500/oz, silver $54/oz by Q4 2027 as markets price in Fed easing – ING",
+"url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQaWgzQnpNY2RTNmR5bjVQek9yX3ZjMTV1SmFUQjRSZ0pDQWowbGt2QXpaRGRqMmd4M1lkd0JSQVNMSGZFSkQwVW9HWkItTGd4SjFxYXI1LTNBYUhLNVprbFBRa2NnalpKekF3TnplQnJjS0t0TnlMblloaXl0cThBejBtSHRQalR3ZUg1NWpxY091dE5tNWlKT3NyMzlGX3Zzd3o5ZGlFM2RrbnhKZHZjcWVNczV3bXk2?oc=5",
+"published": "2026-12-21T21:51:55+00:00",
+"logged": "2026-12-22T00:34:55.620026+00:00",
+"impacts": [
+{
+"id": "titan",
+"name": "Titan",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Gold price",
+"to": "Titan",
+"why": "Jewellery demand and inventory value both move with gold prices"
+}
+]
+},
+{
+"id": "tcs",
+"name": "TCS",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "US interest rates (Fed)",
+"to": "US dollar strength",
+"why": "Higher US rates tend to strengthen the dollar"
+},
+{
+"from": "US dollar strength",
+"to": "Indian rupee strength",
+"why": "A stronger dollar usually means a weaker rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "TCS",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "infosys",
+"name": "Infosys",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "US interest rates (Fed)",
+"to": "US dollar strength",
+"why": "Higher US rates tend to strengthen the dollar"
+},
+{
+"from": "US dollar strength",
+"to": "Indian rupee strength",
+"why": "A stronger dollar usually means a weaker rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "Infosys",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "wipro",
+"name": "Wipro",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "US interest rates (Fed)",
+"to": "US dollar strength",
+"why": "Higher US rates tend to strengthen the dollar"
+},
+{
+"from": "US dollar strength",
+"to": "Indian rupee strength",
+"why": "A stronger dollar usually means a weaker rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "Wipro",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "hcltech",
+"name": "HCLTech",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "US interest rates (Fed)",
+"to": "US dollar strength",
+"why": "Higher US rates tend to strengthen the dollar"
+},
+{
+"from": "US dollar strength",
+"to": "Indian rupee strength",
+"why": "A stronger dollar usually means a weaker rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "HCLTech",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "techm",
+"name": "Tech Mahindra",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "US interest rates (Fed)",
+"to": "US dollar strength",
+"why": "Higher US rates tend to strengthen the dollar"
+},
+{
+"from": "US dollar strength",
+"to": "Indian rupee strength",
+"why": "A stronger dollar usually means a weaker rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "Tech Mahindra",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+}
+]
+},
+{
+"id": "027db1a7749c",
+"title": "Fed has room for two rate hikes in 2027, Goldman Sachs Asset Management says",
+"url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONmNNZkdLdXFfUl9KY040Yk5COUxSdXhsLXZhUXk4T1RETVhDbHNDM1FjcDNrdnQ5NUNvRnRlR1dSUklpdXBzaF9Id19SNmFwbmUydWRHWGJqUzZ5VzFDMTJ4R0FWaHRldnBzdFdGRTBwSmpqUWVfWWVUeUlfN1J0eFZFOVpmNmR0aVljZzduenNmN2NQZktqc1FzaFpDQ3FfSlF4YWxNZVNxdnVQa3NjZXMzeXBza3M?oc=5",
+"published": "2026-12-21T22:22:01+00:00",
+"logged": "2026-12-22T00:34:55.620026+00:00",
+"impacts": [
+{
+"id": "tcs",
+"name": "TCS",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "US banks",
+"to": "TCS",
+"why": "Banking & financial services is Indian IT's largest client vertical"
+}
+]
+},
+{
+"id": "infosys",
+"name": "Infosys",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "US banks",
+"to": "Infosys",
+"why": "Banking & financial services is Indian IT's largest client vertical"
+}
+]
+},
+{
+"id": "wipro",
+"name": "Wipro",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "US banks",
+"to": "Wipro",
+"why": "Banking & financial services is Indian IT's largest client vertical"
+}
+]
+},
+{
+"id": "hcltech",
+"name": "HCLTech",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "US banks",
+"to": "HCLTech",
+"why": "Banking & financial services is Indian IT's largest client vertical"
+}
+]
+},
+{
+"id": "techm",
+"name": "Tech Mahindra",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "US banks",
+"to": "Tech Mahindra",
+"why": "Banking & financial services is Indian IT's largest client vertical"
+}
+]
+}
+]
+},
+{
+"id": "4e9eb563472f",
+"title": "Gold drops again as U.S. 10-year Treasury yield rises to near two-week high",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPVW1OR0FybkJFOWFFcmNKdUZvYWh2ZndOVkNoY0xEQjczaENIT29Ga3JwSXUwYldKSEprWEZpajJCOXJpSXBlckdUcThyNUhqTHZmVWV3RURKbkg4WmdOZFRXcHp4RFNxc2dqN2lkSE9GbVUtQ0dlcHowMFRrZ3FRRUZaSm1NM2lBNEdsQmRlUEtjWnN2Y1dQalpqTjR6Z3lxT0F6Q0d2OXc1bGVIWlVuZlRWbFdDRnZMNUlUcUJObVNFYUhoUzNqZ3pSSW5TaThXY3Jv?oc=5",
+"published": "2026-12-21T22:30:36+00:00",
+"logged": "2026-12-22T00:34:55.620026+00:00",
+"impacts": [
+{
+"id": "titan",
+"name": "Titan",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Gold price",
+"to": "Titan",
+"why": "Jewellery demand and inventory value both move with gold prices"
+}
+]
+},
+{
+"id": "tcs",
+"name": "TCS",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "US Treasury yields",
+"to": "Foreign investor flows into India",
+"why": "Higher safe US yields make Indian equities less attractive to foreign funds"
+},
+{
+"from": "Foreign investor flows into India",
+"to": "Indian rupee strength",
+"why": "Foreign inflows bring dollars in and support the rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "TCS",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "infosys",
+"name": "Infosys",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "US Treasury yields",
+"to": "Foreign investor flows into India",
+"why": "Higher safe US yields make Indian equities less attractive to foreign funds"
+},
+{
+"from": "Foreign investor flows into India",
+"to": "Indian rupee strength",
+"why": "Foreign inflows bring dollars in and support the rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "Infosys",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "wipro",
+"name": "Wipro",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "US Treasury yields",
+"to": "Foreign investor flows into India",
+"why": "Higher safe US yields make Indian equities less attractive to foreign funds"
+},
+{
+"from": "Foreign investor flows into India",
+"to": "Indian rupee strength",
+"why": "Foreign inflows bring dollars in and support the rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "Wipro",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "hcltech",
+"name": "HCLTech",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "US Treasury yields",
+"to": "Foreign investor flows into India",
+"why": "Higher safe US yields make Indian equities less attractive to foreign funds"
+},
+{
+"from": "Foreign investor flows into India",
+"to": "Indian rupee strength",
+"why": "Foreign inflows bring dollars in and support the rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "HCLTech",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "techm",
+"name": "Tech Mahindra",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "US Treasury yields",
+"to": "Foreign investor flows into India",
+"why": "Higher safe US yields make Indian equities less attractive to foreign funds"
+},
+{
+"from": "Foreign investor flows into India",
+"to": "Indian rupee strength",
+"why": "Foreign inflows bring dollars in and support the rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "Tech Mahindra",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+}
+]
+},
+{
+"id": "188b3c5fa448",
+"title": "Samsung and TSMC Just Shared Great News for This Top Semiconductor Stock",
+"url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPaTdtMVRBY1lDQ192NTFrNjV1dkxZMEduRGdMaWxKUndCckpzbUl1Y2IzMXB2b1BfbUlZN1g0eGpZdFByN0Z1d09nUnc1T3RvSkI2dktfM3ZnTlFzTnFVdWpOeFBSVXFvR1B1aFlnbE9tdDNoWVJRQzVGRGgyUi1rQ2VlZnJGekd3VW5qbEo2MmRKd2dDU0FJaVZJbktpTHNnUURSZW1LVnhvSF9kWjg0ZFBwQlhadw?oc=5",
+"published": "2026-12-22T00:00:00+00:00",
+"logged": "2026-12-22T00:34:55.620026+00:00",
+"impacts": [
+{
+"id": "maruti",
+"name": "Maruti Suzuki",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "TSMC",
+"to": "Semiconductor supply",
+"why": "TSMC is the world's largest contract chipmaker"
+},
+{
+"from": "Semiconductor supply",
+"to": "Maruti Suzuki",
+"why": "The 2021 chip shortage forced carmakers, including Maruti, to cut production"
+}
+]
+},
+{
+"id": "tatamotors",
+"name": "Tata Motors (JLR parent)",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "TSMC",
+"to": "Semiconductor supply",
+"why": "TSMC is the world's largest contract chipmaker"
+},
+{
+"from": "Semiconductor supply",
+"to": "Tata Motors (JLR parent)",
+"why": "Chip shortages have previously cut JLR and Tata Motors output"
+}
+]
+},
+{
+"id": "apple",
+"name": "Apple",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "TSMC",
+"to": "Semiconductor supply",
+"why": "TSMC is the world's largest contract chipmaker"
+},
+{
+"from": "Semiconductor supply",
+"to": "Apple",
+"why": "iPhones depend on a steady supply of advanced chips"
+}
+]
+},
+{
+"id": "foxconn",
+"name": "Foxconn",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "TSMC",
+"to": "Semiconductor supply",
+"why": "TSMC is the world's largest contract chipmaker"
+},
+{
+"from": "Semiconductor supply",
+"to": "Apple",
+"why": "iPhones depend on a steady supply of advanced chips"
+},
+{
+"from": "Apple",
+"to": "Foxconn",
+"why": "Foxconn is Apple's largest iPhone assembler, including at plants in India"
+}
+]
+}
+]
+},
+{
+"id": "0e50b644e6e4",
+"title": "Trump Calls for 3-Point Rate Cut, Claims \"$20 Trillion Gain Over 10 Years\" as White House and Fed Policies Collide",
+"url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1HSi1veEJGTmloUW1idFNRUEItWWJZbTY3ZkxpSGZ5eXJfMzF4d1k2R1ZIcVF3X2FzMUkzWkpwMUdqaG4wUmg0X2NPazBPTjE2SEYzN2hDRkVzdXB2SnhLM3c0V0FNWDE5OUZseWdxaGRVTTZoUFE?oc=5",
+"published": "2026-12-22T00:05:00+00:00",
+"logged": "2026-12-22T00:34:55.620026+00:00",
+"impacts": [
+{
+"id": "tcs",
+"name": "TCS",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "US interest rates (Fed)",
+"to": "US dollar strength",
+"why": "Higher US rates tend to strengthen the dollar"
+},
+{
+"from": "US dollar strength",
+"to": "Indian rupee strength",
+"why": "A stronger dollar usually means a weaker rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "TCS",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "infosys",
+"name": "Infosys",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "US interest rates (Fed)",
+"to": "US dollar strength",
+"why": "Higher US rates tend to strengthen the dollar"
+},
+{
+"from": "US dollar strength",
+"to": "Indian rupee strength",
+"why": "A stronger dollar usually means a weaker rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "Infosys",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "wipro",
+"name": "Wipro",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "US interest rates (Fed)",
+"to": "US dollar strength",
+"why": "Higher US rates tend to strengthen the dollar"
+},
+{
+"from": "US dollar strength",
+"to": "Indian rupee strength",
+"why": "A stronger dollar usually means a weaker rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "Wipro",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "hcltech",
+"name": "HCLTech",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "US interest rates (Fed)",
+"to": "US dollar strength",
+"why": "Higher US rates tend to strengthen the dollar"
+},
+{
+"from": "US dollar strength",
+"to": "Indian rupee strength",
+"why": "A stronger dollar usually means a weaker rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "HCLTech",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "techm",
+"name": "Tech Mahindra",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "US interest rates (Fed)",
+"to": "US dollar strength",
+"why": "Higher US rates tend to strengthen the dollar"
+},
+{
+"from": "US dollar strength",
+"to": "Indian rupee strength",
+"why": "A stronger dollar usually means a weaker rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "Tech Mahindra",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+}
+]
+},
+{
+"id": "0c70a4c12696",
+"title": "Global oil market may not be as oversupplied as thought, Goldman Sachs says",
+"url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNaEg1VjlrMm9Dd2t3Nk04TG9Sdmo3U05CbTJpZGdtREtvbDg2RVdvRmdfR29FWHJJQVhKQ0ZHNnZSaGpmNnFZWmxNeFpoZDFPOUFVWHdETVNQd3N0SzhJM1lFMThCTHhBcUJtQjhwRFNyZVR4My1fX2RQU3NHVVJ0bWdjTXp6cGhNd2drRXdZdE5lZkFldjc1ZDVZVFk5V0xhU0JJNkw4emZhLVRDZFBtaTgzYVBtSy1RU2JzTnJjX192X1ptVUU1enFrSnU3WGlaSGJV?oc=5",
+"published": "2026-12-22T00:15:00+00:00",
+"logged": "2026-12-22T00:34:55.620026+00:00",
+"impacts": [
+{
+"id": "tcs",
+"name": "TCS",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "US banks",
+"to": "TCS",
+"why": "Banking & financial services is Indian IT's largest client vertical"
+}
+]
+},
+{
+"id": "infosys",
+"name": "Infosys",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "US banks",
+"to": "Infosys",
+"why": "Banking & financial services is Indian IT's largest client vertical"
+}
+]
+},
+{
+"id": "wipro",
+"name": "Wipro",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "US banks",
+"to": "Wipro",
+"why": "Banking & financial services is Indian IT's largest client vertical"
+}
+]
+},
+{
+"id": "hcltech",
+"name": "HCLTech",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "US banks",
+"to": "HCLTech",
+"why": "Banking & financial services is Indian IT's largest client vertical"
+}
+]
+},
+{
+"id": "techm",
+"name": "Tech Mahindra",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "US banks",
+"to": "Tech Mahindra",
+"why": "Banking & financial services is Indian IT's largest client vertical"
 }
 ]
 }
