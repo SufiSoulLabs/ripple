@@ -1,4 +1,40 @@
-# Ripple posts — 2026-12-23 07:13 UTC
+# Ripple posts — 2026-12-23 09:57 UTC
+
+## Oil prices fall after Trump says no immediate plan on Iran
+
+### Post
+
+🌊 The news: Oil prices fall after Trump says no immediate plan on Iran
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Oil prices fall after Trump says no immediate plan on Iran
+Source: Reuters
+
+▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
+▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
+▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
+▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
+▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5
+
+Research & education only. Not investment advice.
+
+---
 
 ## Crude Oil Prices Soar as Tanker Attacks Escalate in the Middle East
 
@@ -144,47 +180,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Oil prices fall after Trump says no immediate plan on Iran
+## Oil Prices Jump Over 3% as Middle East Attacks Escalate
 
 ### Post
 
-🌊 The news: Oil prices fall after Trump says no immediate plan on Iran
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Oil prices fall after Trump says no immediate plan on Iran
-Source: Reuters
-
-▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
-▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
-▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
-▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
-▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Sensex, Nifty Open Lower as Rising Crude Prices and Foreign Fund Outflows Weigh
-
-### Post
-
-🌊 The news: Sensex, Nifty Open Lower as Rising Crude Prices and Foreign Fund Outflows Weigh
+🌊 The news: Oil Prices Jump Over 3% as Middle East Attacks Escalate
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -201,8 +201,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Sensex, Nifty Open Lower as Rising Crude Prices and Foreign Fund Outflows Weigh
-Source: Deshabhimani
+📰 Oil Prices Jump Over 3% as Middle East Attacks Escalate
+Source: TradingKey
 
 ▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
 ▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
@@ -210,7 +210,7 @@ Source: Deshabhimani
 ▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMixAFBVV95cUxPT2phVDhaSHVFS3dXX3YxSDI2Q3lNSUFiZ25KV2Z3by15ZUJ4RjdQdmtmbmZOMmJYMXJFUkl4MUhhb21iQWJfakhHeE5OcUV4TXZhSi1ZQTlobzVSMVVrYk5lVUJVc2E2bWFJY1lNWi1icnZxM3RkY1A1Tm5VWkxnZzh2REJfWC1LdUM0WTJMbHAxRWY1dE1LdmxPNDVtMHJtM201czdieGNlVUE5UHpjb0lRcmZFQmdldHdLMjVHN09IeC15?oc=5
+https://news.google.com/rss/articles/CBMiuwFBVV95cUxNN3k3NWNCVkhDUWpIcG51UlJPRnBvRml4bFpCMk11eEJSNkx1OWVSTVJFMjZpZWRQSms0Y1RWaVdfLWZwaVNDeHNmc0ljeHJBek1LMllvZGl2b0pfX2NpcVlzcGQydktqVzhkRHN1c3pHWlNsVTA1aXRBa0hfamJPOW80b0R1X1VxRGhPLUZGNTJXNlpoanI2V0ViU1FjaTZoT21jY0p1Q3lzQy15YWtTVDAxR1J6Qk9SaVdN?oc=5
 
 Research & education only. Not investment advice.
 
