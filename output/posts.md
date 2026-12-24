@@ -1,10 +1,10 @@
-# Ripple posts — 2026-12-23 18:59 UTC
+# Ripple posts — 2026-12-24 01:27 UTC
 
-## Stock mkts rebound as crude prices ease
+## Oil prices drop about 3pc
 
 ### Post
 
-🌊 The news: Stock mkts rebound as crude prices ease
+🌊 The news: Oil prices drop about 3pc
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -21,8 +21,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Stock mkts rebound as crude prices ease
-Source: MillenniumPost
+📰 Oil prices drop about 3pc
+Source: Business Recorder
 
 ▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
 ▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
@@ -30,17 +30,17 @@ Source: MillenniumPost
 ▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
 ▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMijgFBVV95cUxQcW1SbHhkOE9mS3c4T2xrcW5jM0xfQmt1YjcxZjl1a3RLQWJTUTBUMF9WVmwwQnBhRUNRRjBBSm13R09ySGVCZmNkQmpXUjh6RHdKMklGVzhXNnhWc2JucmdUUlQxbFRLNXpLdjBJdjRNZ0cwQ3ljWWxJQU93RUdVZHFUeXlMYm1qQWNSN2pn0gGTAUFVX3lxTE9iOVRIUERoZ0tfLWNVZzBpQ2lOX04wbldGMDE5SnVWMVJhUU8tTzNWZW9lUC1qWFVSSGMtWDJka2xLaXJyeVZxdTJ5cVNrOGdVRFdMX0tya3ZEMTBhQWZsY0ZGR1pDalpFeThtcHZ5WGM0RWhiUy1PbHlxLTltX1ppY3Q0UXlXX25jbW5FUWFLSHZUTQ?oc=5
+https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Rd0NYQTBGVHY5dWpwRFhGWjR2MzhLQ0RidkRxdEZJZnVnZUJzSzd1aGpkSlJGUldwd3llNzh1SDNhT1ZDYloyTTdqN0Fsai1ZN3VCUjZR0gFWQVVfeXFMTVF3Q1hBMEZUdjl1anBEWEZaNHYzOEtDRGJ2RHF0RklmdWdlQnNLN3VoamRKUkZSV3B3eWU3OHVIM2FPVkNiWjJNN2o3QWxqLVk3dUJSNlE?oc=5
 
 Research & education only. Not investment advice.
 
 ---
 
-## Oman Crude Oil Price Rises 17 Cents
+## Fiscal squeeze likely from rising oil prices
 
 ### Post
 
-🌊 The news: Oman Crude Oil Price Rises 17 Cents
+🌊 The news: Fiscal squeeze likely from rising oil prices
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -57,8 +57,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Oman Crude Oil Price Rises 17 Cents
-Source: وكالة الأنباء العمانية (العمانية)
+📰 Fiscal squeeze likely from rising oil prices
+Source: The Star
 
 ▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
 ▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
@@ -66,79 +66,7 @@ Source: وكالة الأنباء العمانية (العمانية)
 ▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZWnBHSXJLeDNiUDJwZmdfRmRCR3BaV1RkcWNzUGhzZ25OazJiX1YySGhKX2xkMGxlekRiVkxGWmZnVGtVeDJHcG54MEh0YWdKUk1EelF3Vk55bnVt?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Crude Oil Prices Soar as Tanker Attacks Escalate in the Middle East
-
-### Post
-
-🌊 The news: Crude Oil Prices Soar as Tanker Attacks Escalate in the Middle East
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Crude Oil Prices Soar as Tanker Attacks Escalate in the Middle East
-Source: Nasdaq
-
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMikwFBVV95cUxQVWhMbFBWdlBPeEZTdFBXc3BEUVc1anZQbUdyY1FDbGZxM1Y5TlJ0M1hVLVNDUmFDdm8tTC02cTA1eVpSSlVVYnBDNEJ1b0drVTFMQ1pOVXppNm96dzFzdzJPbjB0WmpuMGxzclhIT2xUOHg0U0tmX2JJdjQtUk1Ddk5oWnpRUy1iRXhaOHROYkRsUEE?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Iran intensifies attacks on Middle East shipping, oil prices rise
-
-### Post
-
-🌊 The news: Iran intensifies attacks on Middle East shipping, oil prices rise
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Iran intensifies attacks on Middle East shipping, oil prices rise
-Source: Crypto Briefing
-
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMilwFBVV95cUxNZGZjQ3d4U01IeDdtNS11b0hzdFRtbGktTXI2WHNkaTFNOHM2aEp0azViT1c3YUFVM2pSZi0zVnJOV0dnMzliSUVIc0thWmNOSF9JcW9YYzNXcVV1Z3JfQzZackstQTlzMkRETjdoNjZjZmNBSlA1ZWFtNjBOZVluUFZzLUZSS0tUOE5RZHJpMUV1ODA2WUFz?oc=5
+https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdXBKWjViNW5wSGFOZ1JIWU9MalJObG1tN0c1T1RyTzZyYXBHaFFjenlWWk1QV3NQajhzSEpQYk5MWENudFhlNjRadDF6ZHFLWVlCa3hyeFRmaWxRTHRSTmlNVG1hNUlNTjd2dERlN2VMSWFHMVlRXzM4dG96djJ1SGhvNzV3S1BmLV94dnRBMUxmM3pkQWwxZTlYSnRtU3JDZzRQbDZvTWY?oc=5
 
 Research & education only. Not investment advice.
 
@@ -216,6 +144,42 @@ Research & education only. Not investment advice.
 
 ---
 
+## Crude Oil Prices Soar as Tanker Attacks Escalate in the Middle East
+
+### Post
+
+🌊 The news: Crude Oil Prices Soar as Tanker Attacks Escalate in the Middle East
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Crude Oil Prices Soar as Tanker Attacks Escalate in the Middle East
+Source: Nasdaq
+
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMikwFBVV95cUxQVWhMbFBWdlBPeEZTdFBXc3BEUVc1anZQbUdyY1FDbGZxM1Y5TlJ0M1hVLVNDUmFDdm8tTC02cTA1eVpSSlVVYnBDNEJ1b0drVTFMQ1pOVXppNm96dzFzdzJPbjB0WmpuMGxzclhIT2xUOHg0U0tmX2JJdjQtUk1Ddk5oWnpRUy1iRXhaOHROYkRsUEE?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
 ## Brent crude seen easing to US$80-US$90 a barrel in 2027
 
 ### Post
@@ -252,11 +216,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Oil Price Forecast: Could Brent Crude Oil Fall Another 15% in 2027?
+## US stocks move notably higher amid sharp pullback by oil prices
 
 ### Post
 
-🌊 The news: Oil Price Forecast: Could Brent Crude Oil Fall Another 15% in 2027?
+🌊 The news: US stocks move notably higher amid sharp pullback by oil prices
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -273,8 +237,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Oil Price Forecast: Could Brent Crude Oil Fall Another 15% in 2027?
-Source: Coinpaper
+📰 US stocks move notably higher amid sharp pullback by oil prices
+Source: Yahoo Finance
 
 ◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
 ◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
@@ -282,7 +246,7 @@ Source: Coinpaper
 ◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMilwFBVV95cUxNeU5UNHhKX1k1QUxJWEozZ0t4azRpc2tyR01aQ2Nma2tteWJ3M3BWQ2JFbUFCc294NmhDNnh5Smw0T3V6dUZ2NXRfV1VTa0pkYXJtX00wZWNiT3RjbHFWUV9RdjJhWVNxRXZLRW9PdWs5STNYRmJ3YmVQaURaZWZLMXFyX2hMVlU3V3BlUnZOUk96NXQ5Wlpz?oc=5
+https://news.google.com/rss/articles/CBMimgFBVV95cUxPbVVwR3BLdE5tTExHbmtpenhxQVNXMFNGdTdjdXdRaWZDaWtxSHB5M2tNU1JPMVZkcGY2RDJMeXVxSk5RQVh0RERwdjVfTXBRUGluX251VjJvd3F1eHo5WkdjRU1icWFENDZXQm1KVTZmYmZKWUx4QWhKbzlWSWFwZFpVU3EyT19YbUVDY0pJTmlRTHVnNnp5VTJB?oc=5
 
 Research & education only. Not investment advice.
 
@@ -355,6 +319,41 @@ Source: FXEmpire
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
 https://news.google.com/rss/articles/CBMisAFBVV95cUxQM1hCaGJGQTFqNEk2ckdCSXVBdnBsSUJMWDM0VGtoRkRGbzhFMjRSQklPQXFJRUhyQW91OWZ6ZVNPeVRyWHpGX2lQMVpaRl8tUTFGby1ISU1fekM4NTY2TUJtNUNjSThtd3lLaVNnYnRqa1A4TnNMclpMVXJzcjlTZlkyNWhWZkwyN3JyQmdKUE93RnVCcnp4ZV8xYWlIRnNwYTR3azE5T1NlNzFtU2Y3dQ?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## Gold slips below $3,600 as rising oil prices reinforce Fed rate hike bets
+
+### Post
+
+🌊 The news: Gold slips below $3,600 as rising oil prices reinforce Fed rate hike bets
+
+The hidden link nobody's talking about:
+Crude oil price → Indian Oil
+
+• Fuel retailers' margins shrink when crude rises faster than pump prices.
+
+Also in the ripple: BPCL ▼, HPCL ▼, ONGC ▲, IndiGo (InterGlobe Aviation) ▼
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Gold slips below $3,600 as rising oil prices reinforce Fed rate hike bets
+Source: TradingView
+
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMi0AFBVV95cUxOanhMcnRmUEdtU3Frb0J3QVJucXdwT2l3NVhRTUNNV2EwNXVpM1NtQVNwdGdDS09oMWFmdVBWUjF2Q0RWRFk2anRGaXZLbi1md2Q5LXl6RXVuRVh0dUh2T01SWnR1T3Bwd25QdW02SmJ5TzdPVHVkck5OblVaNmFhN1hhMFh5OWpLNzhnUmUxVVR6cW9mMDFudlNBNzh1eEoxU3o5NXJhUTBwOWJXQmJtMUs0OE0zelZVaHVaWkpXX3JiSVNSY1pyRVZqaGpnSEMt?oc=5
 
 Research & education only. Not investment advice.
 
