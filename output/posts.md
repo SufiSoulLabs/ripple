@@ -1,4 +1,4 @@
-# Ripple posts — 2026-12-24 01:27 UTC
+# Ripple posts — 2026-12-24 07:25 UTC
 
 ## Oil prices drop about 3pc
 
@@ -67,6 +67,42 @@ Source: The Star
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
 https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdXBKWjViNW5wSGFOZ1JIWU9MalJObG1tN0c1T1RyTzZyYXBHaFFjenlWWk1QV3NQajhzSEpQYk5MWENudFhlNjRadDF6ZHFLWVlCa3hyeFRmaWxRTHRSTmlNVG1hNUlNTjd2dERlN2VMSWFHMVlRXzM4dG96djJ1SGhvNzV3S1BmLV94dnRBMUxmM3pkQWwxZTlYSnRtU3JDZzRQbDZvTWY?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## Oil prices slide despite Gulf tensions: What UAE residents need to know today — Dec. 24, 2026
+
+### Post
+
+🌊 The news: Oil prices slide despite Gulf tensions: What UAE residents need to know today — Dec. 24, 2026
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Oil prices slide despite Gulf tensions: What UAE residents need to know today — Dec. 24, 2026
+Source: Gulf News
+
+▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
+▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
+▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
+▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
+▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQV9weHFJRzBXZGNuV0UzenN1UWpJaVg1TmJqQ29BRTNZQXIxeUhXQXJkN0FxX3BNWXc4OFRMb2dyRkMyVGVuN044UURpVEJ3QjZZZGVmeVZVWVNkczV4UEV0ZDYwTm5qMUtGZC1hdnBUNlpYTV9URHR0NktuN19RT0IwdDZNeUNUVXBYNWlialBEeTYwbzlmbzlCbFV3MF9mY3ltVV91TXpJRzZjWWJhaUdMTXFMZ3dQbmdhYU9xWFFzYklsT1ZwcXdBbUhTZ3Ita25B0gHmAUFVX3lxTE1HZmdVUkg1T3JSU1dBYlNnbkZXQ0JVVkxhT1I0QlFrd1hJMndRWnd1ekR1QkxxM05jd3lITXNyaG45VDdSd0hxeTJ1WU0wMWk5c1h6ZXZDSUFJWHJVTndOazlHLVVNeWtHTzd5dlBrbmJVdGxkYm9fTHJ0YWtRMHNsbHVic0sxM1YyWWRTVFNmY0N1ejFuU1ZWNjdyZUozVmJtVEZKMjE0ZHFHS3dnMWY0VTlkVVZ0dXA5RmtfVUtMc0E2a2xfaFZUX1o3Vm80eWM0eG1MZkYwQURpWExyUzVNV2lVbEdR?oc=5
 
 Research & education only. Not investment advice.
 
@@ -319,41 +355,6 @@ Source: FXEmpire
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
 https://news.google.com/rss/articles/CBMisAFBVV95cUxQM1hCaGJGQTFqNEk2ckdCSXVBdnBsSUJMWDM0VGtoRkRGbzhFMjRSQklPQXFJRUhyQW91OWZ6ZVNPeVRyWHpGX2lQMVpaRl8tUTFGby1ISU1fekM4NTY2TUJtNUNjSThtd3lLaVNnYnRqa1A4TnNMclpMVXJzcjlTZlkyNWhWZkwyN3JyQmdKUE93RnVCcnp4ZV8xYWlIRnNwYTR3azE5T1NlNzFtU2Y3dQ?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Gold slips below $3,600 as rising oil prices reinforce Fed rate hike bets
-
-### Post
-
-🌊 The news: Gold slips below $3,600 as rising oil prices reinforce Fed rate hike bets
-
-The hidden link nobody's talking about:
-Crude oil price → Indian Oil
-
-• Fuel retailers' margins shrink when crude rises faster than pump prices.
-
-Also in the ripple: BPCL ▼, HPCL ▼, ONGC ▲, IndiGo (InterGlobe Aviation) ▼
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Gold slips below $3,600 as rising oil prices reinforce Fed rate hike bets
-Source: TradingView
-
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMi0AFBVV95cUxOanhMcnRmUEdtU3Frb0J3QVJucXdwT2l3NVhRTUNNV2EwNXVpM1NtQVNwdGdDS09oMWFmdVBWUjF2Q0RWRFk2anRGaXZLbi1md2Q5LXl6RXVuRVh0dUh2T01SWnR1T3Bwd25QdW02SmJ5TzdPVHVkck5OblVaNmFhN1hhMFh5OWpLNzhnUmUxVVR6cW9mMDFudlNBNzh1eEoxU3o5NXJhUTBwOWJXQmJtMUs0OE0zelZVaHVaWkpXX3JiSVNSY1pyRVZqaGpnSEMt?oc=5
 
 Research & education only. Not investment advice.
 
