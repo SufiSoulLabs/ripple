@@ -1,4 +1,4 @@
-# Ripple posts — 2026-12-24 07:25 UTC
+# Ripple posts — 2026-12-24 10:20 UTC
 
 ## Oil prices drop about 3pc
 
@@ -36,47 +36,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Fiscal squeeze likely from rising oil prices
+## Crude Oil Futures Fall Amid Muted Demand
 
 ### Post
 
-🌊 The news: Fiscal squeeze likely from rising oil prices
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Fiscal squeeze likely from rising oil prices
-Source: The Star
-
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdXBKWjViNW5wSGFOZ1JIWU9MalJObG1tN0c1T1RyTzZyYXBHaFFjenlWWk1QV3NQajhzSEpQYk5MWENudFhlNjRadDF6ZHFLWVlCa3hyeFRmaWxRTHRSTmlNVG1hNUlNTjd2dERlN2VMSWFHMVlRXzM4dG96djJ1SGhvNzV3S1BmLV94dnRBMUxmM3pkQWwxZTlYSnRtU3JDZzRQbDZvTWY?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Oil prices slide despite Gulf tensions: What UAE residents need to know today — Dec. 24, 2026
-
-### Post
-
-🌊 The news: Oil prices slide despite Gulf tensions: What UAE residents need to know today — Dec. 24, 2026
+🌊 The news: Crude Oil Futures Fall Amid Muted Demand
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -93,8 +57,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Oil prices slide despite Gulf tensions: What UAE residents need to know today — Dec. 24, 2026
-Source: Gulf News
+📰 Crude Oil Futures Fall Amid Muted Demand
+Source: Rediff MoneyWiz
 
 ▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
 ▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
@@ -102,7 +66,43 @@ Source: Gulf News
 ▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
 ▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQV9weHFJRzBXZGNuV0UzenN1UWpJaVg1TmJqQ29BRTNZQXIxeUhXQXJkN0FxX3BNWXc4OFRMb2dyRkMyVGVuN044UURpVEJ3QjZZZGVmeVZVWVNkczV4UEV0ZDYwTm5qMUtGZC1hdnBUNlpYTV9URHR0NktuN19RT0IwdDZNeUNUVXBYNWlialBEeTYwbzlmbzlCbFV3MF9mY3ltVV91TXpJRzZjWWJhaUdMTXFMZ3dQbmdhYU9xWFFzYklsT1ZwcXdBbUhTZ3Ita25B0gHmAUFVX3lxTE1HZmdVUkg1T3JSU1dBYlNnbkZXQ0JVVkxhT1I0QlFrd1hJMndRWnd1ekR1QkxxM05jd3lITXNyaG45VDdSd0hxeTJ1WU0wMWk5c1h6ZXZDSUFJWHJVTndOazlHLVVNeWtHTzd5dlBrbmJVdGxkYm9fTHJ0YWtRMHNsbHVic0sxM1YyWWRTVFNmY0N1ejFuU1ZWNjdyZUozVmJtVEZKMjE0ZHFHS3dnMWY0VTlkVVZ0dXA5RmtfVUtMc0E2a2xfaFZUX1o3Vm80eWM0eG1MZkYwQURpWExyUzVNV2lVbEdR?oc=5
+https://news.google.com/rss/articles/CBMilwFBVV95cUxPemVJT3hRaFBMUjZVXzdXdlU5Nk0td3FfN1ZLZ29aNE5XY3ljZy1DRExqbGppV2ZxMlRwQ21EOV9HUjBxSy1iWXBTUXpvVWhuQlpZU0pxS0lNbEIxMHZIbEEwLThVZHVaUzlkc0gzS0pXTmYwa1NCaXJhV1Yzam92Uy1IeXJmU1kzUDdoa1pQWEtRam93bW130gGcAUFVX3lxTE9qN3l0Q0JzVi1yaTVOTVlPNlpkRHJIZ2x1WERKUmxUcDFoWU1kTEg5cjdGamJoVWlqbGpUWHlweEJKM3N5UkZQVmdQbDkwQllrQ1hMb01QRUFFVG5aX1V5VkU4ZXdmQnpfT1BjUFhhLV9pTTZDaE4xWFlEZXB1eC1aZC1NWlpRcF9XSjRYbW1vbmFWRmdrcTBiT1F6Qw?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## Oil Prices Rise as Middle East Shipping Risks Escalate
+
+### Post
+
+🌊 The news: Oil Prices Rise as Middle East Shipping Risks Escalate
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Oil Prices Rise as Middle East Shipping Risks Escalate
+Source: WSJ
+
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMivAFBVV95cUxNOE95TlZNZHJDdm1xUEZ5YW1NeXJyQ05Da2NDNmtOTkRGWm91aHpYdGxnRkh0bGlIS3pGaEFDcVloUUE2RDlUVnFDTW44T1ZleC1jT2FDYldjZl9WaFJqNEx2VlAyYTdJQ0doWTZxekJHRVFUVnR5b3JYMHBOZlJ5Nnp5d2dBR01xVTlYR1hjNFZMaEZpRnV4NmtWQjNlZjVEblFLYjluTm9yNzhkaXJ4NzR1aGwwZmIxMlpQNA?oc=5
 
 Research & education only. Not investment advice.
 
@@ -288,11 +288,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Brent Crude Climbs Above $90 as Red Sea and Gulf Tanker Attacks Widen
+## Oil Prices Subdued After Sharp Losses
 
 ### Post
 
-🌊 The news: Brent Crude Climbs Above $90 as Red Sea and Gulf Tanker Attacks Widen
+🌊 The news: Oil Prices Subdued After Sharp Losses
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -300,7 +300,7 @@ Crude oil price → Indian rupee strength → TCS
 • India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
 • IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
 
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+Also in the ripple: Indian Oil ◆, BPCL ◆, HPCL ◆, ONGC ◆
 
 ▲ possible tailwind ▼ possible headwind ◆ exposed
 Research & education only. Not investment advice.
@@ -309,16 +309,16 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Brent Crude Climbs Above $90 as Red Sea and Gulf Tanker Attacks Widen
-Source: Garowe Online
+📰 Oil Prices Subdued After Sharp Losses
+Source: Nasdaq
 
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
+◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
+◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
+◆ HPCL (NSE:HINDPETRO) [IN] — exposed, via Crude oil price
+◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
+◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQkZuNU9PUVFwUGxwczdfeTBRc29ocm5qNUktNFpLOEtpLS1MYXVja24zejRFeDJ0UjNGSlpVNkRwYlpKYkhVR2c3Y3lLYTZpN1NYbTRsZmZya244Z0cxZ0pXNkNFbHRtai1CWlloQ3dPcnNrZXpCcUJvZ2IxTTNWZDBtcUNIOE44Sk0xMFgyZG1qYW5ELW8tc05qNWNvbHYycTJZbU5PYW9jN3d6c1NqX0hBWWpsdV9a?oc=5
+https://news.google.com/rss/articles/CBMieEFVX3lxTE9ucVd1SU9CNlN3VHVPbC1RZUk2ZmlHYldzSWpwbTlyT3EyUHdCVEszanR6WkhIYVVSanRxNm03a0xTM1BFUXYtSXhkSDMwSFlvVzJPaVptd2lhMVZ1QUQta3dxeXFQUzRJZ1Q5eG9Kc0pGZGJaMG8xYg?oc=5
 
 Research & education only. Not investment advice.
 
