@@ -375572,6 +375572,92 @@
 ]
 },
 {
+"id": "c738c7069131",
+"title": "TSMC's 2nm A16 Capacity in Crisis, NVIDIA Forced to Modify Chip Design, Orders Booked Through 2028",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DNmt6clVZb2cxRmc4NGFqYVNWd1BhOE1reEhVQVRJRHY2M3BNdlRqQ0xyOFRJZWJkaGFpX0QxQzU2alB1ZVNWbXExU3dkS3lOeUdpNGdqbDZUNjBUSEg3bg?oc=5",
+"published": "2026-12-24T02:20:24+00:00",
+"logged": "2026-12-25T01:19:50.490974+00:00",
+"impacts": [
+{
+"id": "maruti",
+"name": "Maruti Suzuki",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "TSMC",
+"to": "Semiconductor supply",
+"why": "TSMC is the world's largest contract chipmaker"
+},
+{
+"from": "Semiconductor supply",
+"to": "Maruti Suzuki",
+"why": "The 2021 chip shortage forced carmakers, including Maruti, to cut production"
+}
+]
+},
+{
+"id": "tatamotors",
+"name": "Tata Motors (JLR parent)",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "TSMC",
+"to": "Semiconductor supply",
+"why": "TSMC is the world's largest contract chipmaker"
+},
+{
+"from": "Semiconductor supply",
+"to": "Tata Motors (JLR parent)",
+"why": "Chip shortages have previously cut JLR and Tata Motors output"
+}
+]
+},
+{
+"id": "apple",
+"name": "Apple",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "TSMC",
+"to": "Semiconductor supply",
+"why": "TSMC is the world's largest contract chipmaker"
+},
+{
+"from": "Semiconductor supply",
+"to": "Apple",
+"why": "iPhones depend on a steady supply of advanced chips"
+}
+]
+},
+{
+"id": "foxconn",
+"name": "Foxconn",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "TSMC",
+"to": "Semiconductor supply",
+"why": "TSMC is the world's largest contract chipmaker"
+},
+{
+"from": "Semiconductor supply",
+"to": "Apple",
+"why": "iPhones depend on a steady supply of advanced chips"
+},
+{
+"from": "Apple",
+"to": "Foxconn",
+"why": "Foxconn is Apple's largest iPhone assembler, including at plants in India"
+}
+]
+}
+]
+},
+{
 "id": "a3474c4e9c6b",
 "title": "United States Dollar Index declines to near 106.00 despite rising Fed hike bets",
 "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQ2h4YllTd0tZY09zYlViWWFLNTFtMDVROE1sNWlUN05nMTd2T2ZNVHBXaVJMWkJTT05zRDVoaFBnQTE4YUNRMVlvOGFJTnNHSnpCRnQxTDFGbVVXT09QWHBvYklJVXNBelk5MFVfb0pKVDlnWTNuOUM1b2VxTmEyWmhiNlFBeGgyU2o3RnlEemxUZzJ2bkJfQVFoRXpzSDhsVWtUN015NXpvODJvdWRSb1AxSXU5bFdLRE8xY0h3?oc=5",
@@ -379861,6 +379947,119 @@
 ]
 },
 {
+"id": "eaa089f90086",
+"title": "Gold rebounds Rs 1,600; silver climbs Rs 5,000 as easing oil prices lift bullion",
+"url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNHhKeURMMXNnUzNpSGlqdjNGRDdLRlo2VEp0Z3ZmbUowSTYxUEpsUVRkNGE5M2lXM1JJTk9GU2x3T1FhYXZkd1FYdm9wd0l2emtBc2MyM2E1YmNzWU0xVXZURHc0c2o2elNTei1mM0VmclFHQklTMW9YOUhuVnR2ekxhaXJHRHZ6SzZ1VnpsMVdBZld6SGUtd0gtSWJLdjd2cjZSZDR3?oc=5",
+"published": "2026-12-24T10:45:58+00:00",
+"logged": "2026-12-25T01:19:50.490974+00:00",
+"impacts": [
+{
+"id": "ioc",
+"name": "Indian Oil",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "Indian Oil",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "bpcl",
+"name": "BPCL",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "BPCL",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "hpcl",
+"name": "HPCL",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "HPCL",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "ongc",
+"name": "ONGC",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "ONGC",
+"why": "As an oil producer, ONGC earns more when crude is higher"
+}
+]
+},
+{
+"id": "indigo",
+"name": "IndiGo (InterGlobe Aviation)",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "IndiGo (InterGlobe Aviation)",
+"why": "Jet fuel is an airline's single biggest cost"
+}
+]
+},
+{
+"id": "asianpaints",
+"name": "Asian Paints",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "Asian Paints",
+"why": "Many paint raw materials are crude-oil derivatives"
+}
+]
+},
+{
+"id": "titan",
+"name": "Titan",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Gold price",
+"to": "Titan",
+"why": "Jewellery demand and inventory value both move with gold prices"
+}
+]
+},
+{
+"id": "reliance",
+"name": "Reliance Industries",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "Reliance Industries",
+"why": "A refining and petrochemicals giant: the effect depends on refining margins"
+}
+]
+}
+]
+},
+{
 "id": "2d1898cea918",
 "title": "S&P 500 Buybacks Head for Record $1.2 Trillion as AI Spending Shifts Corporate Cash",
 "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBMR2IzdXRqZ3NnSmxTclpneVBDbXFiRURCaENaQ3ZfMmFGRGp4OGJfYnJlNDFwLVhMV19KQy1lYzR2Zk4xbG5Gc1BwemN1Njc4MF9nZ3hSdHBGVk5EbklTaG9jNnVBbzU0Mm5xUGhhbw?oc=5",
@@ -380182,6 +380381,277 @@
 "from": "Indian rupee strength",
 "to": "Indian Oil",
 "why": "A stronger rupee makes imported crude cheaper"
+}
+]
+}
+]
+},
+{
+"id": "0b0084944152",
+"title": "Goldman Sachs Raises Oil Price Forecasts, Sees Brent Upside at $140 a Barrel",
+"url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPWWdLclFHZ2c4cHNSTG5Gb2pzM3dyUXJ0dTRfaURrRW1QcUVaeVNOWEJxQmtrRDRmUFhUc3YxVjI4Q1B1M2ZKb3paWExmOGx0dU4tU3VIWVV4V0VrbmI1TlhWQng2eWZkejkxdXk5LWF0RWpkNl9ET1ZWTHFxeGxfeFNMTEVTbURCSF9zNm5WTWkxZWViX3FTYUNhRk5laTA3WGxJOWszQm0?oc=5",
+"published": "2026-12-24T11:40:37+00:00",
+"logged": "2026-12-25T01:19:50.490974+00:00",
+"impacts": [
+{
+"id": "ioc",
+"name": "Indian Oil",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "Indian Oil",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "bpcl",
+"name": "BPCL",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "BPCL",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "hpcl",
+"name": "HPCL",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "HPCL",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "ongc",
+"name": "ONGC",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "ONGC",
+"why": "As an oil producer, ONGC earns more when crude is higher"
+}
+]
+},
+{
+"id": "indigo",
+"name": "IndiGo (InterGlobe Aviation)",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "IndiGo (InterGlobe Aviation)",
+"why": "Jet fuel is an airline's single biggest cost"
+}
+]
+},
+{
+"id": "asianpaints",
+"name": "Asian Paints",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "Asian Paints",
+"why": "Many paint raw materials are crude-oil derivatives"
+}
+]
+},
+{
+"id": "tcs",
+"name": "TCS",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "US banks",
+"to": "TCS",
+"why": "Banking & financial services is Indian IT's largest client vertical"
+}
+]
+},
+{
+"id": "infosys",
+"name": "Infosys",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "US banks",
+"to": "Infosys",
+"why": "Banking & financial services is Indian IT's largest client vertical"
+}
+]
+}
+]
+},
+{
+"id": "4187cfaaa1f3",
+"title": "Iraq Reduces Oil Output, More Cuts to Come if Hormuz Disruptions Persist, Iraqi Oil Officials Say",
+"url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQRmh6ZW9tdWRwQnktYnVYak5qdXVnZFNROFBNMkExcUFCQnFKMjhDWWRFNGZhcmdMc3JuVWh1Wlp0Ykowak1sU1Z2MlhNX3JXT1BjcExHbUZNaGllTzZ0ejFwY2dXV0FBSnRzcDJmbkdNR2lsVTM4aERYZ3BlbjJ1MDRLc2RuOC1tc2lIaGJBZWpvMnh5bGVpR2IySU9aSDQ0cG9yUXVWM0RtY3pNRVR6SkxpSDI2VWh6NWJrR2p5dllpNklD?oc=5",
+"published": "2026-12-24T11:48:12+00:00",
+"logged": "2026-12-25T01:19:50.490974+00:00",
+"impacts": [
+{
+"id": "ioc",
+"name": "Indian Oil",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "OPEC+ oil output",
+"to": "Crude oil price",
+"why": "Less OPEC+ output tightens supply and pushes oil prices up (and vice versa)"
+},
+{
+"from": "Crude oil price",
+"to": "Indian Oil",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "bpcl",
+"name": "BPCL",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "OPEC+ oil output",
+"to": "Crude oil price",
+"why": "Less OPEC+ output tightens supply and pushes oil prices up (and vice versa)"
+},
+{
+"from": "Crude oil price",
+"to": "BPCL",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "hpcl",
+"name": "HPCL",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "OPEC+ oil output",
+"to": "Crude oil price",
+"why": "Less OPEC+ output tightens supply and pushes oil prices up (and vice versa)"
+},
+{
+"from": "Crude oil price",
+"to": "HPCL",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "ongc",
+"name": "ONGC",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "OPEC+ oil output",
+"to": "Crude oil price",
+"why": "Less OPEC+ output tightens supply and pushes oil prices up (and vice versa)"
+},
+{
+"from": "Crude oil price",
+"to": "ONGC",
+"why": "As an oil producer, ONGC earns more when crude is higher"
+}
+]
+},
+{
+"id": "indigo",
+"name": "IndiGo (InterGlobe Aviation)",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "OPEC+ oil output",
+"to": "Crude oil price",
+"why": "Less OPEC+ output tightens supply and pushes oil prices up (and vice versa)"
+},
+{
+"from": "Crude oil price",
+"to": "IndiGo (InterGlobe Aviation)",
+"why": "Jet fuel is an airline's single biggest cost"
+}
+]
+},
+{
+"id": "asianpaints",
+"name": "Asian Paints",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "OPEC+ oil output",
+"to": "Crude oil price",
+"why": "Less OPEC+ output tightens supply and pushes oil prices up (and vice versa)"
+},
+{
+"from": "Crude oil price",
+"to": "Asian Paints",
+"why": "Many paint raw materials are crude-oil derivatives"
+}
+]
+},
+{
+"id": "reliance",
+"name": "Reliance Industries",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "OPEC+ oil output",
+"to": "Crude oil price",
+"why": "Less OPEC+ output tightens supply and pushes oil prices up (and vice versa)"
+},
+{
+"from": "Crude oil price",
+"to": "Reliance Industries",
+"why": "A refining and petrochemicals giant: the effect depends on refining margins"
+}
+]
+},
+{
+"id": "tcs",
+"name": "TCS",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "OPEC+ oil output",
+"to": "Crude oil price",
+"why": "Less OPEC+ output tightens supply and pushes oil prices up (and vice versa)"
+},
+{
+"from": "Crude oil price",
+"to": "Indian rupee strength",
+"why": "India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "TCS",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
 }
 ]
 }
@@ -381483,6 +381953,124 @@
 ]
 },
 {
+"id": "e2cfbe23e136",
+"title": "India-US trade deal: Will Indian exporters gain an edge as effective US tariffs fall to 11.5%?",
+"url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTEhhT2ZnU3kyYXRsTjZqZnpUR1ktMmxOczJXSnRWQ0NCWUlrdG1VUlppbFltOVE0eDZvd05tb3EtblpsVi1Rc0tlXzlNRFlmeWpfQjdmd1NzdFlHRG1adVpXQ0w1cTBPelBVdHVXUFNMa0h6RjJwUTl6SWZNY2hIWjBmbXFZbXdnTWNlWGNNNjlibkc1bThFdnNSUmNPQU93eGE1MHJvTm1JdEp2dS1GRmtXbXlBbmVIQnQyVXZyQ2xDSFZQS0IzWXhhd19RZUJGOHBhRVJscEt5QUnSAeABQVVfeXFMTWxOSXRJRUFkR3JRRVFJdFRLREREQzdZcEdqRmtWNTR6UWJmYndZeGwyemg5dW04NVUzVmpjYTdTSVI3em8tMjlqOGRXMHZ1NVRCN0p2YTNsMDBfMGRRVjNFd3RDUTFaTllUQmROSjVOLWNlTUVTa2hYdlo0NnE2aDQtN1NBN3hQY1h4R1A2U0xQcmttY1c5djF2Z25IaGlFNHloM1I5aFEzblY0R1E4c28tN25nSzk4dmZOT0ZQOGJ1ODNXQkxLakdHZm4wZGU2czgxS1g4YjV6QnFialRIbUk?oc=5",
+"published": "2026-12-24T16:25:48+00:00",
+"logged": "2026-12-25T01:19:50.490974+00:00",
+"impacts": [
+{
+"id": "welspun",
+"name": "Welspun Living",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "US tariffs on Indian goods",
+"to": "Welspun Living",
+"why": "The US is Welspun's largest market for home textiles"
+}
+]
+},
+{
+"id": "avanti",
+"name": "Avanti Feeds",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "US tariffs on Indian goods",
+"to": "Avanti Feeds",
+"why": "The US is a top market for Indian shrimp"
+}
+]
+},
+{
+"id": "jlr",
+"name": "Jaguar Land Rover",
+"effect": "tailwind",
+"cross_market": false,
+"path": [
+{
+"from": "US import tariffs (general)",
+"to": "Jaguar Land Rover",
+"why": "JLR has no US factory, so US-bound cars are imported from the UK and Europe"
+}
+]
+},
+{
+"id": "tatamotors",
+"name": "Tata Motors (JLR parent)",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "US import tariffs (general)",
+"to": "Jaguar Land Rover",
+"why": "JLR has no US factory, so US-bound cars are imported from the UK and Europe"
+},
+{
+"from": "Jaguar Land Rover",
+"to": "Tata Motors (JLR parent)",
+"why": "JLR is Tata Motors' biggest profit driver"
+}
+]
+},
+{
+"id": "apple",
+"name": "Apple",
+"effect": "tailwind",
+"cross_market": false,
+"path": [
+{
+"from": "US import tariffs (general)",
+"to": "Apple",
+"why": "Most iPhones are assembled outside the US"
+}
+]
+},
+{
+"id": "novelis",
+"name": "Novelis",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "US import tariffs (general)",
+"to": "Novelis",
+"why": "US aluminium tariffs change Novelis' input costs and US pricing"
+}
+]
+},
+{
+"id": "sunpharma",
+"name": "Sun Pharma",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "US tariffs on Indian goods",
+"to": "Sun Pharma",
+"why": "Generic drugs have often been exempted, but they are India's biggest export to the US"
+}
+]
+},
+{
+"id": "drreddy",
+"name": "Dr. Reddy's",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "US tariffs on Indian goods",
+"to": "Dr. Reddy's",
+"why": "Generic drugs have often been exempted, but they are India's biggest export to the US"
+}
+]
+}
+]
+},
+{
 "id": "52fe03e1eeb3",
 "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
 "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
@@ -381613,6 +382201,694 @@
 {
 "from": "Indian rupee strength",
 "to": "Tech Mahindra",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+}
+]
+},
+{
+"id": "abfdc4fc4cad",
+"title": "Oil Price Forecast: WTI Slips to $80.63, Brent $90.14 as Hormuz Traffic Falls 41%; $85.16, $94.90 Targets",
+"url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSzNxYVlXVWxVNzR4dU5IV1JYUHRuSzV1TGlmZ2JYTnFFdnFLamJDa3hCbnRvMmt6cHNKNzFrdkYxaUF6a2xwbGRLaFhyekhWbm42ckd3bWMzSzk3ZzhpaDU3eUdOa0h2bFp1VEFhZ2xqeGVBZTk4RFQ2eGRqLVVwOFJrNUpOV2xJOFlxMnNLOXNhalVXVHdoSzFYd2lLbGhKNFN5TnJMclEtck1wUF9wRWZjbmpBckJwcGVLU2d5azZQWDdNRU5WUEhPWGx1QmJqZEVfLThjYjl6RVg2R1E?oc=5",
+"published": "2026-12-24T17:48:36+00:00",
+"logged": "2026-12-25T01:19:50.490974+00:00",
+"impacts": [
+{
+"id": "ioc",
+"name": "Indian Oil",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "Indian Oil",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "bpcl",
+"name": "BPCL",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "BPCL",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "hpcl",
+"name": "HPCL",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "HPCL",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "ongc",
+"name": "ONGC",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "ONGC",
+"why": "As an oil producer, ONGC earns more when crude is higher"
+}
+]
+},
+{
+"id": "indigo",
+"name": "IndiGo (InterGlobe Aviation)",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "IndiGo (InterGlobe Aviation)",
+"why": "Jet fuel is an airline's single biggest cost"
+}
+]
+},
+{
+"id": "asianpaints",
+"name": "Asian Paints",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "Asian Paints",
+"why": "Many paint raw materials are crude-oil derivatives"
+}
+]
+},
+{
+"id": "reliance",
+"name": "Reliance Industries",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "Reliance Industries",
+"why": "A refining and petrochemicals giant: the effect depends on refining margins"
+}
+]
+},
+{
+"id": "tcs",
+"name": "TCS",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "Indian rupee strength",
+"why": "India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "TCS",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+}
+]
+},
+{
+"id": "d4b5deb2ba24",
+"title": "Fed gets another warning as inflation reaches a 3-year high",
+"url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZU1ERGdjWk91SWRTOVE2RVJwLTVvek91ZmN3VS1ZMUN4OEhEaHpPcjdtbElMNktYak1JRUVPbm5ncTRhR0VtWm82RHo3UGZ4NkpVYm5aWUhfSVhZSm81U2xqRUxneVBLSHdjdE51R3RGaGZZb2ZJYVNFbzYtcnRoaA?oc=5",
+"published": "2026-12-24T21:37:00+00:00",
+"logged": "2026-12-25T01:19:50.490974+00:00",
+"impacts": [
+{
+"id": "tcs",
+"name": "TCS",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "US interest rates (Fed)",
+"to": "US dollar strength",
+"why": "Higher US rates tend to strengthen the dollar"
+},
+{
+"from": "US dollar strength",
+"to": "Indian rupee strength",
+"why": "A stronger dollar usually means a weaker rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "TCS",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "infosys",
+"name": "Infosys",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "US interest rates (Fed)",
+"to": "US dollar strength",
+"why": "Higher US rates tend to strengthen the dollar"
+},
+{
+"from": "US dollar strength",
+"to": "Indian rupee strength",
+"why": "A stronger dollar usually means a weaker rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "Infosys",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "wipro",
+"name": "Wipro",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "US interest rates (Fed)",
+"to": "US dollar strength",
+"why": "Higher US rates tend to strengthen the dollar"
+},
+{
+"from": "US dollar strength",
+"to": "Indian rupee strength",
+"why": "A stronger dollar usually means a weaker rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "Wipro",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "hcltech",
+"name": "HCLTech",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "US interest rates (Fed)",
+"to": "US dollar strength",
+"why": "Higher US rates tend to strengthen the dollar"
+},
+{
+"from": "US dollar strength",
+"to": "Indian rupee strength",
+"why": "A stronger dollar usually means a weaker rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "HCLTech",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "techm",
+"name": "Tech Mahindra",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "US interest rates (Fed)",
+"to": "US dollar strength",
+"why": "Higher US rates tend to strengthen the dollar"
+},
+{
+"from": "US dollar strength",
+"to": "Indian rupee strength",
+"why": "A stronger dollar usually means a weaker rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "Tech Mahindra",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+}
+]
+},
+{
+"id": "73390a01c9c3",
+"title": "iPhones may ring at lower volume in India for first time as smartphone sales expected to dip 10-12%",
+"url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxObkJGcWhwU0M5OW9NUTE3Z2FDVWllMWx0T0NTNXNNeVdIMEtpV0RoX3hYbW0waHUxWDVhNjlOQWpibzdhYTZTM3JXQ0NUcG5NdG5mdFNYWEhZU256STJ0alh3bFkzOUxkeS1RNlZwZmVueUkxQzFGbS1TOEdCekRqdFh4Z2MyRGdDVXNYUjJCV0NXM1JkUmhHeTE3cDVBcEZHd1VhNW5CMlZPTWI3UW9EWTBSQ0UtNnFCLWIwdWxLbjUtSFZLS1Jfb3dJcU1lRFBWdnpaM1MyOXFwakttd3F2YnVqdGZJbXplVktwNlYyZVNLbkdvWWgyOFlQVUN0clppcHZZVXhGUjFqMEh6Y2FnWGJUZjZsZ9IBmwJBVV95cUxOSzlYTkxDYTg5al9WYU00M2NyOGM1SDVWdElHTTlqV0JPNkN5TF95N1pQb2Z4ZEJhUjltazNDazNsWnFZaFhuZHFBVTVHX1lsVktqZERFR3hhaFE4aDlYbWRSSHNYUjV5N0loUlNVMkpKUm9STUQzTFMzay1UejJHR3BUOHJkYWhFcVROTGRPQ3J2enVrRTZPU3RlMHNUSGZWUUY5eWo3TXZFMHdnSE9IRk9sN29IUWV6Y0J6TWZhdHRYQW1RZDQzUnNIOU5jbDBSUTh4VTdTUFBiWlEzNTdNOGpwRFExb0tjY3U3M1kxUGw5R3Nqak9sblNLWGl3LUcyYmhsN3hNcGJoSEp0cjNrbnBwM083TWlqcFlr?oc=5",
+"published": "2026-12-25T00:00:00+00:00",
+"logged": "2026-12-25T01:19:50.490974+00:00",
+"impacts": [
+{
+"id": "foxconn",
+"name": "Foxconn",
+"effect": "headwind",
+"cross_market": false,
+"path": [
+{
+"from": "Apple",
+"to": "Foxconn",
+"why": "Foxconn is Apple's largest iPhone assembler, including at plants in India"
+}
+]
+},
+{
+"id": "tata_elec",
+"name": "Tata Electronics",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "Apple",
+"to": "Tata Electronics",
+"why": "Tata Electronics assembles iPhones in India"
+}
+]
+}
+]
+},
+{
+"id": "20350ce24774",
+"title": "Gold price heads for third straight weekly loss",
+"url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE16S3c2dFUxMzUxYThZVFJiRUpxSE9ZV2luem1MdXl6SmxNcTlLTTF3c0k4ZUxpaG9fVVJJeVE2LUl0UVh5N0dscHphTUVuQ1JnRWRFVWZVdWYzT0w0blY4Rg?oc=5",
+"published": "2026-12-25T00:00:00+00:00",
+"logged": "2026-12-25T01:19:50.490974+00:00",
+"impacts": [
+{
+"id": "titan",
+"name": "Titan",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Gold price",
+"to": "Titan",
+"why": "Jewellery demand and inventory value both move with gold prices"
+}
+]
+}
+]
+},
+{
+"id": "d5be347ab62b",
+"title": "Rupee slightly up against dollar",
+"url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBmQnZzZVRDTEFLWWs0ejBTVW9SMzMzTjNlZG9TZ1Y1SWdYeDlIVnJvc1pxQnh3RWZFNW9jX2F6Q3JCck04a0JYRk53RnRrU0JTM2s5aFhXU09DYlVwelFub01wSWhQMFFLR0tTQ0xnQy1LQl9CSVZtQg?oc=5",
+"published": "2026-12-25T00:10:57+00:00",
+"logged": "2026-12-25T01:19:50.490974+00:00",
+"impacts": [
+{
+"id": "tcs",
+"name": "TCS",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "Indian rupee strength",
+"to": "TCS",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "infosys",
+"name": "Infosys",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "Indian rupee strength",
+"to": "Infosys",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "wipro",
+"name": "Wipro",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "Indian rupee strength",
+"to": "Wipro",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "hcltech",
+"name": "HCLTech",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "Indian rupee strength",
+"to": "HCLTech",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "techm",
+"name": "Tech Mahindra",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "Indian rupee strength",
+"to": "Tech Mahindra",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+},
+{
+"id": "sunpharma",
+"name": "Sun Pharma",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "Indian rupee strength",
+"to": "Sun Pharma",
+"why": "Pharma exporters earn a big share in dollars"
+}
+]
+},
+{
+"id": "drreddy",
+"name": "Dr. Reddy's",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "Indian rupee strength",
+"to": "Dr. Reddy's",
+"why": "Pharma exporters earn a big share in dollars"
+}
+]
+},
+{
+"id": "cipla",
+"name": "Cipla",
+"effect": "exposed",
+"cross_market": false,
+"path": [
+{
+"from": "Indian rupee strength",
+"to": "Cipla",
+"why": "Pharma exporters earn a big share in dollars"
+}
+]
+}
+]
+},
+{
+"id": "9aec13015e35",
+"title": "Brent steadies at US$90.80 a barrel on Christmas Eve",
+"url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0tei1kWkxYSHVlS0dLeWF3NXlLSzNHejJPTElCc2RhTHF2aWpickRQd2hDM1BDVFgyN0FZakwxaVp3S1c5MG0taG1yaHk0SlNkVlhxWGEtM05XQ1FiOUVJ?oc=5",
+"published": "2026-12-25T00:14:00+00:00",
+"logged": "2026-12-25T01:19:50.490974+00:00",
+"impacts": [
+{
+"id": "ioc",
+"name": "Indian Oil",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "Indian Oil",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "bpcl",
+"name": "BPCL",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "BPCL",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "hpcl",
+"name": "HPCL",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "HPCL",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "ongc",
+"name": "ONGC",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "ONGC",
+"why": "As an oil producer, ONGC earns more when crude is higher"
+}
+]
+},
+{
+"id": "indigo",
+"name": "IndiGo (InterGlobe Aviation)",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "IndiGo (InterGlobe Aviation)",
+"why": "Jet fuel is an airline's single biggest cost"
+}
+]
+},
+{
+"id": "asianpaints",
+"name": "Asian Paints",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "Asian Paints",
+"why": "Many paint raw materials are crude-oil derivatives"
+}
+]
+},
+{
+"id": "reliance",
+"name": "Reliance Industries",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "Reliance Industries",
+"why": "A refining and petrochemicals giant: the effect depends on refining margins"
+}
+]
+},
+{
+"id": "tcs",
+"name": "TCS",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Crude oil price",
+"to": "Indian rupee strength",
+"why": "India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "TCS",
+"why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+}
+]
+}
+]
+},
+{
+"id": "450c1372a8e1",
+"title": "Trump: 'We control Iran oil, Hormuz'; war nears ‘tremendous victory’ — How Iran uses Iraq’s name to secretly sell oil",
+"url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNTVBwUndOYmxvRk1ZRE5QR2dtVDNYTGpiTTBOVk52MG5Zd2hlenJfYXVUbUwxd2VDNUZRMFhkOXp6bDZJckF3ZmZRejdCQXg3Nlkza3hWVjZCVDBHME93bXlhNmdmR3QxT1pQa1JVbFM1QVF6SXZ2dEdQQ2FJQ3hoM1BHRGp5NE5wTjJFbE0zUFFYRXV0cl9IZFFyNFd3bEhpUVp5UFVLMlhUM0lMYXNJQlNLWTRmWDN0VG1oQVlTbV9qZTNwNlR3RFNqaEp0VEMxYTVpZENBUzRlRW5iemJ5YmE0bEh0Z9IB-AFBVV95cUxNYjlEVEFzTTFJeGRxaGpIMnNyeTNkQ29sSXg0VlF6emp1bU15Mk4yeHN1Vjh5bHhHc01iQXJ0TWVENGUzVGIxZzlWWWFkZlgyTEtwcWNZNS03SE55b0wzM3psaGVCYWRyQTdKOXhYN0dKNWg1OUJyVW1qMWxrb19BbTRXanVBOUZvcnRmdXNNODM1R0tnX3U5ZTZaVDJQNXJGWGRWNEswdkoySllCWV9HTUZkRlgwa3A2U2JjaEUxV1JJQjBaUnE0VWZaSEpYVTVCVGI5bFVaYXkySGhPenJicnpoTGJMcTBvRHg0RE91aTRLcHNhcDVnUA?oc=5",
+"published": "2026-12-25T00:56:18+00:00",
+"logged": "2026-12-25T01:19:50.490974+00:00",
+"impacts": [
+{
+"id": "ioc",
+"name": "Indian Oil",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "Strait of Hormuz tension",
+"to": "Crude oil price",
+"why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+},
+{
+"from": "Crude oil price",
+"to": "Indian Oil",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "bpcl",
+"name": "BPCL",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "Strait of Hormuz tension",
+"to": "Crude oil price",
+"why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+},
+{
+"from": "Crude oil price",
+"to": "BPCL",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "hpcl",
+"name": "HPCL",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "Strait of Hormuz tension",
+"to": "Crude oil price",
+"why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+},
+{
+"from": "Crude oil price",
+"to": "HPCL",
+"why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+}
+]
+},
+{
+"id": "ongc",
+"name": "ONGC",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "Strait of Hormuz tension",
+"to": "Crude oil price",
+"why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+},
+{
+"from": "Crude oil price",
+"to": "ONGC",
+"why": "As an oil producer, ONGC earns more when crude is higher"
+}
+]
+},
+{
+"id": "indigo",
+"name": "IndiGo (InterGlobe Aviation)",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "Strait of Hormuz tension",
+"to": "Crude oil price",
+"why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+},
+{
+"from": "Crude oil price",
+"to": "IndiGo (InterGlobe Aviation)",
+"why": "Jet fuel is an airline's single biggest cost"
+}
+]
+},
+{
+"id": "asianpaints",
+"name": "Asian Paints",
+"effect": "headwind",
+"cross_market": true,
+"path": [
+{
+"from": "Strait of Hormuz tension",
+"to": "Crude oil price",
+"why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+},
+{
+"from": "Crude oil price",
+"to": "Asian Paints",
+"why": "Many paint raw materials are crude-oil derivatives"
+}
+]
+},
+{
+"id": "reliance",
+"name": "Reliance Industries",
+"effect": "exposed",
+"cross_market": true,
+"path": [
+{
+"from": "Strait of Hormuz tension",
+"to": "Crude oil price",
+"why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+},
+{
+"from": "Crude oil price",
+"to": "Reliance Industries",
+"why": "A refining and petrochemicals giant: the effect depends on refining margins"
+}
+]
+},
+{
+"id": "tcs",
+"name": "TCS",
+"effect": "tailwind",
+"cross_market": true,
+"path": [
+{
+"from": "Strait of Hormuz tension",
+"to": "Crude oil price",
+"why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+},
+{
+"from": "Crude oil price",
+"to": "Indian rupee strength",
+"why": "India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee"
+},
+{
+"from": "Indian rupee strength",
+"to": "TCS",
 "why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
 }
 ]
