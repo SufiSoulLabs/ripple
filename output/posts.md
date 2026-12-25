@@ -1,4 +1,4 @@
-# Ripple posts — 2026-12-25 01:19 UTC
+# Ripple posts — 2026-12-25 07:39 UTC
 
 ## Trump says oil prices are falling, expects further declines
 
@@ -322,20 +322,19 @@ Research & education only. Not investment advice.
 
 ---
 
-## Iran claims 3 vessels damaged by mines in Hormuz, 2 US drones downed
+## Oil prices up over 3pc on escalating ME attacks
 
 ### Post
 
-🌊 The news: Iran claims 3 vessels damaged by mines in Hormuz, 2 US drones downed
+🌊 The news: Oil prices up over 3pc on escalating ME attacks
 
 The hidden link nobody's talking about:
-Strait of Hormuz tension → Crude oil price → Indian rupee strength → TCS
+Crude oil price → Indian rupee strength → TCS
 
-• About a fifth of the world's oil passes through the Strait of Hormuz.
 • India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
 • IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
 
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+Also in the ripple: Indian Oil ◆, BPCL ◆, HPCL ◆, ONGC ◆
 
 ▲ possible tailwind ▼ possible headwind ◆ exposed
 Research & education only. Not investment advice.
@@ -344,16 +343,16 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Iran claims 3 vessels damaged by mines in Hormuz, 2 US drones downed
-Source: Daily Sun
+📰 Oil prices up over 3pc on escalating ME attacks
+Source: Business Recorder
 
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Strait of Hormuz tension → Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
+◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
+◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
+◆ HPCL (NSE:HINDPETRO) [IN] — exposed, via Crude oil price
+◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
+◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR0gzVXh2SmVERTRKc1h4WlRZaVh3X2p0YTRDMVdnaHNJYjhLRGsyM2NnMXRla1VCYTF3VlllUHhJdlZZZlYtWW1qLU13MlhreVlBYmdGVjFJVzVZZ0dYXzhhcXBnbFgzNzVoZTI4T1dVNVM4R2tOZmw3S0F0VGtTTjVOUHRvVDdiWkRzYTM2Q0JqODEwVnFLNnpXZS13RlNSclhxT0RSWUJzZw?oc=5
+https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vQXAwcEhGTk1Oa3RkNDVqSm1RUXJTY2tvNUxyYkQycFlYdVAzVVNnaUxSZUtJV0hTcVpzbEstUTk5bzREUGRGNHVtaXV0T2NOSEV1ckNR0gFWQVVfeXFMT29BcDBwSEZOTU5rdGQ0NWpKbVFRclNja281THJiRDJwWVh1UDNVU2dpTFJlS0lXSFNxWnNsSy1ROTlvNERQZEY0dW1pdXRPY05IRXVyQ1E?oc=5
 
 Research & education only. Not investment advice.
 
