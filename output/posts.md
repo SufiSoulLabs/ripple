@@ -1,40 +1,4 @@
-# Ripple posts — 2026-12-25 07:39 UTC
-
-## Trump says oil prices are falling, expects further declines
-
-### Post
-
-🌊 The news: Trump says oil prices are falling, expects further declines
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Trump says oil prices are falling, expects further declines
-Source: Crypto Briefing
-
-▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
-▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
-▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
-▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
-▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMijwFBVV95cUxQWTRqMkxIOGstOGQ5ZWl4Z2J2UEZCYmNXdkNiblZseXVIbmFCYVFwb1RLTVNBYlZDX19RTnBtSzUtRlg4dGM0NW1sdEo0bm5zVTJwY2tuTzdfVVp3NEVWUlhMclVZM241bV9xUWM0WEFUb182eWdra0lDRFBJNU9XZmpuLUUzdGNKb3VCRW1lbw?oc=5
-
-Research & education only. Not investment advice.
-
----
+# Ripple posts — 2026-12-25 10:29 UTC
 
 ## Sensex, Nifty Extend Losses as Rising Oil Prices Weigh on Investor Sentiment
 
@@ -67,6 +31,42 @@ Source: INDIA New England News
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
 https://news.google.com/rss/articles/CBMipwFBVV95cUxPempVNG9Ob2ZmTExyZG1oMW5rRUtzX1JUUmV3Mmk4WndIaW9WOWFxVHNxcHhIMGZNR3VrSjdWdmNzVF9hNjl4UFJjYXExTjJqQllxYU12M0hLU2JDSUxsSHVXcDVmdUFqdEFRRXZPc3N3VUtyM0tFWDJNWndQdGVkYzJhTnU2RWktdW9NUFVJYmdHa3VYRDlla1Ntd1hUZzkyV0txUks0cw?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## Trump says oil prices are falling, expects further declines
+
+### Post
+
+🌊 The news: Trump says oil prices are falling, expects further declines
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Trump says oil prices are falling, expects further declines
+Source: Crypto Briefing
+
+▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
+▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
+▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
+▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
+▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMijwFBVV95cUxQWTRqMkxIOGstOGQ5ZWl4Z2J2UEZCYmNXdkNiblZseXVIbmFCYVFwb1RLTVNBYlZDX19RTnBtSzUtRlg4dGM0NW1sdEo0bm5zVTJwY2tuTzdfVVp3NEVWUlhMclVZM241bV9xUWM0WEFUb182eWdra0lDRFBJNU9XZmpuLUUzdGNKb3VCRW1lbw?oc=5
 
 Research & education only. Not investment advice.
 
@@ -180,78 +180,6 @@ Research & education only. Not investment advice.
 
 ---
 
-## Brent crude seen easing to US$80-US$90 a barrel in 2027
-
-### Post
-
-🌊 The news: Brent crude seen easing to US$80-US$90 a barrel in 2027
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Brent crude seen easing to US$80-US$90 a barrel in 2027
-Source: NST Online
-
-▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
-▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
-▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
-▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
-▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMiowFBVV95cUxQd3luMFhEdzE0T3dXWEVQSGFYQ25NMHRRWmhhSE16MmVHOVNXMWFtYk92N1V1Ymc2WGZsOGh5cDZqeGRYNXFvQ2dPRENabkxrQ0xKTVJOaTZyUDVqSGpacVNTOXBTVHUwdjNFTGxBT3BlMWxfb2ZiaDBBLVE5V2RmOUt3V2lwZUFBalJYNV9CLTFRTk02SmlpbEFZVW5ZaGRadzVN0gGoAUFVX3lxTE1fcDAxV1l5MEE3RDg5R3lOZ3RGN0RidXhvRlFpbi1KWlBzM3RZRTZ2akNvSGJMZGhNajRpU09nYlp6UHQ4RWRoZW1WMnhxZWo4dTkxSFFPNU1oNndjVFV6RDdZWnZMUGhvZ1hfT3ZtdVpIVDZhaFN2M1BOTHBkb0xqZ21nQmxFMnJ5OVBZblZXcklGby16WEY4ZWhDSjV2blBnTDYtV2hlMw?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## The order marked the third time President Marcos suspended the excise taxes on LPG and kerosene to provide relief to sectors affected by high global crude oil prices. https://tinyurl.com/3vnyt9n4
-
-### Post
-
-🌊 The news: The order marked the third time President Marcos suspended the excise taxes on LPG and kerosene to provide relief to sectors affected by high global crude oil prices. https://tinyurl.com/3vnyt9n4
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ◆, BPCL ◆, HPCL ◆, ONGC ◆
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 The order marked the third time President Marcos suspended the excise taxes on LPG and kerosene to provide relief to sectors affected by high global crude oil prices. https://tinyurl.com/3vnyt9n4
-Source: Facebook
-
-◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
-◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
-◆ HPCL (NSE:HINDPETRO) [IN] — exposed, via Crude oil price
-◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
-◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
-
-https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMXNYcUdDMGpNWXBfajRLd2NRNnFpaUo1MGxvUWZHalVWaFdHWmlIZ3JYREFtblFlaDNtSEtDbm1QZS1Ua3dVN01NWlhpUXVxNFpuM204WDlLd2NPTm55YllxVW5KU2tUTWZ2anNZMzhFNmNlYlJQTnpYZ2psWWx0eWh6MmNTYXdRLVFMSFUwVG1meEZPV2NWTGg3MDFPZHZnTFJCWDhSLVZ4UU5WWmxzcGg3VEJhOXE2N1R4WnpEWUFFUXpncWxlRXRNeUNxZTZORXNtUHFlTEtjam80dHc?oc=5
-
-Research & education only. Not investment advice.
-
----
-
 ## Gold slips below $3,600 as rising oil prices reinforce Fed rate hike bets
 
 ### Post
@@ -322,6 +250,42 @@ Research & education only. Not investment advice.
 
 ---
 
+## The order marked the third time President Marcos suspended the excise taxes on LPG and kerosene to provide relief to sectors affected by high global crude oil prices. https://tinyurl.com/3vnyt9n4
+
+### Post
+
+🌊 The news: The order marked the third time President Marcos suspended the excise taxes on LPG and kerosene to provide relief to sectors affected by high global crude oil prices. https://tinyurl.com/3vnyt9n4
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ◆, BPCL ◆, HPCL ◆, ONGC ◆
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 The order marked the third time President Marcos suspended the excise taxes on LPG and kerosene to provide relief to sectors affected by high global crude oil prices. https://tinyurl.com/3vnyt9n4
+Source: Facebook
+
+◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
+◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
+◆ HPCL (NSE:HINDPETRO) [IN] — exposed, via Crude oil price
+◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
+◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
+
+https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMXNYcUdDMGpNWXBfajRLd2NRNnFpaUo1MGxvUWZHalVWaFdHWmlIZ3JYREFtblFlaDNtSEtDbm1QZS1Ua3dVN01NWlhpUXVxNFpuM204WDlLd2NPTm55YllxVW5KU2tUTWZ2anNZMzhFNmNlYlJQTnpYZ2psWWx0eWh6MmNTYXdRLVFMSFUwVG1meEZPV2NWTGg3MDFPZHZnTFJCWDhSLVZ4UU5WWmxzcGg3VEJhOXE2N1R4WnpEWUFFUXpncWxlRXRNeUNxZTZORXNtUHFlTEtjam80dHc?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
 ## Oil prices up over 3pc on escalating ME attacks
 
 ### Post
@@ -353,6 +317,42 @@ Source: Business Recorder
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
 https://news.google.com/rss/articles/CBMiVkFVX3lxTE9vQXAwcEhGTk1Oa3RkNDVqSm1RUXJTY2tvNUxyYkQycFlYdVAzVVNnaUxSZUtJV0hTcVpzbEstUTk5bzREUGRGNHVtaXV0T2NOSEV1ckNR0gFWQVVfeXFMT29BcDBwSEZOTU5rdGQ0NWpKbVFRclNja281THJiRDJwWVh1UDNVU2dpTFJlS0lXSFNxWnNsSy1ROTlvNERQZEY0dW1pdXRPY05IRXVyQ1E?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## US stocks move notably higher amid sharp pullback by oil prices
+
+### Post
+
+🌊 The news: US stocks move notably higher amid sharp pullback by oil prices
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ◆, BPCL ◆, HPCL ◆, ONGC ◆
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 US stocks move notably higher amid sharp pullback by oil prices
+Source: Yahoo Finance
+
+◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
+◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
+◆ HPCL (NSE:HINDPETRO) [IN] — exposed, via Crude oil price
+◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
+◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
+
+https://news.google.com/rss/articles/CBMimgFBVV95cUxPbVVwR3BLdE5tTExHbmtpenhxQVNXMFNGdTdjdXdRaWZDaWtxSHB5M2tNU1JPMVZkcGY2RDJMeXVxSk5RQVh0RERwdjVfTXBRUGluX251VjJvd3F1eHo5WkdjRU1icWFENDZXQm1KVTZmYmZKWUx4QWhKbzlWSWFwZFpVU3EyT19YbUVDY0pJTmlRTHVnNnp5VTJB?oc=5
 
 Research & education only. Not investment advice.
 

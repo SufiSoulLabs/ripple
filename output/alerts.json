@@ -1,251 +1,9 @@
 {
- "generated": "2026-12-25T07:39:03.633620+00:00",
+ "generated": "2026-12-25T10:29:56.963566+00:00",
  "sample": false,
- "headlines_scanned": 912,
- "feed_errors": 4,
+ "headlines_scanned": 795,
+ "feed_errors": 3,
  "alerts": [
-  {
-   "id": "023cf49f960e",
-   "title": "Trump says oil prices are falling, expects further declines",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWTRqMkxIOGstOGQ5ZWl4Z2J2UEZCYmNXdkNiblZseXVIbmFCYVFwb1RLTVNBYlZDX19RTnBtSzUtRlg4dGM0NW1sdEo0bm5zVTJwY2tuTzdfVVp3NEVWUlhMclVZM241bV9xUWM0WEFUb182eWdra0lDRFBJNU9XZmpuLUUzdGNKb3VCRW1lbw?oc=5",
-   "source": "Crypto Briefing",
-   "published": "2026-12-24T23:48:47+00:00",
-   "sample": false,
-   "seeds": [
-    {
-     "id": "crude",
-     "name": "Crude oil price",
-     "dir": "falling"
-    }
-   ],
-   "impacts": [
-    {
-     "id": "ioc",
-     "name": "Indian Oil",
-     "market": "IN",
-     "ticker": "NSE:IOC",
-     "unlisted": false,
-     "dir": 1,
-     "mixed": false,
-     "score": 1.0,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "Indian Oil",
-       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
-      }
-     ],
-     "effect": "tailwind"
-    },
-    {
-     "id": "bpcl",
-     "name": "BPCL",
-     "market": "IN",
-     "ticker": "NSE:BPCL",
-     "unlisted": false,
-     "dir": 1,
-     "mixed": false,
-     "score": 1.0,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "BPCL",
-       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
-      }
-     ],
-     "effect": "tailwind"
-    },
-    {
-     "id": "hpcl",
-     "name": "HPCL",
-     "market": "IN",
-     "ticker": "NSE:HINDPETRO",
-     "unlisted": false,
-     "dir": 1,
-     "mixed": false,
-     "score": 1.0,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "HPCL",
-       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
-      }
-     ],
-     "effect": "tailwind"
-    },
-    {
-     "id": "ongc",
-     "name": "ONGC",
-     "market": "IN",
-     "ticker": "NSE:ONGC",
-     "unlisted": false,
-     "dir": -1,
-     "mixed": false,
-     "score": 0.875,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "ONGC",
-       "why": "As an oil producer, ONGC earns more when crude is higher"
-      }
-     ],
-     "effect": "headwind"
-    },
-    {
-     "id": "indigo",
-     "name": "IndiGo (InterGlobe Aviation)",
-     "market": "IN",
-     "ticker": "NSE:INDIGO",
-     "unlisted": false,
-     "dir": 1,
-     "mixed": false,
-     "score": 0.875,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "IndiGo (InterGlobe Aviation)",
-       "why": "Jet fuel is an airline's single biggest cost"
-      }
-     ],
-     "effect": "tailwind"
-    },
-    {
-     "id": "asianpaints",
-     "name": "Asian Paints",
-     "market": "IN",
-     "ticker": "NSE:ASIANPAINT",
-     "unlisted": false,
-     "dir": 1,
-     "mixed": false,
-     "score": 0.75,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "Asian Paints",
-       "why": "Many paint raw materials are crude-oil derivatives"
-      }
-     ],
-     "effect": "tailwind"
-    },
-    {
-     "id": "reliance",
-     "name": "Reliance Industries",
-     "market": "IN",
-     "ticker": "NSE:RELIANCE",
-     "unlisted": false,
-     "dir": 0,
-     "mixed": false,
-     "score": 0.375,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "Reliance Industries",
-       "why": "A refining and petrochemicals giant: the effect depends on refining margins"
-      }
-     ],
-     "effect": "exposed"
-    },
-    {
-     "id": "tcs",
-     "name": "TCS",
-     "market": "IN",
-     "ticker": "NSE:TCS",
-     "unlisted": false,
-     "dir": -1,
-     "mixed": false,
-     "score": 0.319,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "Indian rupee strength",
-       "why": "India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee"
-      },
-      {
-       "from": "Indian rupee strength",
-       "to": "TCS",
-       "why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
-      }
-     ],
-     "effect": "headwind"
-    }
-   ],
-   "score": 2.194,
-   "cross_market": true,
-   "post": "🌊 The news: Trump says oil prices are falling, expects further declines\n\nThe hidden link nobody's talking about:\nCrude oil price → Indian rupee strength → TCS\n\n• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.\n• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.\n\nAlso in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼\n\n▲ possible tailwind ▼ possible headwind ◆ exposed\nResearch & education only. Not investment advice.\n#stockmarket #nifty #wallstreet #ripple",
-   "telegram": "⚡ RIPPLE ALERT · cross-market\n📰 Trump says oil prices are falling, expects further declines\nSource: Crypto Briefing\n\n▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price\n▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price\n▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price\n▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price\n▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price\n\nhttps://news.google.com/rss/articles/CBMijwFBVV95cUxQWTRqMkxIOGstOGQ5ZWl4Z2J2UEZCYmNXdkNiblZseXVIbmFCYVFwb1RLTVNBYlZDX19RTnBtSzUtRlg4dGM0NW1sdEo0bm5zVTJwY2tuTzdfVVp3NEVWUlhMclVZM241bV9xUWM0WEFUb182eWdra0lDRFBJNU9XZmpuLUUzdGNKb3VCRW1lbw?oc=5\n\nResearch & education only. Not investment advice.",
-   "base_score": 1.3,
-   "coverage": 24,
-   "sources": [
-    {
-     "title": "WTI drifts lower below $81.00 as Trump says no near plan to strike Iran",
-     "source": "FXStreet",
-     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVC1aeU5lS1dBd0x5R1BjS040R1A3Y3Bsei16TXhKXzhwcHBOcDdBQ3lWeEZjN0ZwNDlkdDBsR2JkZzdOZHRFZE5ha0lkNDU0VFJOMEJTR0tWRDFKdndFSGRuUlV3a1p1S1UxY1lCVy1lZkhtMWxDYXQzTzdDTnFkWk1CdVJ5Z19PclhUc3lUZTBNemtOUGN5bHFhV0VEbGppWk0wUTBzVlkzSV8xTlRpTC1B?oc=5"
-    },
-    {
-     "title": "Brent eases to $90 on Trump’s signals of no immediate Iran strikes even as tanker attacks persist",
-     "source": "CNBC TV18",
-     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOU0Q0TUdiQXgzd1NkUDlYME9KeHB2RU1KVGNTbXVKejVTT01TZ0FaaTlINGxHM1hQTnhRV2xPSVRfdi1LdE81ekVHNmdsTS0yb3NNd1ZGNUIzY2FXRXhYQmt2MlRTRzZsOFk5YUlzdUI1SzV1ZjVkZHFIdTY2UFdoakpUdXhhWHk3cV81Uk9EM2UtTVptb3JnMXdsRlBHYjVWRWYwNVpHOC1hMndhQ2NtYlZiRjNvTE1RTkhKTE5maG5GenVfWHUzODNvTmM5T2VJZUQ0LTlqQk9Vc0JPLTlCWlJJeFBnVlQwMHVXVGZYSDliNmdtLUlNWGdaZV9nanPSAf8BQVVfeXFMTlNENE1HYkF4M3dTZFA5WDBPSnhwdkVNSlRjU211Sno1U09NU2dBWmk5SDRsRzNYUE54UVdsT0lUX3YtS3RPNXpFRzZnbE0tMm9zTXdWRjVCM2NhV0V4WEJrdjJUU0c2bDhZOWFJc3VCNUs1dWY1ZGRxSHU2NlBXaGpKVHV4YVh5N3FfNVJPRDNlLU1abW9yZzF3bEZQR2I1VkVmMDVaRzgtYTJ3YUNjbWJWYkYzb0xNUU5ISkxOZmhuRnp1X1h1Mzgzb05jOU9lSWVENC05akJPVXNCTy05QlpSSXhQZ1ZUMDB1V1RmWEg5YjZnbS1JTVhnWmVfZ2pz?oc=5"
-    },
-    {
-     "title": "Oil prices slide after Trump rules out near-term strikes on Iran (USO:NYSEARCA)",
-     "source": "Seeking Alpha",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR2JzU3FzMXdILUZVRHRQUkRHbU5ZSXlCajkxWWdQVFZKeVNpbThNdTEzVWNzOEFMaW1uYzFWY0lUSkM4bFhoUFlydjc1b0syV2dKaEZ1Q2pud09vRXJJNDF2M1FiOFczY0syQ3NxZjlfQ0NLQzFfRHlrV0xGLXlmb2hQNHg3bm9lZjI1OEpqTVBmWWM4Xzl6TG03ZGtVVDVSZWxZXw?oc=5"
-    },
-    {
-     "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
-     "source": "economictimes.indiatimes.com",
-     "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action/articleshow/137000775.cms"
-    },
-    {
-     "title": "US stocks rise while crude oil falls 3.3% on inventory jump",
-     "source": "scanx.trade",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUjBOTXVDdXgxOWs2SEVLd0lSY1JkT2lsY1dOQ0xlWHZsZkxLb0RWVVZMdDUyekNVdlVPdHJVeGVTTnlBTXRzY1pQaDZENzBDYS1lbG1XTWRBalVyWm5QRFgydjhiY3pZMGRQUWxaMHNqNmw5OEZPUDFZYlhUaXlFYm5xSnVFQlE0cndIR3Fsc21MajlIQmp1Vjg1WVV5dzlRZXh0VmN0SVNTeDFOV1E?oc=5"
-    },
-    {
-     "title": "Stock markets decline in early trade on elevated crude oil prices, foreign fund outflows",
-     "source": "cfo.economictimes.indiatimes.com",
-     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTnZMV1dxbkdwVWZ1aUhxYU5zeDJLeDBnSjFIZE0zTElSQ2Q4emhheUl3ZF9aTm9DWmFVc2llOXNHLUdYemgwRlFOZ0JZaDk0YUR3VjRrVGhPNW50QUFHNGdpWF9zT0dfZ0ppclJpbERYcjZSelJZcjRBM3VIb1J3Vm9RUjFWV2ZGZWdULXhMVU54Tng3eE41MHZQd21DNkVQVkZ3NlFvRDFMb0VDSk1ycUlPV1gxNFNDenVpTG9HdmcwcnBjU2JoeWpyOGo3YVBIZHNES3h0aFFTam_SAeABQVVfeXFMT2JJRGYyMWxUOXhzQUF4MGFxTGozU3ZFQU85NGJ5UGNCNmpCeDZuaFRGQmN6OFZSUjVyQ3dYSzdNOXlVVl9aZDVIeUc3a1NqbVBZOXUydkVfSlJwbXhteWdrRnhGWTJVeVVoR2RBaTdVZkFoc01GVDFuQnhOendsR2lDRjZCMU1xT3prTHFfUlpNV3Z0Z3Q5VGF6STBlZlFpVnJ6Q0g5RWtVLUVVTEl0R29GeHBIb19OdVJuaUdQQkhLdmZqWnlJd3d4Y0NERHRCWGZKUUFaVk5kQ3E3dk5WNXM?oc=5"
-    },
-    {
-     "title": "Silver Gains on Short Covering Amid a Sharp Decline in Global Crude Oil Prices By Kedia Advisory",
-     "source": "Investing.com India",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaFNHS09aYTZjZ3R3TW9Na3hzRF9LWWxUZ0V5MU04RmRKQ2hXeWFwcld6bnVuQWhrVzlIVnYwbUppVHkxQkZOdFdtZVVvWXhPamRkd3ZETWNvNjI0UW5jUndTcEhHTWxUdk1uTjJiTy1BbUIwUWliR1dwVWVMV29WVk9tRGVydkp6Q3hJY1VZcFNGR0R1ejFJQU5jNk5pQTNwOGpRNmFRMmZsS25aY1Brc1V2cFV1a3RLUDRNU2RhRUZhLWQtd25jSU9remtBZw?oc=5"
-    },
-    {
-     "title": "Oil Prices Slide Over 3% As Trump Signals No Immediate Military Action Against Iran",
-     "source": "BW Businessworld",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnRQb3dJM2hnUmQzNWJGT3k5eGxPOWlsUV9iRHlSQUVjd1dkOWVGU1FfY1pkLWN0MGhncGhreThTSmZrSDd0VlEwMXdJUVRuRWxuWERPR29YTm91WUhiRjFnOWVwTlhDQVBQLVk0eWU2T2Rqc1hQNWRXMW9yaUQ3UFBtX3AxdUpoWnVnRE4ySExhOHJ5dTBSS2dzbFB1bmNwU0gyY3JMZ25VeG5tLUZydVVkSUZoT2hMcnp2UElwNVBHUTRp?oc=5"
-    },
-    {
-     "title": "Oil prices continue to fall as Trump rules out immediate military action against Iran",
-     "source": "The Times of India",
-     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZnVMZWUxSmhXZktIVEpJSFlKVHNEOENoSTY4WW1mU3BiQ1NWSDhXMVNrUS1HT2p3cS1VczVya1dsNFU0OWRzX2M5bmdqVVgzOExOcGVseTdPQnFFVWRiX3Znb1dnV1RnWTRVZzl0QzdyTk1zb2pZTGRPWHhXRG4xa3BTaFBHeFkzc0dKZk1STFBBSENBU21YOXJpbW1sb1ROS2l2c1d2WUw2WXJxVEhWTFI5RXdhR004c1dna3FnMld0WWlZYTI4S2FkWHdPMG9zZl9NZFNQb05hdE5sMlBYTFRmNmxPM0dKS21hU0N4QmNQTGFLNFMwVXpOcjExMTFtRGlnZ0RDNEhzeU3SAZACQVVfeXFMTW9KUjFDVm1FWGQ1bllHeWFvYkFtRE5nY2F6N3IxaXY1bnQyYzl2dlNkeGp3bmFmT1h3NG1DV0RSY1BQbW9kdVdpSVdrSGZycGtKY2QyMEtWSy1CeUNEb0V6ZmFpN2NvLU5WYUtCM2lpQmxjM01ERlo3QlMxeDM0T2YtTzEta1dDMmtDX1haSEVPcnAzdmFkcW10el91ZldJcHpCWEpwemw5cWZOUjlWSW13cmJRa3dSVDVHOGxBR2hKOGU5RUpFSnV1MkRrd0hkQUtyXzh4WEM2RlR5YkxhN3BkQkRYUlFwRFJzN2FNMXE5M2QxMXRqWTd5Tk1iTmFmbm5MazNRaVltZXpCWWNpTUc?oc=5"
-    },
-    {
-     "title": "Oil prices fall as Trump signals no imminent action against Iran",
-     "source": "Khaosod English",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb3ZxQUNvMDl1bjE1QWVqN3BnXzA0U2VNc0drVkY1dzBiT1dCQmNFZkdNRWhrUFEyVnFMc3J1bG95MmZUTXQxb2JneEw5QTZBeWhBTzdydkhXeWItZS1BTTd4eG5YamZrOG5vZkNhM1FuallIcGtCMTJZb2JkZWwtYThMbm9KN1I2Z0JJU0J3ODh4OFB6TmJhcDlIZFhHdnNkWDJOLVhSZW04OUFfYi1XeGVFeVNuRUhBY0syZW5TSVd1TXdI0gHKAUFVX3lxTE5rZ3NxV3VkVjZSU1MxNEphTUJqNWVSb2RDVGt1cVlDMjFLT1M1VzdCQUhuU3NSVDl4aVpFREt2TU9nZk51alowaU5rd1o2ekR4SWltYnhJX0ZPV0pSWXc4VkY3NXh0NUJCSkRaejFHaTI0eUliTEdVUEJuckJ6b3hsLXk5MzhnOUVzQXRyRFY1Q0lfOVBvMHFMV3ZfS3MzRXNZRlpMZXdxSTFpblR3OFRtcjNtUVNfVE0zMExyMERncTg1M3FKSVVjd0E?oc=5"
-    },
-    {
-     "title": "Azeri Light oil price falls to $97.32 per Barrel",
-     "source": "AzerNews",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zVERtc0RZT29PUS1QUkJBbkt6QWplWlUxYXN5d1lISzlsVzJwcnFwZGtEdlRTVFJzRVMwOGt3WEI1LXRORXgzTzZxTXB4ZGxqYUE4Qlk4OFBuOGM?oc=5"
-    },
-    {
-     "title": "Canadian Dollar strengthens as softer USD counters weak oil prices and Fed-BoC divergence",
-     "source": "FXStreet",
-     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOGFIelJkeEVzdzgya3JIcWItQzZSbzVFSVBDMjlTbGJLSFZFME5ycV9XSmpxX0tQV2hJMTJfcVFCczRkYXNNZnBwYnh3bTh1MmpBdVhqN1phX1BIUldlM3JtWWJtb1dtSWJBWGU3R0pQMTVDanlZOXJSSlNHZXJZajFoanNvUlpJSy1xcTU0UElFekpYZVdvb3BhTHNfbDZJeEYwaWJiUDJCU3JoWm1sYW1FWTQ3cjIwdlBqaTNPSVZUR2VxWW9IVk55WWc?oc=5"
-    }
-   ]
-  },
   {
    "id": "c7648779617e",
    "title": "Sensex, Nifty Extend Losses as Rising Oil Prices Weigh on Investor Sentiment",
@@ -419,12 +177,12 @@
      "effect": "tailwind"
     }
    ],
-   "score": 2.113,
+   "score": 2.022,
    "cross_market": true,
    "post": "🌊 The news: Sensex, Nifty Extend Losses as Rising Oil Prices Weigh on Investor Sentiment\n\nThe hidden link nobody's talking about:\nCrude oil price → Indian rupee strength → TCS\n\n• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.\n• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.\n\nAlso in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲\n\n▲ possible tailwind ▼ possible headwind ◆ exposed\nResearch & education only. Not investment advice.\n#stockmarket #nifty #wallstreet #ripple",
    "telegram": "⚡ RIPPLE ALERT · cross-market\n📰 Sensex, Nifty Extend Losses as Rising Oil Prices Weigh on Investor Sentiment\nSource: INDIA New England News\n\n▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price\n▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price\n▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price\n▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price\n▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price\n\nhttps://news.google.com/rss/articles/CBMipwFBVV95cUxPempVNG9Ob2ZmTExyZG1oMW5rRUtzX1JUUmV3Mmk4WndIaW9WOWFxVHNxcHhIMGZNR3VrSjdWdmNzVF9hNjl4UFJjYXExTjJqQllxYU12M0hLU2JDSUxsSHVXcDVmdUFqdEFRRXZPc3N3VUtyM0tFWDJNWndQdGVkYzJhTnU2RWktdW9NUFVJYmdHa3VYRDlla1Ntd1hUZzkyV0txUks0cw?oc=5\n\nResearch & education only. Not investment advice.",
    "base_score": 1.3,
-   "coverage": 18,
+   "coverage": 13,
    "sources": [
     {
      "title": "Brent Crude Oil Searches for a Higher Low – Analysis –24-12-2026",
@@ -485,6 +243,248 @@
      "title": "Sensex, Nifty Extend Losses as Rising Oil Prices Weigh on Investor Sentiment",
      "source": "INDIA New England News",
      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPempVNG9Ob2ZmTExyZG1oMW5rRUtzX1JUUmV3Mmk4WndIaW9WOWFxVHNxcHhIMGZNR3VrSjdWdmNzVF9hNjl4UFJjYXExTjJqQllxYU12M0hLU2JDSUxsSHVXcDVmdUFqdEFRRXZPc3N3VUtyM0tFWDJNWndQdGVkYzJhTnU2RWktdW9NUFVJYmdHa3VYRDlla1Ntd1hUZzkyV0txUks0cw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "023cf49f960e",
+   "title": "Trump says oil prices are falling, expects further declines",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWTRqMkxIOGstOGQ5ZWl4Z2J2UEZCYmNXdkNiblZseXVIbmFCYVFwb1RLTVNBYlZDX19RTnBtSzUtRlg4dGM0NW1sdEo0bm5zVTJwY2tuTzdfVVp3NEVWUlhMclVZM241bV9xUWM0WEFUb182eWdra0lDRFBJNU9XZmpuLUUzdGNKb3VCRW1lbw?oc=5",
+   "source": "Crypto Briefing",
+   "published": "2026-12-24T23:48:47+00:00",
+   "sample": false,
+   "seeds": [
+    {
+     "id": "crude",
+     "name": "Crude oil price",
+     "dir": "falling"
+    }
+   ],
+   "impacts": [
+    {
+     "id": "ioc",
+     "name": "Indian Oil",
+     "market": "IN",
+     "ticker": "NSE:IOC",
+     "unlisted": false,
+     "dir": 1,
+     "mixed": false,
+     "score": 1.0,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Crude oil price",
+       "to": "Indian Oil",
+       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+      }
+     ],
+     "effect": "tailwind"
+    },
+    {
+     "id": "bpcl",
+     "name": "BPCL",
+     "market": "IN",
+     "ticker": "NSE:BPCL",
+     "unlisted": false,
+     "dir": 1,
+     "mixed": false,
+     "score": 1.0,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Crude oil price",
+       "to": "BPCL",
+       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+      }
+     ],
+     "effect": "tailwind"
+    },
+    {
+     "id": "hpcl",
+     "name": "HPCL",
+     "market": "IN",
+     "ticker": "NSE:HINDPETRO",
+     "unlisted": false,
+     "dir": 1,
+     "mixed": false,
+     "score": 1.0,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Crude oil price",
+       "to": "HPCL",
+       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+      }
+     ],
+     "effect": "tailwind"
+    },
+    {
+     "id": "ongc",
+     "name": "ONGC",
+     "market": "IN",
+     "ticker": "NSE:ONGC",
+     "unlisted": false,
+     "dir": -1,
+     "mixed": false,
+     "score": 0.875,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Crude oil price",
+       "to": "ONGC",
+       "why": "As an oil producer, ONGC earns more when crude is higher"
+      }
+     ],
+     "effect": "headwind"
+    },
+    {
+     "id": "indigo",
+     "name": "IndiGo (InterGlobe Aviation)",
+     "market": "IN",
+     "ticker": "NSE:INDIGO",
+     "unlisted": false,
+     "dir": 1,
+     "mixed": false,
+     "score": 0.875,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Crude oil price",
+       "to": "IndiGo (InterGlobe Aviation)",
+       "why": "Jet fuel is an airline's single biggest cost"
+      }
+     ],
+     "effect": "tailwind"
+    },
+    {
+     "id": "asianpaints",
+     "name": "Asian Paints",
+     "market": "IN",
+     "ticker": "NSE:ASIANPAINT",
+     "unlisted": false,
+     "dir": 1,
+     "mixed": false,
+     "score": 0.75,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Crude oil price",
+       "to": "Asian Paints",
+       "why": "Many paint raw materials are crude-oil derivatives"
+      }
+     ],
+     "effect": "tailwind"
+    },
+    {
+     "id": "reliance",
+     "name": "Reliance Industries",
+     "market": "IN",
+     "ticker": "NSE:RELIANCE",
+     "unlisted": false,
+     "dir": 0,
+     "mixed": false,
+     "score": 0.375,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Crude oil price",
+       "to": "Reliance Industries",
+       "why": "A refining and petrochemicals giant: the effect depends on refining margins"
+      }
+     ],
+     "effect": "exposed"
+    },
+    {
+     "id": "tcs",
+     "name": "TCS",
+     "market": "IN",
+     "ticker": "NSE:TCS",
+     "unlisted": false,
+     "dir": -1,
+     "mixed": false,
+     "score": 0.319,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Crude oil price",
+       "to": "Indian rupee strength",
+       "why": "India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee"
+      },
+      {
+       "from": "Indian rupee strength",
+       "to": "TCS",
+       "why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+      }
+     ],
+     "effect": "headwind"
+    }
+   ],
+   "score": 2.022,
+   "cross_market": true,
+   "post": "🌊 The news: Trump says oil prices are falling, expects further declines\n\nThe hidden link nobody's talking about:\nCrude oil price → Indian rupee strength → TCS\n\n• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.\n• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.\n\nAlso in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼\n\n▲ possible tailwind ▼ possible headwind ◆ exposed\nResearch & education only. Not investment advice.\n#stockmarket #nifty #wallstreet #ripple",
+   "telegram": "⚡ RIPPLE ALERT · cross-market\n📰 Trump says oil prices are falling, expects further declines\nSource: Crypto Briefing\n\n▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price\n▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price\n▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price\n▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price\n▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price\n\nhttps://news.google.com/rss/articles/CBMijwFBVV95cUxQWTRqMkxIOGstOGQ5ZWl4Z2J2UEZCYmNXdkNiblZseXVIbmFCYVFwb1RLTVNBYlZDX19RTnBtSzUtRlg4dGM0NW1sdEo0bm5zVTJwY2tuTzdfVVp3NEVWUlhMclVZM241bV9xUWM0WEFUb182eWdra0lDRFBJNU9XZmpuLUUzdGNKb3VCRW1lbw?oc=5\n\nResearch & education only. Not investment advice.",
+   "base_score": 1.3,
+   "coverage": 13,
+   "sources": [
+    {
+     "title": "WTI drifts lower below $81.00 as Trump says no near plan to strike Iran",
+     "source": "FXStreet",
+     "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVC1aeU5lS1dBd0x5R1BjS040R1A3Y3Bsei16TXhKXzhwcHBOcDdBQ3lWeEZjN0ZwNDlkdDBsR2JkZzdOZHRFZE5ha0lkNDU0VFJOMEJTR0tWRDFKdndFSGRuUlV3a1p1S1UxY1lCVy1lZkhtMWxDYXQzTzdDTnFkWk1CdVJ5Z19PclhUc3lUZTBNemtOUGN5bHFhV0VEbGppWk0wUTBzVlkzSV8xTlRpTC1B?oc=5"
+    },
+    {
+     "title": "Brent eases to $90 on Trump’s signals of no immediate Iran strikes even as tanker attacks persist",
+     "source": "CNBC TV18",
+     "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOU0Q0TUdiQXgzd1NkUDlYME9KeHB2RU1KVGNTbXVKejVTT01TZ0FaaTlINGxHM1hQTnhRV2xPSVRfdi1LdE81ekVHNmdsTS0yb3NNd1ZGNUIzY2FXRXhYQmt2MlRTRzZsOFk5YUlzdUI1SzV1ZjVkZHFIdTY2UFdoakpUdXhhWHk3cV81Uk9EM2UtTVptb3JnMXdsRlBHYjVWRWYwNVpHOC1hMndhQ2NtYlZiRjNvTE1RTkhKTE5maG5GenVfWHUzODNvTmM5T2VJZUQ0LTlqQk9Vc0JPLTlCWlJJeFBnVlQwMHVXVGZYSDliNmdtLUlNWGdaZV9nanPSAf8BQVVfeXFMTlNENE1HYkF4M3dTZFA5WDBPSnhwdkVNSlRjU211Sno1U09NU2dBWmk5SDRsRzNYUE54UVdsT0lUX3YtS3RPNXpFRzZnbE0tMm9zTXdWRjVCM2NhV0V4WEJrdjJUU0c2bDhZOWFJc3VCNUs1dWY1ZGRxSHU2NlBXaGpKVHV4YVh5N3FfNVJPRDNlLU1abW9yZzF3bEZQR2I1VkVmMDVaRzgtYTJ3YUNjbWJWYkYzb0xNUU5ISkxOZmhuRnp1X1h1Mzgzb05jOU9lSWVENC05akJPVXNCTy05QlpSSXhQZ1ZUMDB1V1RmWEg5YjZnbS1JTVhnWmVfZ2pz?oc=5"
+    },
+    {
+     "title": "Oil prices slide after Trump rules out near-term strikes on Iran (USO:NYSEARCA)",
+     "source": "Seeking Alpha",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPR2JzU3FzMXdILUZVRHRQUkRHbU5ZSXlCajkxWWdQVFZKeVNpbThNdTEzVWNzOEFMaW1uYzFWY0lUSkM4bFhoUFlydjc1b0syV2dKaEZ1Q2pud09vRXJJNDF2M1FiOFczY0syQ3NxZjlfQ0NLQzFfRHlrV0xGLXlmb2hQNHg3bm9lZjI1OEpqTVBmWWM4Xzl6TG03ZGtVVDVSZWxZXw?oc=5"
+    },
+    {
+     "title": "Oil prices drop as supply fears recede after Trump rules out immediate Iran action",
+     "source": "economictimes.indiatimes.com",
+     "url": "https://economictimes.indiatimes.com/markets/commodities/news/oil-prices-drop-as-supply-fears-recede-after-trump-rules-out-immediate-iran-action/articleshow/137000775.cms"
+    },
+    {
+     "title": "US stocks rise while crude oil falls 3.3% on inventory jump",
+     "source": "scanx.trade",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUjBOTXVDdXgxOWs2SEVLd0lSY1JkT2lsY1dOQ0xlWHZsZkxLb0RWVVZMdDUyekNVdlVPdHJVeGVTTnlBTXRzY1pQaDZENzBDYS1lbG1XTWRBalVyWm5QRFgydjhiY3pZMGRQUWxaMHNqNmw5OEZPUDFZYlhUaXlFYm5xSnVFQlE0cndIR3Fsc21MajlIQmp1Vjg1WVV5dzlRZXh0VmN0SVNTeDFOV1E?oc=5"
+    },
+    {
+     "title": "Stock markets decline in early trade on elevated crude oil prices, foreign fund outflows",
+     "source": "cfo.economictimes.indiatimes.com",
+     "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQTnZMV1dxbkdwVWZ1aUhxYU5zeDJLeDBnSjFIZE0zTElSQ2Q4emhheUl3ZF9aTm9DWmFVc2llOXNHLUdYemgwRlFOZ0JZaDk0YUR3VjRrVGhPNW50QUFHNGdpWF9zT0dfZ0ppclJpbERYcjZSelJZcjRBM3VIb1J3Vm9RUjFWV2ZGZWdULXhMVU54Tng3eE41MHZQd21DNkVQVkZ3NlFvRDFMb0VDSk1ycUlPV1gxNFNDenVpTG9HdmcwcnBjU2JoeWpyOGo3YVBIZHNES3h0aFFTam_SAeABQVVfeXFMT2JJRGYyMWxUOXhzQUF4MGFxTGozU3ZFQU85NGJ5UGNCNmpCeDZuaFRGQmN6OFZSUjVyQ3dYSzdNOXlVVl9aZDVIeUc3a1NqbVBZOXUydkVfSlJwbXhteWdrRnhGWTJVeVVoR2RBaTdVZkFoc01GVDFuQnhOendsR2lDRjZCMU1xT3prTHFfUlpNV3Z0Z3Q5VGF6STBlZlFpVnJ6Q0g5RWtVLUVVTEl0R29GeHBIb19OdVJuaUdQQkhLdmZqWnlJd3d4Y0NERHRCWGZKUUFaVk5kQ3E3dk5WNXM?oc=5"
+    },
+    {
+     "title": "Silver Gains on Short Covering Amid a Sharp Decline in Global Crude Oil Prices By Kedia Advisory",
+     "source": "Investing.com India",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaFNHS09aYTZjZ3R3TW9Na3hzRF9LWWxUZ0V5MU04RmRKQ2hXeWFwcld6bnVuQWhrVzlIVnYwbUppVHkxQkZOdFdtZVVvWXhPamRkd3ZETWNvNjI0UW5jUndTcEhHTWxUdk1uTjJiTy1BbUIwUWliR1dwVWVMV29WVk9tRGVydkp6Q3hJY1VZcFNGR0R1ejFJQU5jNk5pQTNwOGpRNmFRMmZsS25aY1Brc1V2cFV1a3RLUDRNU2RhRUZhLWQtd25jSU9remtBZw?oc=5"
+    },
+    {
+     "title": "Oil Prices Slide Over 3% As Trump Signals No Immediate Military Action Against Iran",
+     "source": "BW Businessworld",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWnRQb3dJM2hnUmQzNWJGT3k5eGxPOWlsUV9iRHlSQUVjd1dkOWVGU1FfY1pkLWN0MGhncGhreThTSmZrSDd0VlEwMXdJUVRuRWxuWERPR29YTm91WUhiRjFnOWVwTlhDQVBQLVk0eWU2T2Rqc1hQNWRXMW9yaUQ3UFBtX3AxdUpoWnVnRE4ySExhOHJ5dTBSS2dzbFB1bmNwU0gyY3JMZ25VeG5tLUZydVVkSUZoT2hMcnp2UElwNVBHUTRp?oc=5"
+    },
+    {
+     "title": "Oil prices continue to fall as Trump rules out immediate military action against Iran",
+     "source": "The Times of India",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQZnVMZWUxSmhXZktIVEpJSFlKVHNEOENoSTY4WW1mU3BiQ1NWSDhXMVNrUS1HT2p3cS1VczVya1dsNFU0OWRzX2M5bmdqVVgzOExOcGVseTdPQnFFVWRiX3Znb1dnV1RnWTRVZzl0QzdyTk1zb2pZTGRPWHhXRG4xa3BTaFBHeFkzc0dKZk1STFBBSENBU21YOXJpbW1sb1ROS2l2c1d2WUw2WXJxVEhWTFI5RXdhR004c1dna3FnMld0WWlZYTI4S2FkWHdPMG9zZl9NZFNQb05hdE5sMlBYTFRmNmxPM0dKS21hU0N4QmNQTGFLNFMwVXpOcjExMTFtRGlnZ0RDNEhzeU3SAZACQVVfeXFMTW9KUjFDVm1FWGQ1bllHeWFvYkFtRE5nY2F6N3IxaXY1bnQyYzl2dlNkeGp3bmFmT1h3NG1DV0RSY1BQbW9kdVdpSVdrSGZycGtKY2QyMEtWSy1CeUNEb0V6ZmFpN2NvLU5WYUtCM2lpQmxjM01ERlo3QlMxeDM0T2YtTzEta1dDMmtDX1haSEVPcnAzdmFkcW10el91ZldJcHpCWEpwemw5cWZOUjlWSW13cmJRa3dSVDVHOGxBR2hKOGU5RUpFSnV1MkRrd0hkQUtyXzh4WEM2RlR5YkxhN3BkQkRYUlFwRFJzN2FNMXE5M2QxMXRqWTd5Tk1iTmFmbm5MazNRaVltZXpCWWNpTUc?oc=5"
+    },
+    {
+     "title": "Oil prices fall as Trump signals no imminent action against Iran",
+     "source": "Khaosod English",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNb3ZxQUNvMDl1bjE1QWVqN3BnXzA0U2VNc0drVkY1dzBiT1dCQmNFZkdNRWhrUFEyVnFMc3J1bG95MmZUTXQxb2JneEw5QTZBeWhBTzdydkhXeWItZS1BTTd4eG5YamZrOG5vZkNhM1FuallIcGtCMTJZb2JkZWwtYThMbm9KN1I2Z0JJU0J3ODh4OFB6TmJhcDlIZFhHdnNkWDJOLVhSZW04OUFfYi1XeGVFeVNuRUhBY0syZW5TSVd1TXdI0gHKAUFVX3lxTE5rZ3NxV3VkVjZSU1MxNEphTUJqNWVSb2RDVGt1cVlDMjFLT1M1VzdCQUhuU3NSVDl4aVpFREt2TU9nZk51alowaU5rd1o2ekR4SWltYnhJX0ZPV0pSWXc4VkY3NXh0NUJCSkRaejFHaTI0eUliTEdVUEJuckJ6b3hsLXk5MzhnOUVzQXRyRFY1Q0lfOVBvMHFMV3ZfS3MzRXNZRlpMZXdxSTFpblR3OFRtcjNtUVNfVE0zMExyMERncTg1M3FKSVVjd0E?oc=5"
+    },
+    {
+     "title": "Azeri Light oil price falls to $97.32 per Barrel",
+     "source": "AzerNews",
+     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8zVERtc0RZT29PUS1QUkJBbkt6QWplWlUxYXN5d1lISzlsVzJwcnFwZGtEdlRTVFJzRVMwOGt3WEI1LXRORXgzTzZxTXB4ZGxqYUE4Qlk4OFBuOGM?oc=5"
+    },
+    {
+     "title": "Canadian Dollar strengthens as softer USD counters weak oil prices and Fed-BoC divergence",
+     "source": "FXStreet",
+     "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNOGFIelJkeEVzdzgya3JIcWItQzZSbzVFSVBDMjlTbGJLSFZFME5ycV9XSmpxX0tQV2hJMTJfcVFCczRkYXNNZnBwYnh3bTh1MmpBdVhqN1phX1BIUldlM3JtWWJtb1dtSWJBWGU3R0pQMTVDanlZOXJSSlNHZXJZajFoanNvUlpJSy1xcTU0UElFekpYZVdvb3BhTHNfbDZJeEYwaWJiUDJCU3JoWm1sYW1FWTQ3cjIwdlBqaTNPSVZUR2VxWW9IVk55WWc?oc=5"
     }
    ]
   },
@@ -1215,470 +1215,6 @@
    ]
   },
   {
-   "id": "450aab80e355",
-   "title": "Brent crude seen easing to US$80-US$90 a barrel in 2027",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd3luMFhEdzE0T3dXWEVQSGFYQ25NMHRRWmhhSE16MmVHOVNXMWFtYk92N1V1Ymc2WGZsOGh5cDZqeGRYNXFvQ2dPRENabkxrQ0xKTVJOaTZyUDVqSGpacVNTOXBTVHUwdjNFTGxBT3BlMWxfb2ZiaDBBLVE5V2RmOUt3V2lwZUFBalJYNV9CLTFRTk02SmlpbEFZVW5ZaGRadzVN0gGoAUFVX3lxTE1fcDAxV1l5MEE3RDg5R3lOZ3RGN0RidXhvRlFpbi1KWlBzM3RZRTZ2akNvSGJMZGhNajRpU09nYlp6UHQ4RWRoZW1WMnhxZWo4dTkxSFFPNU1oNndjVFV6RDdZWnZMUGhvZ1hfT3ZtdVpIVDZhaFN2M1BOTHBkb0xqZ21nQmxFMnJ5OVBZblZXcklGby16WEY4ZWhDSjV2blBnTDYtV2hlMw?oc=5",
-   "source": "NST Online",
-   "published": "2026-12-22T10:06:05+00:00",
-   "sample": false,
-   "seeds": [
-    {
-     "id": "crude",
-     "name": "Crude oil price",
-     "dir": "falling"
-    }
-   ],
-   "impacts": [
-    {
-     "id": "ioc",
-     "name": "Indian Oil",
-     "market": "IN",
-     "ticker": "NSE:IOC",
-     "unlisted": false,
-     "dir": 1,
-     "mixed": false,
-     "score": 1.0,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "Indian Oil",
-       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
-      }
-     ],
-     "effect": "tailwind"
-    },
-    {
-     "id": "bpcl",
-     "name": "BPCL",
-     "market": "IN",
-     "ticker": "NSE:BPCL",
-     "unlisted": false,
-     "dir": 1,
-     "mixed": false,
-     "score": 1.0,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "BPCL",
-       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
-      }
-     ],
-     "effect": "tailwind"
-    },
-    {
-     "id": "hpcl",
-     "name": "HPCL",
-     "market": "IN",
-     "ticker": "NSE:HINDPETRO",
-     "unlisted": false,
-     "dir": 1,
-     "mixed": false,
-     "score": 1.0,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "HPCL",
-       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
-      }
-     ],
-     "effect": "tailwind"
-    },
-    {
-     "id": "ongc",
-     "name": "ONGC",
-     "market": "IN",
-     "ticker": "NSE:ONGC",
-     "unlisted": false,
-     "dir": -1,
-     "mixed": false,
-     "score": 0.875,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "ONGC",
-       "why": "As an oil producer, ONGC earns more when crude is higher"
-      }
-     ],
-     "effect": "headwind"
-    },
-    {
-     "id": "indigo",
-     "name": "IndiGo (InterGlobe Aviation)",
-     "market": "IN",
-     "ticker": "NSE:INDIGO",
-     "unlisted": false,
-     "dir": 1,
-     "mixed": false,
-     "score": 0.875,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "IndiGo (InterGlobe Aviation)",
-       "why": "Jet fuel is an airline's single biggest cost"
-      }
-     ],
-     "effect": "tailwind"
-    },
-    {
-     "id": "asianpaints",
-     "name": "Asian Paints",
-     "market": "IN",
-     "ticker": "NSE:ASIANPAINT",
-     "unlisted": false,
-     "dir": 1,
-     "mixed": false,
-     "score": 0.75,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "Asian Paints",
-       "why": "Many paint raw materials are crude-oil derivatives"
-      }
-     ],
-     "effect": "tailwind"
-    },
-    {
-     "id": "reliance",
-     "name": "Reliance Industries",
-     "market": "IN",
-     "ticker": "NSE:RELIANCE",
-     "unlisted": false,
-     "dir": 0,
-     "mixed": false,
-     "score": 0.375,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "Reliance Industries",
-       "why": "A refining and petrochemicals giant: the effect depends on refining margins"
-      }
-     ],
-     "effect": "exposed"
-    },
-    {
-     "id": "tcs",
-     "name": "TCS",
-     "market": "IN",
-     "ticker": "NSE:TCS",
-     "unlisted": false,
-     "dir": -1,
-     "mixed": false,
-     "score": 0.319,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "Indian rupee strength",
-       "why": "India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee"
-      },
-      {
-       "from": "Indian rupee strength",
-       "to": "TCS",
-       "why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
-      }
-     ],
-     "effect": "headwind"
-    }
-   ],
-   "score": 1.885,
-   "cross_market": true,
-   "post": "🌊 The news: Brent crude seen easing to US$80-US$90 a barrel in 2027\n\nThe hidden link nobody's talking about:\nCrude oil price → Indian rupee strength → TCS\n\n• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.\n• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.\n\nAlso in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼\n\n▲ possible tailwind ▼ possible headwind ◆ exposed\nResearch & education only. Not investment advice.\n#stockmarket #nifty #wallstreet #ripple",
-   "telegram": "⚡ RIPPLE ALERT · cross-market\n📰 Brent crude seen easing to US$80-US$90 a barrel in 2027\nSource: NST Online\n\n▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price\n▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price\n▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price\n▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price\n▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price\n\nhttps://news.google.com/rss/articles/CBMiowFBVV95cUxQd3luMFhEdzE0T3dXWEVQSGFYQ25NMHRRWmhhSE16MmVHOVNXMWFtYk92N1V1Ymc2WGZsOGh5cDZqeGRYNXFvQ2dPRENabkxrQ0xKTVJOaTZyUDVqSGpacVNTOXBTVHUwdjNFTGxBT3BlMWxfb2ZiaDBBLVE5V2RmOUt3V2lwZUFBalJYNV9CLTFRTk02SmlpbEFZVW5ZaGRadzVN0gGoAUFVX3lxTE1fcDAxV1l5MEE3RDg5R3lOZ3RGN0RidXhvRlFpbi1KWlBzM3RZRTZ2akNvSGJMZGhNajRpU09nYlp6UHQ4RWRoZW1WMnhxZWo4dTkxSFFPNU1oNndjVFV6RDdZWnZMUGhvZ1hfT3ZtdVpIVDZhaFN2M1BOTHBkb0xqZ21nQmxFMnJ5OVBZblZXcklGby16WEY4ZWhDSjV2blBnTDYtV2hlMw?oc=5\n\nResearch & education only. Not investment advice.",
-   "base_score": 1.3,
-   "coverage": 8,
-   "sources": [
-    {
-     "title": "GIFT Nifty gains , signals mildly positive start for Sensex , Nifty ; Asian markets fall , Brent above $90",
-     "source": "moneycontrol.com",
-     "url": "https://www.moneycontrol.com/news/business/markets/gift-nifty-gains-signals-mildly-positive-start-for-sensex-nifty-asian-markets-fall-brent-above-90-14108832.html"
-    },
-    {
-     "title": "Indian Stocks Edge Higher as Oil Prices Ease",
-     "source": "Investing.com India",
-     "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdFJURlg3TlhwMllFVkxDZHhMcXRlNWlxQldHNnlaTzE3eWJIVDJKOW0wZkw1c3BQLUZpRUNqazZZRFNibjM0RlVadmoyY3JHMzBsUGpqc0VDc3U1Y3FMQkZkNTFqLXJlRFNMcDFiTHlLalpCdTAxODV4blRJelNrRmRFTG1vQ1V5eVVncTBfYUhudFhQYVpLMHlVcGdlMlFKUlE?oc=5"
-    },
-    {
-     "title": "UBS Expects Energy Sector Slowdown in 2027 as Investors Anticipate Lower Oil Prices",
-     "source": "Yahoo Finance UK",
-     "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQ19XQTdmajlNRXBYMVdERklJdWExRkNONjQxazUxT2dfanNlRVl1a2ZhQ0NSdmVTYko2MmhWaENLVUMxa2hLNjhGZVNSTEloMFRFeExzSkFfRWhyLWtGamFsUGc4TXhvTGVuUExqNEVGb3FEUDRNUlRMelBCNElpbXF4TlV2Q0xjYm9v?oc=5"
-    },
-    {
-     "title": "WTI falls below $81.50 as traders weigh rising Saudi exports, Middle East shipping attacks",
-     "source": "FXStreet",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNklUY2hSRjBzQ21YRG53UlcyZlFtcXJYZ2VTU1pqU3BsZ3lqNXJ5WTlFTHhlbDdGaDdMTFpqX3JRemQyNl9ub3VxcUF0SmJaOE9QanNkOE81Ujc2cFRfTkt5NXBEckNZaUszUzVRMXhpYUZwSkhTaVlDQmU5TUwtVXIyUjQtUk02YjI1X3RMTDRrRjF5cEZoWUd3UThvYWpqdmNjWmZ4NzVjejdlWmR2dVh1bmVVSWp5MkFIN0g4Nk13dTViTjdQd1dB?oc=5"
-    },
-    {
-     "title": "Oil Prices Ease Despite Fresh Shipping Attacks In Middle East",
-     "source": "BusinessToday Malaysia",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSmExM203eEp4VHkzTnRrdm02WjF5QWUxdTItS3hiUk50QmU1NTBtUHZucmNEOGY2c2otWDNCdDhpd285cm5aNFFtbE9yTUh1XzBBVlJCNjlQT0JiTFJGUjdGSW04ejJLQnJnTkNCbl9Kd0xhdF9pME9Fa1lUNENGMkFpdXhuZVhtMmhlREIwLVpBNmJYb3BoZXJ4S212YlVlMUZHNUx2TVUzQQ?oc=5"
-    },
-    {
-     "title": "RBC Challenges 2027 Oil Glut Forecasts and Warns of $120 Crude",
-     "source": "Crude Oil Prices Today | OilPrice.com",
-     "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ1ZXdFdPaE8tOWVrUXFKQndSRGRyVmlRVHZpVEpHaVpORkEzazVQdTdjblRhUjJtdUY0VXdRc2Nhd0pOUlQtbDBSRlJMWVdTMmktVUNieFRvMmliWV9Pc1Y4OS1TMkRqek40MUlacHR5V0k1cUhIR3JKbS0yc1Z5eVdWNWxuVGgyNWVvSjlROGUzWC1sT25RQW5aMVktS3IzN2xPcHN6RGdkeHhBdDJZYVFIZDZIdzhv0gG-AUFVX3lxTE1XMzJEckxQME1Balc0RGs1VlNqajRvN0FYSi1pOVRiNjZTcjhUQUFTN1NNR2VGc1l0VjF1QzdOMWdqU1N3SXUwd0NuZWlxTzVJR25GdmRHYmhDMGs4V2lBbk44SkVlMW5SZjdncGF6NGxMSUxyUWRhWWhLeFQ4U0d5SllBeXExQUtEY3BHc0t4Q3JvWVNNQ3lEM1YtY0JVYzBxV0I1aVBHangtdnRUb1Y5RW9MZ2Z5V3pqOVJjZkE?oc=5"
-    },
-    {
-     "title": "Azerbaijan's Azeri Light Oil Price Falls to $96.98 per Barrel",
-     "source": "Caspian Post",
-     "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSG1jaXo4VGxmd3RVNjJocnlSWGNDZk9RNllvX1BsSzhfWndULUcxeHRzaC1SX09pTjRRbjNMYXFUYWNBM200QTF0WGdhSUpuUmpCNGdpWWNGcGpFYUZ5OEhjeWRBS0NxVnlsemdON1ZRQzE3OTQ3UlZoelRXUHhnLXhBaXJjdEdIVXdLLTNxUDZmNjU0bm9QME9ZRQ?oc=5"
-    },
-    {
-     "title": "Brent crude seen easing to US$80-US$90 a barrel in 2027",
-     "source": "NST Online",
-     "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd3luMFhEdzE0T3dXWEVQSGFYQ25NMHRRWmhhSE16MmVHOVNXMWFtYk92N1V1Ymc2WGZsOGh5cDZqeGRYNXFvQ2dPRENabkxrQ0xKTVJOaTZyUDVqSGpacVNTOXBTVHUwdjNFTGxBT3BlMWxfb2ZiaDBBLVE5V2RmOUt3V2lwZUFBalJYNV9CLTFRTk02SmlpbEFZVW5ZaGRadzVN0gGoAUFVX3lxTE1fcDAxV1l5MEE3RDg5R3lOZ3RGN0RidXhvRlFpbi1KWlBzM3RZRTZ2akNvSGJMZGhNajRpU09nYlp6UHQ4RWRoZW1WMnhxZWo4dTkxSFFPNU1oNndjVFV6RDdZWnZMUGhvZ1hfT3ZtdVpIVDZhaFN2M1BOTHBkb0xqZ21nQmxFMnJ5OVBZblZXcklGby16WEY4ZWhDSjV2blBnTDYtV2hlMw?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "7ba99cb447f7",
-   "title": "The order marked the third time President Marcos suspended the excise taxes on LPG and kerosene to provide relief to sectors affected by high global crude oil prices. https://tinyurl.com/3vnyt9n4",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMXNYcUdDMGpNWXBfajRLd2NRNnFpaUo1MGxvUWZHalVWaFdHWmlIZ3JYREFtblFlaDNtSEtDbm1QZS1Ua3dVN01NWlhpUXVxNFpuM204WDlLd2NPTm55YllxVW5KU2tUTWZ2anNZMzhFNmNlYlJQTnpYZ2psWWx0eWh6MmNTYXdRLVFMSFUwVG1meEZPV2NWTGg3MDFPZHZnTFJCWDhSLVZ4UU5WWmxzcGg3VEJhOXE2N1R4WnpEWUFFUXpncWxlRXRNeUNxZTZORXNtUHFlTEtjam80dHc?oc=5",
-   "source": "Facebook",
-   "published": "2026-12-24T23:40:27+00:00",
-   "sample": false,
-   "seeds": [
-    {
-     "id": "crude",
-     "name": "Crude oil price",
-     "dir": "in the news"
-    }
-   ],
-   "impacts": [
-    {
-     "id": "ioc",
-     "name": "Indian Oil",
-     "market": "IN",
-     "ticker": "NSE:IOC",
-     "unlisted": false,
-     "dir": 0,
-     "mixed": false,
-     "score": 0.75,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "Indian Oil",
-       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
-      }
-     ],
-     "effect": "exposed"
-    },
-    {
-     "id": "bpcl",
-     "name": "BPCL",
-     "market": "IN",
-     "ticker": "NSE:BPCL",
-     "unlisted": false,
-     "dir": 0,
-     "mixed": false,
-     "score": 0.75,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "BPCL",
-       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
-      }
-     ],
-     "effect": "exposed"
-    },
-    {
-     "id": "hpcl",
-     "name": "HPCL",
-     "market": "IN",
-     "ticker": "NSE:HINDPETRO",
-     "unlisted": false,
-     "dir": 0,
-     "mixed": false,
-     "score": 0.75,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "HPCL",
-       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
-      }
-     ],
-     "effect": "exposed"
-    },
-    {
-     "id": "ongc",
-     "name": "ONGC",
-     "market": "IN",
-     "ticker": "NSE:ONGC",
-     "unlisted": false,
-     "dir": 0,
-     "mixed": false,
-     "score": 0.656,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "ONGC",
-       "why": "As an oil producer, ONGC earns more when crude is higher"
-      }
-     ],
-     "effect": "exposed"
-    },
-    {
-     "id": "indigo",
-     "name": "IndiGo (InterGlobe Aviation)",
-     "market": "IN",
-     "ticker": "NSE:INDIGO",
-     "unlisted": false,
-     "dir": 0,
-     "mixed": false,
-     "score": 0.656,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "IndiGo (InterGlobe Aviation)",
-       "why": "Jet fuel is an airline's single biggest cost"
-      }
-     ],
-     "effect": "exposed"
-    },
-    {
-     "id": "asianpaints",
-     "name": "Asian Paints",
-     "market": "IN",
-     "ticker": "NSE:ASIANPAINT",
-     "unlisted": false,
-     "dir": 0,
-     "mixed": false,
-     "score": 0.562,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "Asian Paints",
-       "why": "Many paint raw materials are crude-oil derivatives"
-      }
-     ],
-     "effect": "exposed"
-    },
-    {
-     "id": "reliance",
-     "name": "Reliance Industries",
-     "market": "IN",
-     "ticker": "NSE:RELIANCE",
-     "unlisted": false,
-     "dir": 0,
-     "mixed": false,
-     "score": 0.375,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "Reliance Industries",
-       "why": "A refining and petrochemicals giant: the effect depends on refining margins"
-      }
-     ],
-     "effect": "exposed"
-    },
-    {
-     "id": "tcs",
-     "name": "TCS",
-     "market": "IN",
-     "ticker": "NSE:TCS",
-     "unlisted": false,
-     "dir": 0,
-     "mixed": false,
-     "score": 0.239,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "Indian rupee strength",
-       "why": "India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee"
-      },
-      {
-       "from": "Indian rupee strength",
-       "to": "TCS",
-       "why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
-      }
-     ],
-     "effect": "exposed"
-    }
-   ],
-   "score": 1.844,
-   "cross_market": true,
-   "post": "🌊 The news: The order marked the third time President Marcos suspended the excise taxes on LPG and kerosene to provide relief to sectors affected by high global crude oil prices. https://tinyurl.com/3vnyt9n4\n\nThe hidden link nobody's talking about:\nCrude oil price → Indian rupee strength → TCS\n\n• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.\n• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.\n\nAlso in the ripple: Indian Oil ◆, BPCL ◆, HPCL ◆, ONGC ◆\n\n▲ possible tailwind ▼ possible headwind ◆ exposed\nResearch & education only. Not investment advice.\n#stockmarket #nifty #wallstreet #ripple",
-   "telegram": "⚡ RIPPLE ALERT · cross-market\n📰 The order marked the third time President Marcos suspended the excise taxes on LPG and kerosene to provide relief to sectors affected by high global crude oil prices. https://tinyurl.com/3vnyt9n4\nSource: Facebook\n\n◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price\n◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price\n◆ HPCL (NSE:HINDPETRO) [IN] — exposed, via Crude oil price\n◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price\n◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price\n\nhttps://news.google.com/rss/articles/CBMi3gFBVV95cUxOMXNYcUdDMGpNWXBfajRLd2NRNnFpaUo1MGxvUWZHalVWaFdHWmlIZ3JYREFtblFlaDNtSEtDbm1QZS1Ua3dVN01NWlhpUXVxNFpuM204WDlLd2NPTm55YllxVW5KU2tUTWZ2anNZMzhFNmNlYlJQTnpYZ2psWWx0eWh6MmNTYXdRLVFMSFUwVG1meEZPV2NWTGg3MDFPZHZnTFJCWDhSLVZ4UU5WWmxzcGg3VEJhOXE2N1R4WnpEWUFFUXpncWxlRXRNeUNxZTZORXNtUHFlTEtjam80dHc?oc=5\n\nResearch & education only. Not investment advice.",
-   "base_score": 1.05,
-   "coverage": 33,
-   "sources": [
-    {
-     "title": "Crude oil price today: Brent futures fall after Trump announces Russia-Ukraine Christmas ceasefire",
-     "source": "BusinessLine",
-     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQd21rSU0zeEpEaTlxaW1DNHVWN1E3Sk1EN1RnXzE2aC1ITFR5ekkyM2txOHAyVWRJNWp6aUV0bHprLVBSVW9UcTQyMHVjVXNDNUZFMnRrWG02MEJ3TEFVMFRZTWwtRUpsYUl1dzltR1Z2eTBuQTktNGYtTGI4M2lnWmlObmVzX093ei14c3dIMlhNZ1F0WDd5MkdaUUk0ZGNTazdKMEVtOXpfWFBpdUJvRXRTQ0l2eDVyLVBwSzR1OUhyXzVLdGZJemNMNHdRQ2pHbGJLX3Z5STVvRFhWam9mQmYxb21JSzhlb3VydGhRWjl5djRoRHlGS2pKeW53X3BPN2pJbtIBiwJBVV95cUxPUXFGTDRGcVJwc2xxbjFEWWlTd1BLTVF0Z3lSSkVNQzZEVmZyUDdWWGIxcVdsSHhMSkV6Z1I5bllWWlNDR19OU1pRa1AyenpyOFg3UTJlUGp0WVBueFhGUjFLXzJLckxmMEw2Wm5XZnEweEhjblJwRUo0UzZBLVQ4NEhLZUtjR2NLNUhzZTUzV0NudDMzRWFNaFZqc2pwcDYzN1VGZHExbVR2RDBuVjQwbk5icWlDY3lXTmprbWFZRVVFcUZRenhaSVd3c3VYLTREM2JLVTVqVU41UGprSjM0czNEZ19aVlQ5YVl2YVJoc1hqN0htclFXV1FwaFNtN3AyMUxkUGoyTzRReGs?oc=5"
-    },
-    {
-     "title": "Oil Price Today (December 24): Brent crude dips to $90 as Trump’s latest comments ease fears. Here’s what",
-     "source": "The Economic Times",
-     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNRkR3Zm80dmtlRmJ6ZHI2Zm45TmtmZm1peng0TUp3M0t4bXNPOWQ4NHlYeElWVXprT3lQRE4wa0F6Q0VhWTY0NE16anhaNElQZW1vd3Z0eUFrRHI1QS1HM1A4Q0ZkbVBjRG94MU9oMFR1QXVIWTV1RjJpeEppM0JXdTM5YnJwNjVrV3BFTlFkNUNMU1prX1kzWktoa1htRFBzTUNWcEk5ejdFTWNhR3dYUjFqU2FpdEFmSXVySGZEeENzREF5WTNjQV9jM0FIZFVaUHV0UDd0eXpZcWJNcEZJeUZZYlI1eUZfR1ZmWFFtRDNzZS1JT0c1UmwzbDNSa1FCLUM3VlJQbFI2Sm8tR05GM2Rvd9IBmAJBVV95cUxQa25wQ2tvMW1SZUxhbkZyeXQtUWwxTjVYS0g4eHlWRUQ3Uy01VlRzdzM5SWpsM0tuUl9yaURjSmFGajZNb2xvV2RUSW93QUFlYW5qSE5fS1RtZGFRQmx3c3VIamRQeFQzdEZtbzZSTjlpVG9RaVVOZHRPMDZUellDcm5zQXQ5V0VhLXF6U0RpS2I2bjliaEFjQ1BYT09aT2NvbDFLNkViQTg5MGh6em1Fbm5ULW5mRXBVMHJfODRKNG5OdkFfd1J2UEUzS05VSjFoZlIxR2taWXJ5TFpRWjB5Tml3MlpmM3FLM1VRbFAzc1BHTnJVWEJqdzVZaG5CZzNKNEszZm5faVplSVdfR1FVMUpVWW5wZVdU?oc=5"
-    },
-    {
-     "title": "Oil Prices Today: Brent Holds Above $90 Despite Trump's Iran De-Escalation Signals",
-     "source": "NDTV Profit",
-     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONWtfdl9DTUZqRlJIMS0wa3FnTGpKRkgxQ0hWVEpnc0ZadXZCdFJ3ZWk5amozNDAxU0tHTUJxV2pkV0ZrVG5fMW13MUxINXJGVnphbkZOVzViUm4wNm1yVGtPVDNpUlBCQXJFY1ExSi1ncWVqNVhpWTlkcWxmbnJOWDJKS2NHMDRIRmpHYmFEZ19oVzRoRjRlQ3BhTVpLTWJScXVsRkpLeDlMVkpLX0k1ZGpYSmxwVWVqbFBSZGczRURQdl8tNEN3MUFDcU8wTFNqVC1MYzlaRnBTQlkzSEVVZGZqaW55dW9IUjNZMlZjem42cXJVY1ozUWVLOURCb2szeEFKTERTMTlsWTDSAZMCQVVfeXFMTlE0LVUybTVZRmNXT0pDWFZ1Z2ozOVFOWmEwTkZjZ0Q0eGRka0RBUjhTZXdRNVBseG1tOVo2RFRVTnBKaWZ6dTBLaVpDMXZ6U1FBclNfOWlCX3dpN05GWXlQRk9ybTk2WkVsOVBUR3F6QTJqUXZNRFhMRmpWQlh2VVNZUlJXWUkwbTR1bW9oVXhlWXBzYUE0MnpmMTNlc3g4M0ZfVVVRaEp1N0V3N2R6LTdfWXNIaXFvNDQ3MzBCb0V1aDNDQlRUMXNwNk5qdWJOdDh1M05IOTBfYV9XaE03UVh0RmlMLVFfOUhoN0FvUmdCanpnNk9BclhtY3owbmVFczFOTkdyc1A4MTA3bTJvQk4tbWM?oc=5"
-    },
-    {
-     "title": "Oil Price Forecast: WTI and Brent Slide as Trump Eases Iran Fears",
-     "source": "FXEmpire",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMXNOdEw2S21FbGExWC02Q1RSR01mem9MMEp1eGxTM2djeF82aTdZdmV0cEdjVC1pRzRncG9ubzZ2R2xheWRFaFBCYUx2TmZoRUtSTi1sMUZIOWxadlpoZU9HR1AxN0JuWTNka25QSVpKSUltNjNJSVA4c1NpcUo1TEJ3SHAyeFo2cGNKT0FMRjNSZnJEbDJtbGNJcDc3V1gwTDNJWWlMWG5ENUVBblZVU1FVOFZqZw?oc=5"
-    },
-    {
-     "title": "Pre-Market 24 December 2026: GIFT Nifty Signals Weak Start; Global Cues, Crude Oil and US Inflation in Focus",
-     "source": "Kotak Neo",
-     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaDhUMFVkWHpzbEFlcWRJeS1YQVNHbUNRQnlLSHM2WjFVdno3MU9XdGxZSlhTMFMyY0hUT29VUWhaZENOa0czR3JpYk52Y1owbjZKUS05TFdFVVJmRFRXTzRjVVlfUHVtN2tMMXhrYl9udVVOa040TU5xMUEwNG9GTUMwOUZCTjJ5Y2ptaHRFdGR3N0ZhUTFWUDd0anZDeDRPa0xFTFBiZHBpY0l6UmpYN2sySWZFbHUwa3FETFJOeFZDTmlsbG9XVlFDSEdUTE10SnY4UFNad0N6WWZQbVpyaWNB?oc=5"
-    },
-    {
-     "title": "Oil price forecast for Christmas Eve: WTI sellers push harder but gain just one cent",
-     "source": "investingLive",
-     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaUx6OExQa3BBbzdKVGVZQS11UUhncUlUSWdFaG95N0dtRW9OVkxMZTRST2RodE9hT1hYZUFCUW44Vk9KV21nZlB0cThTbm5Nbi1YbEVRaVowTm13bGFLMlY1QThhaG1ycW9tbHFqRkwtTXRvVC1hNl9iZ3lzcFhXS19GV0ZLQVVkREI1Qy1WbDNsdXNDUFJQTTNJdXJDMFBjb0tlcUo3Z21zMGgzb1lXbUx2dEROa3JPeVJnRWNFTQ?oc=5"
-    },
-    {
-     "title": "Oil Price Forecast: Could Brent Crude Oil Fall Another 15% in 2027?",
-     "source": "CryptoRank",
-     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUTBOaVNXeGxHaFRpSDk3YnlHcXJWek1BRjIwaHVBcmM4djZkUDBhZEFnOGtaeEw2RGhDdU5oeGE4eVhPVTg5YThNUWcyRXVINXduLVJTblF6NEFkYmZRMFRDVkp0M3NUckduZFhMcnFUQmN3STVTZExrcVJCaEJvdFVkZXBfeUY0NmF4dFdkcGE0R1Q4NTc4VDlEZmttaU5fVkRySw?oc=5"
-    },
-    {
-     "title": "Sensex, Nifty fall nearly 1% as US inflation concerns, crude oil weigh on investor sentiment",
-     "source": "PSU Watch",
-     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQnR6clZCaEtid3ZXQjRkM2pXaFg4X2gxX1RwY1lFeFVwdEdFVXdoX2RMUUoyM3IwUUpnTUhZU0ppZzFXYmN2dURiOXNMQXZ4MEg2R0gxbjJUbVI2UUNZblJkZy1rT3dNaFVjSWN6eTNfb2tiRl94MkVyTnN1am9EalhHcUEzcHZOWjRqS1p0a05CZTFwOTRHc0NHMU9tYlJKLTdsOTVacUJBQ1gtOGJ2NEtSXzRBM0ZjZVFWUnM1UkNNN3JUa2hhYlZVS1l4cF9mNHBB0gHgAUFVX3lxTFBfWTc3TjVzNkpaZDV1V3FCRVFVT0FZODhCUU5iQmh5S3R0eS1YSDMyUkk4MjNwUlFJOG9TaFRRYm55c29XSkc2MkVOOVNTNkJaakFNQmtJSGN1NFVyaWJiZ2NLSTN3cjdFenBsUUs0LThHOHdOYnhpY0RKOG5Xekxsc0xtSGlRUndiZzU2cXFwRU9HYnZTcFdnZXZLWGdSYURDVTJzSXc3ZUJvejA5Zlp0bW56cWZ2Z2llWW1YS3lFVjBuNUQzR3kwbE9UcGdrM3U2cnVGTE51ZWdYR3RwZ1hm?oc=5"
-    },
-    {
-     "title": "Energy Substantiation WTI Crude Oil Analytics: Price Dynamics, Quarterly Returns, and Annual Price Changes in USD",
-     "source": "CryptoRank",
-     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hT1ZmYlVwTzBpcUE1OVVqWkNLRUhSdmJHZXBzUklaaDNMZGQ0Sl9ub2xLX295REtXVGYzZ0Mwa1J3RmVJRlhGVmNpNEpjd3dnTWF3TzJYR3o4ajVpci1KWDBSTG02Zk9qcHd0VVJoQ1Z2RGtUcktKdW1GNXFOQQ?oc=5"
-    },
-    {
-     "title": "Crude Oil Shows New Positive Signals – Analysis –24-12-2026",
-     "source": "Economies.com",
-     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR0h3WHFLRGpMYXhuMDM4ZTJMM2g2VVdpY2VlQ0xTYmtjcHd3aGlmWmdKNnpZU0toVmFJYnl3bFNmVDRINnphRW1YRy1iVFlRVXpjNXI0S21iaENhVFZkdkhfY094Slg2dTZQYk5JZU1UaUc5a0RuNzExVkw2SFpCazNmWnBrSTFCcWZfVDNqSnVGY0ZfSFRTNjA2WW5FZ3NIbmNtRDF0Ti11d3JIS1Q2UFhjZHQ1U0JRLVlRREFocHpvT0w2cHVuSEYzTjZWQQ?oc=5"
-    },
-    {
-     "title": "Oil Prices Today: Brent Falls to $90.2, WTI at $81.1",
-     "source": "HDFC Sky",
-     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZzU2ZXFrcmM4MWZ5dGNhRk5iVnRSWDdEYUFrYlFsdWt5ZkEzdzBtdDVCRkhSRm9RM1ZnT29zWGVIRTZsN0dpN0hEQU5DME1iQy1yQ0hrSTYybTdVUVo3cVRHcms5VG5sV3VoLV9weWdsb0pjMUhGa29PYkstdFNkWDZNa2taajdpem1ELW14UFNNTTVUamRtdE1iWFJOSnBuRHhyRFA3QWVsMXpGeTdEUlIwTmRuMTNld2RWcVFsU1NuazA1a3ZYYWRhdVR1S2tTTk94WTRxUWxodw?oc=5"
-    },
-    {
-     "title": "Oil Prices Down - 23-12-26",
-     "source": "Armenpress",
-     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aUVlCWnBpQzRlVXdSdnBUOGJsd01ETUZNSEZVU0FQaFFqY1RpZ0ZOTGtqUlBrLVE4d3JYUzZwRDJXM3BabTlfNndRRWlfMUhzcWfSAVdBVV95cUxNeGMxbFNJbWctYVpqQS1BVnhqUHR4N1ZmREVZekp1bDdyVzZ3d0x3bERNZFI0SnRPQjFjVG5ablIwNGRLWng0eUNQLU13dDJhRm1NQ2RDSlE?oc=5"
-    }
-   ]
-  },
-  {
    "id": "8d54a32b47aa",
    "title": "Gold slips below $3,600 as rising oil prices reinforce Fed rate hike bets",
    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOanhMcnRmUEdtU3Frb0J3QVJucXdwT2l3NVhRTUNNV2EwNXVpM1NtQVNwdGdDS09oMWFmdVBWUjF2Q0RWRFk2anRGaXZLbi1md2Q5LXl6RXVuRVh0dUh2T01SWnR1T3Bwd25QdW02SmJ5TzdPVHVkck5OblVaNmFhN1hhMFh5OWpLNzhnUmUxVVR6cW9mMDFudlNBNzh1eEoxU3o5NXJhUTBwOWJXQmJtMUs0OE0zelZVaHVaWkpXX3JiSVNSY1pyRVZqaGpnSEMt?oc=5",
@@ -2084,6 +1620,248 @@
      "title": "Oil prices, corporate flows push Indian rupee to sharpest weekly fall in sixteen",
      "source": "Investify",
      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdy1WX1pwMjNFYXRyVVZVVGdabzF6bHhlaExJb2lkV3Q3RmYzaVlHalBoU01lMVA1a25TXzdubjRXZG5oMVl0d0NUR3JvMlRjVjNHWHYzUnhBOUhrZmxMZnJLcnZsNFBmYXRJUzQtWWhxR0NWbHF6cVhwVER2ZUdLRlJKcEVDMGFIaF8yUEltSkxwTVV6eVpCVmZqMzlOR1lZVGRfSkZ2XzRxVjBPX3cxSzlTX2tIWC1yYVNody1xWQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "7ba99cb447f7",
+   "title": "The order marked the third time President Marcos suspended the excise taxes on LPG and kerosene to provide relief to sectors affected by high global crude oil prices. https://tinyurl.com/3vnyt9n4",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMXNYcUdDMGpNWXBfajRLd2NRNnFpaUo1MGxvUWZHalVWaFdHWmlIZ3JYREFtblFlaDNtSEtDbm1QZS1Ua3dVN01NWlhpUXVxNFpuM204WDlLd2NPTm55YllxVW5KU2tUTWZ2anNZMzhFNmNlYlJQTnpYZ2psWWx0eWh6MmNTYXdRLVFMSFUwVG1meEZPV2NWTGg3MDFPZHZnTFJCWDhSLVZ4UU5WWmxzcGg3VEJhOXE2N1R4WnpEWUFFUXpncWxlRXRNeUNxZTZORXNtUHFlTEtjam80dHc?oc=5",
+   "source": "Facebook",
+   "published": "2026-12-24T23:40:27+00:00",
+   "sample": false,
+   "seeds": [
+    {
+     "id": "crude",
+     "name": "Crude oil price",
+     "dir": "in the news"
+    }
+   ],
+   "impacts": [
+    {
+     "id": "ioc",
+     "name": "Indian Oil",
+     "market": "IN",
+     "ticker": "NSE:IOC",
+     "unlisted": false,
+     "dir": 0,
+     "mixed": false,
+     "score": 0.75,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Crude oil price",
+       "to": "Indian Oil",
+       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+      }
+     ],
+     "effect": "exposed"
+    },
+    {
+     "id": "bpcl",
+     "name": "BPCL",
+     "market": "IN",
+     "ticker": "NSE:BPCL",
+     "unlisted": false,
+     "dir": 0,
+     "mixed": false,
+     "score": 0.75,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Crude oil price",
+       "to": "BPCL",
+       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+      }
+     ],
+     "effect": "exposed"
+    },
+    {
+     "id": "hpcl",
+     "name": "HPCL",
+     "market": "IN",
+     "ticker": "NSE:HINDPETRO",
+     "unlisted": false,
+     "dir": 0,
+     "mixed": false,
+     "score": 0.75,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Crude oil price",
+       "to": "HPCL",
+       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+      }
+     ],
+     "effect": "exposed"
+    },
+    {
+     "id": "ongc",
+     "name": "ONGC",
+     "market": "IN",
+     "ticker": "NSE:ONGC",
+     "unlisted": false,
+     "dir": 0,
+     "mixed": false,
+     "score": 0.656,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Crude oil price",
+       "to": "ONGC",
+       "why": "As an oil producer, ONGC earns more when crude is higher"
+      }
+     ],
+     "effect": "exposed"
+    },
+    {
+     "id": "indigo",
+     "name": "IndiGo (InterGlobe Aviation)",
+     "market": "IN",
+     "ticker": "NSE:INDIGO",
+     "unlisted": false,
+     "dir": 0,
+     "mixed": false,
+     "score": 0.656,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Crude oil price",
+       "to": "IndiGo (InterGlobe Aviation)",
+       "why": "Jet fuel is an airline's single biggest cost"
+      }
+     ],
+     "effect": "exposed"
+    },
+    {
+     "id": "asianpaints",
+     "name": "Asian Paints",
+     "market": "IN",
+     "ticker": "NSE:ASIANPAINT",
+     "unlisted": false,
+     "dir": 0,
+     "mixed": false,
+     "score": 0.562,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Crude oil price",
+       "to": "Asian Paints",
+       "why": "Many paint raw materials are crude-oil derivatives"
+      }
+     ],
+     "effect": "exposed"
+    },
+    {
+     "id": "reliance",
+     "name": "Reliance Industries",
+     "market": "IN",
+     "ticker": "NSE:RELIANCE",
+     "unlisted": false,
+     "dir": 0,
+     "mixed": false,
+     "score": 0.375,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Crude oil price",
+       "to": "Reliance Industries",
+       "why": "A refining and petrochemicals giant: the effect depends on refining margins"
+      }
+     ],
+     "effect": "exposed"
+    },
+    {
+     "id": "tcs",
+     "name": "TCS",
+     "market": "IN",
+     "ticker": "NSE:TCS",
+     "unlisted": false,
+     "dir": 0,
+     "mixed": false,
+     "score": 0.239,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Crude oil price",
+       "to": "Indian rupee strength",
+       "why": "India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee"
+      },
+      {
+       "from": "Indian rupee strength",
+       "to": "TCS",
+       "why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+      }
+     ],
+     "effect": "exposed"
+    }
+   ],
+   "score": 1.65,
+   "cross_market": true,
+   "post": "🌊 The news: The order marked the third time President Marcos suspended the excise taxes on LPG and kerosene to provide relief to sectors affected by high global crude oil prices. https://tinyurl.com/3vnyt9n4\n\nThe hidden link nobody's talking about:\nCrude oil price → Indian rupee strength → TCS\n\n• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.\n• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.\n\nAlso in the ripple: Indian Oil ◆, BPCL ◆, HPCL ◆, ONGC ◆\n\n▲ possible tailwind ▼ possible headwind ◆ exposed\nResearch & education only. Not investment advice.\n#stockmarket #nifty #wallstreet #ripple",
+   "telegram": "⚡ RIPPLE ALERT · cross-market\n📰 The order marked the third time President Marcos suspended the excise taxes on LPG and kerosene to provide relief to sectors affected by high global crude oil prices. https://tinyurl.com/3vnyt9n4\nSource: Facebook\n\n◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price\n◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price\n◆ HPCL (NSE:HINDPETRO) [IN] — exposed, via Crude oil price\n◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price\n◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price\n\nhttps://news.google.com/rss/articles/CBMi3gFBVV95cUxOMXNYcUdDMGpNWXBfajRLd2NRNnFpaUo1MGxvUWZHalVWaFdHWmlIZ3JYREFtblFlaDNtSEtDbm1QZS1Ua3dVN01NWlhpUXVxNFpuM204WDlLd2NPTm55YllxVW5KU2tUTWZ2anNZMzhFNmNlYlJQTnpYZ2psWWx0eWh6MmNTYXdRLVFMSFUwVG1meEZPV2NWTGg3MDFPZHZnTFJCWDhSLVZ4UU5WWmxzcGg3VEJhOXE2N1R4WnpEWUFFUXpncWxlRXRNeUNxZTZORXNtUHFlTEtjam80dHc?oc=5\n\nResearch & education only. Not investment advice.",
+   "base_score": 1.05,
+   "coverage": 14,
+   "sources": [
+    {
+     "title": "Crude oil price today: Brent futures fall after Trump announces Russia-Ukraine Christmas ceasefire",
+     "source": "BusinessLine",
+     "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQd21rSU0zeEpEaTlxaW1DNHVWN1E3Sk1EN1RnXzE2aC1ITFR5ekkyM2txOHAyVWRJNWp6aUV0bHprLVBSVW9UcTQyMHVjVXNDNUZFMnRrWG02MEJ3TEFVMFRZTWwtRUpsYUl1dzltR1Z2eTBuQTktNGYtTGI4M2lnWmlObmVzX093ei14c3dIMlhNZ1F0WDd5MkdaUUk0ZGNTazdKMEVtOXpfWFBpdUJvRXRTQ0l2eDVyLVBwSzR1OUhyXzVLdGZJemNMNHdRQ2pHbGJLX3Z5STVvRFhWam9mQmYxb21JSzhlb3VydGhRWjl5djRoRHlGS2pKeW53X3BPN2pJbtIBiwJBVV95cUxPUXFGTDRGcVJwc2xxbjFEWWlTd1BLTVF0Z3lSSkVNQzZEVmZyUDdWWGIxcVdsSHhMSkV6Z1I5bllWWlNDR19OU1pRa1AyenpyOFg3UTJlUGp0WVBueFhGUjFLXzJLckxmMEw2Wm5XZnEweEhjblJwRUo0UzZBLVQ4NEhLZUtjR2NLNUhzZTUzV0NudDMzRWFNaFZqc2pwcDYzN1VGZHExbVR2RDBuVjQwbk5icWlDY3lXTmprbWFZRVVFcUZRenhaSVd3c3VYLTREM2JLVTVqVU41UGprSjM0czNEZ19aVlQ5YVl2YVJoc1hqN0htclFXV1FwaFNtN3AyMUxkUGoyTzRReGs?oc=5"
+    },
+    {
+     "title": "Oil Price Today (December 24): Brent crude dips to $90 as Trump’s latest comments ease fears. Here’s what",
+     "source": "The Economic Times",
+     "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNRkR3Zm80dmtlRmJ6ZHI2Zm45TmtmZm1peng0TUp3M0t4bXNPOWQ4NHlYeElWVXprT3lQRE4wa0F6Q0VhWTY0NE16anhaNElQZW1vd3Z0eUFrRHI1QS1HM1A4Q0ZkbVBjRG94MU9oMFR1QXVIWTV1RjJpeEppM0JXdTM5YnJwNjVrV3BFTlFkNUNMU1prX1kzWktoa1htRFBzTUNWcEk5ejdFTWNhR3dYUjFqU2FpdEFmSXVySGZEeENzREF5WTNjQV9jM0FIZFVaUHV0UDd0eXpZcWJNcEZJeUZZYlI1eUZfR1ZmWFFtRDNzZS1JT0c1UmwzbDNSa1FCLUM3VlJQbFI2Sm8tR05GM2Rvd9IBmAJBVV95cUxQa25wQ2tvMW1SZUxhbkZyeXQtUWwxTjVYS0g4eHlWRUQ3Uy01VlRzdzM5SWpsM0tuUl9yaURjSmFGajZNb2xvV2RUSW93QUFlYW5qSE5fS1RtZGFRQmx3c3VIamRQeFQzdEZtbzZSTjlpVG9RaVVOZHRPMDZUellDcm5zQXQ5V0VhLXF6U0RpS2I2bjliaEFjQ1BYT09aT2NvbDFLNkViQTg5MGh6em1Fbm5ULW5mRXBVMHJfODRKNG5OdkFfd1J2UEUzS05VSjFoZlIxR2taWXJ5TFpRWjB5Tml3MlpmM3FLM1VRbFAzc1BHTnJVWEJqdzVZaG5CZzNKNEszZm5faVplSVdfR1FVMUpVWW5wZVdU?oc=5"
+    },
+    {
+     "title": "Oil Prices Today: Brent Holds Above $90 Despite Trump's Iran De-Escalation Signals",
+     "source": "NDTV Profit",
+     "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONWtfdl9DTUZqRlJIMS0wa3FnTGpKRkgxQ0hWVEpnc0ZadXZCdFJ3ZWk5amozNDAxU0tHTUJxV2pkV0ZrVG5fMW13MUxINXJGVnphbkZOVzViUm4wNm1yVGtPVDNpUlBCQXJFY1ExSi1ncWVqNVhpWTlkcWxmbnJOWDJKS2NHMDRIRmpHYmFEZ19oVzRoRjRlQ3BhTVpLTWJScXVsRkpLeDlMVkpLX0k1ZGpYSmxwVWVqbFBSZGczRURQdl8tNEN3MUFDcU8wTFNqVC1MYzlaRnBTQlkzSEVVZGZqaW55dW9IUjNZMlZjem42cXJVY1ozUWVLOURCb2szeEFKTERTMTlsWTDSAZMCQVVfeXFMTlE0LVUybTVZRmNXT0pDWFZ1Z2ozOVFOWmEwTkZjZ0Q0eGRka0RBUjhTZXdRNVBseG1tOVo2RFRVTnBKaWZ6dTBLaVpDMXZ6U1FBclNfOWlCX3dpN05GWXlQRk9ybTk2WkVsOVBUR3F6QTJqUXZNRFhMRmpWQlh2VVNZUlJXWUkwbTR1bW9oVXhlWXBzYUE0MnpmMTNlc3g4M0ZfVVVRaEp1N0V3N2R6LTdfWXNIaXFvNDQ3MzBCb0V1aDNDQlRUMXNwNk5qdWJOdDh1M05IOTBfYV9XaE03UVh0RmlMLVFfOUhoN0FvUmdCanpnNk9BclhtY3owbmVFczFOTkdyc1A4MTA3bTJvQk4tbWM?oc=5"
+    },
+    {
+     "title": "Oil Price Forecast: WTI and Brent Slide as Trump Eases Iran Fears",
+     "source": "FXEmpire",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPMXNOdEw2S21FbGExWC02Q1RSR01mem9MMEp1eGxTM2djeF82aTdZdmV0cEdjVC1pRzRncG9ubzZ2R2xheWRFaFBCYUx2TmZoRUtSTi1sMUZIOWxadlpoZU9HR1AxN0JuWTNka25QSVpKSUltNjNJSVA4c1NpcUo1TEJ3SHAyeFo2cGNKT0FMRjNSZnJEbDJtbGNJcDc3V1gwTDNJWWlMWG5ENUVBblZVU1FVOFZqZw?oc=5"
+    },
+    {
+     "title": "Pre-Market 24 December 2026: GIFT Nifty Signals Weak Start; Global Cues, Crude Oil and US Inflation in Focus",
+     "source": "Kotak Neo",
+     "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaDhUMFVkWHpzbEFlcWRJeS1YQVNHbUNRQnlLSHM2WjFVdno3MU9XdGxZSlhTMFMyY0hUT29VUWhaZENOa0czR3JpYk52Y1owbjZKUS05TFdFVVJmRFRXTzRjVVlfUHVtN2tMMXhrYl9udVVOa040TU5xMUEwNG9GTUMwOUZCTjJ5Y2ptaHRFdGR3N0ZhUTFWUDd0anZDeDRPa0xFTFBiZHBpY0l6UmpYN2sySWZFbHUwa3FETFJOeFZDTmlsbG9XVlFDSEdUTE10SnY4UFNad0N6WWZQbVpyaWNB?oc=5"
+    },
+    {
+     "title": "Oil price forecast for Christmas Eve: WTI sellers push harder but gain just one cent",
+     "source": "investingLive",
+     "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaUx6OExQa3BBbzdKVGVZQS11UUhncUlUSWdFaG95N0dtRW9OVkxMZTRST2RodE9hT1hYZUFCUW44Vk9KV21nZlB0cThTbm5Nbi1YbEVRaVowTm13bGFLMlY1QThhaG1ycW9tbHFqRkwtTXRvVC1hNl9iZ3lzcFhXS19GV0ZLQVVkREI1Qy1WbDNsdXNDUFJQTTNJdXJDMFBjb0tlcUo3Z21zMGgzb1lXbUx2dEROa3JPeVJnRWNFTQ?oc=5"
+    },
+    {
+     "title": "Oil Price Forecast: Could Brent Crude Oil Fall Another 15% in 2027?",
+     "source": "CryptoRank",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUTBOaVNXeGxHaFRpSDk3YnlHcXJWek1BRjIwaHVBcmM4djZkUDBhZEFnOGtaeEw2RGhDdU5oeGE4eVhPVTg5YThNUWcyRXVINXduLVJTblF6NEFkYmZRMFRDVkp0M3NUckduZFhMcnFUQmN3STVTZExrcVJCaEJvdFVkZXBfeUY0NmF4dFdkcGE0R1Q4NTc4VDlEZmttaU5fVkRySw?oc=5"
+    },
+    {
+     "title": "Sensex, Nifty fall nearly 1% as US inflation concerns, crude oil weigh on investor sentiment",
+     "source": "PSU Watch",
+     "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQnR6clZCaEtid3ZXQjRkM2pXaFg4X2gxX1RwY1lFeFVwdEdFVXdoX2RMUUoyM3IwUUpnTUhZU0ppZzFXYmN2dURiOXNMQXZ4MEg2R0gxbjJUbVI2UUNZblJkZy1rT3dNaFVjSWN6eTNfb2tiRl94MkVyTnN1am9EalhHcUEzcHZOWjRqS1p0a05CZTFwOTRHc0NHMU9tYlJKLTdsOTVacUJBQ1gtOGJ2NEtSXzRBM0ZjZVFWUnM1UkNNN3JUa2hhYlZVS1l4cF9mNHBB0gHgAUFVX3lxTFBfWTc3TjVzNkpaZDV1V3FCRVFVT0FZODhCUU5iQmh5S3R0eS1YSDMyUkk4MjNwUlFJOG9TaFRRYm55c29XSkc2MkVOOVNTNkJaakFNQmtJSGN1NFVyaWJiZ2NLSTN3cjdFenBsUUs0LThHOHdOYnhpY0RKOG5Xekxsc0xtSGlRUndiZzU2cXFwRU9HYnZTcFdnZXZLWGdSYURDVTJzSXc3ZUJvejA5Zlp0bW56cWZ2Z2llWW1YS3lFVjBuNUQzR3kwbE9UcGdrM3U2cnVGTE51ZWdYR3RwZ1hm?oc=5"
+    },
+    {
+     "title": "Energy Substantiation WTI Crude Oil Analytics: Price Dynamics, Quarterly Returns, and Annual Price Changes in USD",
+     "source": "CryptoRank",
+     "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1hT1ZmYlVwTzBpcUE1OVVqWkNLRUhSdmJHZXBzUklaaDNMZGQ0Sl9ub2xLX295REtXVGYzZ0Mwa1J3RmVJRlhGVmNpNEpjd3dnTWF3TzJYR3o4ajVpci1KWDBSTG02Zk9qcHd0VVJoQ1Z2RGtUcktKdW1GNXFOQQ?oc=5"
+    },
+    {
+     "title": "Crude Oil Shows New Positive Signals – Analysis –24-12-2026",
+     "source": "Economies.com",
+     "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPR0h3WHFLRGpMYXhuMDM4ZTJMM2g2VVdpY2VlQ0xTYmtjcHd3aGlmWmdKNnpZU0toVmFJYnl3bFNmVDRINnphRW1YRy1iVFlRVXpjNXI0S21iaENhVFZkdkhfY094Slg2dTZQYk5JZU1UaUc5a0RuNzExVkw2SFpCazNmWnBrSTFCcWZfVDNqSnVGY0ZfSFRTNjA2WW5FZ3NIbmNtRDF0Ti11d3JIS1Q2UFhjZHQ1U0JRLVlRREFocHpvT0w2cHVuSEYzTjZWQQ?oc=5"
+    },
+    {
+     "title": "Oil Prices Today: Brent Falls to $90.2, WTI at $81.1",
+     "source": "HDFC Sky",
+     "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZzU2ZXFrcmM4MWZ5dGNhRk5iVnRSWDdEYUFrYlFsdWt5ZkEzdzBtdDVCRkhSRm9RM1ZnT29zWGVIRTZsN0dpN0hEQU5DME1iQy1yQ0hrSTYybTdVUVo3cVRHcms5VG5sV3VoLV9weWdsb0pjMUhGa29PYkstdFNkWDZNa2taajdpem1ELW14UFNNTTVUamRtdE1iWFJOSnBuRHhyRFA3QWVsMXpGeTdEUlIwTmRuMTNld2RWcVFsU1NuazA1a3ZYYWRhdVR1S2tTTk94WTRxUWxodw?oc=5"
+    },
+    {
+     "title": "Oil Prices Down - 23-12-26",
+     "source": "Armenpress",
+     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5aUVlCWnBpQzRlVXdSdnBUOGJsd01ETUZNSEZVU0FQaFFqY1RpZ0ZOTGtqUlBrLVE4d3JYUzZwRDJXM3BabTlfNndRRWlfMUhzcWfSAVdBVV95cUxNeGMxbFNJbWctYVpqQS1BVnhqUHR4N1ZmREVZekp1bDdyVzZ3d0x3bERNZFI0SnRPQjFjVG5ablIwNGRLWng0eUNQLU13dDJhRm1NQ2RDSlE?oc=5"
     }
    ]
   },
@@ -2568,288 +2346,6 @@
      "title": "Crude Oil Prices Today: Brent Falls to $93.3 a Barrel",
      "source": "HDFC Sky",
      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNVUVLTTlKWE9HN2pOSkhQYktvWDhhYWtCY1ZSSmFrdDhrTmNqa3F5OEtGcHJ3dWhSRWRieXkydUJZUm1sOHlrZnlsWWJndGRNemF0SjhxZWlWazdaRDRwS2c5d1ZpQm1XS2tjWk9OS3ZjZlZ1c0dYWDVsZG1tSkdDOExQU3EybVE0SXpZblREX0ZJVmQ4SWVYUHVBdDlBb1VaYnNoSzMwdDVSTWQ0alFheEVNUjMxbDRGR2N1bXVqckpLcmFoSXp4Q0J1SDVaR0NNdFdyYUdVTDFqSWxZcVBSX3BPUTY4RWVnVWJ6NmZyVzVVMTQ5cHNVTQ?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "e34ec1bfb039",
-   "title": "Two more trespassing tankers catch fire in Strait of Hormuz; Iran destroys invading US drone near Qeshm Island",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSk5fb05fQmtUU1NqcWppdFFlUF9YQjJRUXBLdlppRjFwMkhkbzdXemlsclJfM2FhdVZUbGJyUFlKR2EzbkIzb19GUlpvdDROTm5xakV0S0N1S0VvLTNtQjV4N3NPbGNWQ0FoRzZwLU1ZZzZmMF9uNGl4b0Vxd3JZZUdVejVoV3J0RmJDNEx1RkZ6alFSLW1IOTNXZ1F4emFJNlRkeWpvVzJwblN0VF9ubW5SNTFQUWhQdVVWQlI5dDVJOU00d3RwQnJKYjFva3pQZm5FaWY5LUx0cWZJY3NncVBZaUxtUQ?oc=5",
-   "source": "PressTV",
-   "published": "2026-12-24T23:27:45+00:00",
-   "sample": false,
-   "seeds": [
-    {
-     "id": "hormuz",
-     "name": "Strait of Hormuz tension",
-     "dir": "rising"
-    }
-   ],
-   "impacts": [
-    {
-     "id": "ioc",
-     "name": "Indian Oil",
-     "market": "IN",
-     "ticker": "NSE:IOC",
-     "unlisted": false,
-     "dir": -1,
-     "mixed": false,
-     "score": 0.68,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Strait of Hormuz tension",
-       "to": "Crude oil price",
-       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
-      },
-      {
-       "from": "Crude oil price",
-       "to": "Indian Oil",
-       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
-      }
-     ],
-     "effect": "headwind"
-    },
-    {
-     "id": "bpcl",
-     "name": "BPCL",
-     "market": "IN",
-     "ticker": "NSE:BPCL",
-     "unlisted": false,
-     "dir": -1,
-     "mixed": false,
-     "score": 0.68,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Strait of Hormuz tension",
-       "to": "Crude oil price",
-       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
-      },
-      {
-       "from": "Crude oil price",
-       "to": "BPCL",
-       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
-      }
-     ],
-     "effect": "headwind"
-    },
-    {
-     "id": "hpcl",
-     "name": "HPCL",
-     "market": "IN",
-     "ticker": "NSE:HINDPETRO",
-     "unlisted": false,
-     "dir": -1,
-     "mixed": false,
-     "score": 0.68,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Strait of Hormuz tension",
-       "to": "Crude oil price",
-       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
-      },
-      {
-       "from": "Crude oil price",
-       "to": "HPCL",
-       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
-      }
-     ],
-     "effect": "headwind"
-    },
-    {
-     "id": "ongc",
-     "name": "ONGC",
-     "market": "IN",
-     "ticker": "NSE:ONGC",
-     "unlisted": false,
-     "dir": 1,
-     "mixed": false,
-     "score": 0.595,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Strait of Hormuz tension",
-       "to": "Crude oil price",
-       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
-      },
-      {
-       "from": "Crude oil price",
-       "to": "ONGC",
-       "why": "As an oil producer, ONGC earns more when crude is higher"
-      }
-     ],
-     "effect": "tailwind"
-    },
-    {
-     "id": "indigo",
-     "name": "IndiGo (InterGlobe Aviation)",
-     "market": "IN",
-     "ticker": "NSE:INDIGO",
-     "unlisted": false,
-     "dir": -1,
-     "mixed": false,
-     "score": 0.595,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Strait of Hormuz tension",
-       "to": "Crude oil price",
-       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
-      },
-      {
-       "from": "Crude oil price",
-       "to": "IndiGo (InterGlobe Aviation)",
-       "why": "Jet fuel is an airline's single biggest cost"
-      }
-     ],
-     "effect": "headwind"
-    },
-    {
-     "id": "asianpaints",
-     "name": "Asian Paints",
-     "market": "IN",
-     "ticker": "NSE:ASIANPAINT",
-     "unlisted": false,
-     "dir": -1,
-     "mixed": false,
-     "score": 0.51,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Strait of Hormuz tension",
-       "to": "Crude oil price",
-       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
-      },
-      {
-       "from": "Crude oil price",
-       "to": "Asian Paints",
-       "why": "Many paint raw materials are crude-oil derivatives"
-      }
-     ],
-     "effect": "headwind"
-    },
-    {
-     "id": "reliance",
-     "name": "Reliance Industries",
-     "market": "IN",
-     "ticker": "NSE:RELIANCE",
-     "unlisted": false,
-     "dir": 0,
-     "mixed": false,
-     "score": 0.255,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Strait of Hormuz tension",
-       "to": "Crude oil price",
-       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
-      },
-      {
-       "from": "Crude oil price",
-       "to": "Reliance Industries",
-       "why": "A refining and petrochemicals giant: the effect depends on refining margins"
-      }
-     ],
-     "effect": "exposed"
-    },
-    {
-     "id": "tcs",
-     "name": "TCS",
-     "market": "IN",
-     "ticker": "NSE:TCS",
-     "unlisted": false,
-     "dir": 1,
-     "mixed": false,
-     "score": 0.217,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Strait of Hormuz tension",
-       "to": "Crude oil price",
-       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
-      },
-      {
-       "from": "Crude oil price",
-       "to": "Indian rupee strength",
-       "why": "India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee"
-      },
-      {
-       "from": "Indian rupee strength",
-       "to": "TCS",
-       "why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
-      }
-     ],
-     "effect": "tailwind"
-    }
-   ],
-   "score": 1.615,
-   "cross_market": true,
-   "post": "🌊 The news: Two more trespassing tankers catch fire in Strait of Hormuz; Iran destroys invading US drone near Qeshm Island\n\nThe hidden link nobody's talking about:\nStrait of Hormuz tension → Crude oil price → Indian rupee strength → TCS\n\n• About a fifth of the world's oil passes through the Strait of Hormuz.\n• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.\n• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.\n\nAlso in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲\n\n▲ possible tailwind ▼ possible headwind ◆ exposed\nResearch & education only. Not investment advice.\n#stockmarket #nifty #wallstreet #ripple",
-   "telegram": "⚡ RIPPLE ALERT · cross-market\n📰 Two more trespassing tankers catch fire in Strait of Hormuz; Iran destroys invading US drone near Qeshm Island\nSource: PressTV\n\n▼ Indian Oil (NSE:IOC) [IN] — headwind, via Strait of Hormuz tension → Crude oil price\n▼ BPCL (NSE:BPCL) [IN] — headwind, via Strait of Hormuz tension → Crude oil price\n▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price\n▲ ONGC (NSE:ONGC) [IN] — tailwind, via Strait of Hormuz tension → Crude oil price\n▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price\n\nhttps://news.google.com/rss/articles/CBMi5gFBVV95cUxOSk5fb05fQmtUU1NqcWppdFFlUF9YQjJRUXBLdlppRjFwMkhkbzdXemlsclJfM2FhdVZUbGJyUFlKR2EzbkIzb19GUlpvdDROTm5xakV0S0N1S0VvLTNtQjV4N3NPbGNWQ0FoRzZwLU1ZZzZmMF9uNGl4b0Vxd3JZZUdVejVoV3J0RmJDNEx1RkZ6alFSLW1IOTNXZ1F4emFJNlRkeWpvVzJwblN0VF9ubW5SNTFQUWhQdVVWQlI5dDVJOU00d3RwQnJKYjFva3pQZm5FaWY5LUx0cWZJY3NncVBZaUxtUQ?oc=5\n\nResearch & education only. Not investment advice.",
-   "base_score": 0.98,
-   "coverage": 20,
-   "sources": [
-    {
-     "title": "Strait of Hormuz Tensions Escalate as Iran Seizes Ships, US Maintains Pressure Amid Fragile Diplomacy",
-     "source": "DD News",
-     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa3VIeHItTWJRb1lGNExhak4yRVhnVldPZkdUb1Y4YUlYa0RJUGxZeE1lRUdSY2NDSjFQZjlHanI3TG9uc01rRjh1QUhzc2sydThMVlNjWlhnaFZ2YWRQdkN6bWQ0bGsxbHhTMjBCM2UyT0M2anVKel9zWEgwbkdFZkZlajVXblNpZUJWZFlqa3VCQnV2N2hhUm1WTTBHRDVrYnNabVliek95aWVJTVhLQzloV09qVlRVaVpEVXp2OW9RZHJU?oc=5"
-    },
-    {
-     "title": "Iranian army says it shot down US drone near Strait of Hormuz",
-     "source": "Anadolu Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLTFPT1NUbmRad3BnXzVRN1pTTlJ4c256UC10OVhUUmhlT1BXd3BiZjVBVnF5Y3p2T3lmRndQTVNaNlhUeDNoNTQwSlVROEhXT1JSOGlqWU90UjdjbllmbWJXUjRxaEQzbVFJTC00aFpfMXM5VTdVS1ZJRGFzeFFndkNRTzUzaDhkN1NOdEIwNmlsV21nNkdZSjJSZGtSN2FRemZ1bC1XemlFQQ?oc=5"
-    },
-    {
-     "title": "Middle East war: Strait of Hormuz remains volatile chokepoint as 2026 ends",
-     "source": "https://www.engine.online/",
-     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVHR3WlMwMDlPRGpBc1NZbXBIRkNta3F3VzlpSkh5S0JlMzJVTzA1Y1hBQTI3dW9OOW5TOVFad3VPQnlMVFNhNWx0Rl9MRHhkMFpvWGVGaHJmWkxuU3kxdzA1Z3pTTlUyR1AybE9FLXRQa2o4Zl9MdTRPakZiYVBPaGpPWVo2RkpRT0RyeVpXM3RIR2tyQWZtd245aVpNQVBtWXdvd09VYnlhM05YeGc?oc=5"
-    },
-    {
-     "title": "Iran Says Deal on Strait of Hormuz is Close But Will Not Open the Waterway by Itself",
-     "source": "EnergyNow.com",
-     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYlVMcFlqcUlsZm1YaXlHOFFCQ0Q5cDRNbXBUUGl1d1FTQVB2Y2NWUWQ0Y3dTWnVXRnZ2MEhVa2FzQ0xicW1LQWdCcll4Tl9VRS00blhiMVJoY0x3S2RyLXlXR0cza0s4aXRRNnozZllMWVFoVG5oYVl1dV9PMXdUekZTcExwWlZMVnNsbHVObVN1R0x0blQwTVEwMFR1Wl9BUFg2TWxrREliSU1kR0I3bG9idlNEdw?oc=5"
-    },
-    {
-     "title": "Iran links reopening of Strait of Hormuz to US meeting its conditions; US renews West Asia travel alert",
-     "source": "DD News",
-     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN1puQm04QmJuQTRhcHljWWxBYWZvNHB4R0E3V2plNmtyQm8wM2hpelpoMWIwMmozdURBRXdkOHFMS3RWRk83V0JKUWhFbWlYV3V6akp4d0ZrOTFZNGpiM1lxbFlwQU5ucHl3Rlp5ZzJqdVJkN2hzcEZHTl9EdHN4Ri1GcEtJVnJnNkM1NHZ1T0lOd3RScjRNTDhsOW14a3lscnZ1THU3aENnd3F0a2MxdXE2Tjdfb3RocVZMcmZkcnJfU0IyQjZv?oc=5"
-    },
-    {
-     "title": "Iran-Gulf Talks in Oman in focus; as tensions continue in the Strait of Hormuz and the Red Sea",
-     "source": "DD News",
-     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcUN1N2taYUppNm5ZTlFNYjJYWDZ0ZC1XQnpQSGktdEVrM2E0akQzU2JqbE9IckFiYklxWmNwMkVNT0hONGFNTnhySzVfcGxEbC12RzByM21CZjV6X0RwZnMta0I5VUxaUVBUdnAxVGdHZDZXVnBRMVhtMkxmQ19lRndxZlJNcXBIdVVQM0hiUUUydVd5TzBIN1c0SG9WWUpsT0YzZmhWNDRaRGtYdGFFWl9BeWh3ZEJxQ0R3?oc=5"
-    },
-    {
-     "title": "Tanker reports attack off Oman during Strait of Hormuz transit: UK maritime agency",
-     "source": "Anadolu Ajansı",
-     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLU4xT2R4cTBQNXBGUUpsN1c1R2lXV0RrdTI0SFBadzNFZGh2MDZtenk1U3NBVV9yeVpLVGtGNHYwVzBoc0R3aUo4bEFES005enJxS1BUYnFLY1FwU0g2TmM4TmREUE9XSFF0TUtiSjVFNmwwSGJVeHVmUjBtZFJZRnFmb0lJdElWbmVDVWlyRUV5cHNCLWhVU0EtMzFNYnowTEktQVVDdkI1bXVMbDBUTEdrRV91aDg?oc=5"
-    },
-    {
-     "title": "US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets - ABC News",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzRPSjlIQTd4QndKdm9CUHk1ZWxIaktfOERjc1A3VHpYMHV0Z1Zkd3dGNURqMFJFR3l4LXo3OU5scG96QXhMd0F5TGthdlVzbmg0QVVHbnktU096TkFWUnc5QU9UV0xvTk1jbDY3eGFJaWZXN19UOEJvbTF6eFdFcW13cWxwdWRDVzU1OEl6c2ctT3ltYVJZN0d1a3hvQdIBowFBVV95cUxPUktnalZhVFFxNkhBTHFVS0tOSVBzVE5rZWFhcHhQUVk5dnlocFVZQWdNeHlNQ2pwY0ctTHp6dkQ1WFh1djJsUkQxZ3RZR3NkbVVJOWNCNTFqdFl5eUpMc044SVlwQVMyeldla2VYZ2FxVG5ud1RvTVlKNVc1d0FMNjZSemNubmdydW5BRE1peGVjdmJNSFF5QVZ2OGtNMTVHY09B?oc=5"
-    },
-    {
-     "title": "How the US Navy could enforce a blockade of Iran's ports in the Strait of Hormuz - ABC News",
-     "source": "ABC News - Breaking News, Latest News and Videos",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQnhwRldOZDVBVkV6aENhR2tlSHlCcjRaZG4tcjJoVXhqU0NuTnRONF92dGdXNHJ3WEhkcG9WeUJiUEozeWRuWnZCSTA3WEVJdU8xOG82OTZLWjZnRjFPUXJIaXF1RHBjUFNmQnh5WkdzS1ZlLUs4c3NVTlY3SWJIWHdrU09kNF9DZ3ZrRS1COGt2b19sZ1VYemJZdGFjSVXSAaQBQVVfeXFMTXBJQWpjeFNwQXkybFpBOTJpMndERnB6NGtsXzV4cTRZd2FCQXdTall6aXlvdVpWZjZod05rZkZxVlpwR0c1dUdDZTBvUjhRXzcxbHh4QmxNR1dXcjJtUU4tTUR1V3ZNbUxIcDd1TXJaVEFlWnNQc0N5cXdwcEt1WGhhbDVtck8xQWZSaXY5VURIMW9JZG82TVN3REs4Q0ZXbkNYZ2M?oc=5"
-    },
-    {
-     "title": "Tanker hit off Oman as Iran claims Strait of Hormuz mine strikes",
-     "source": "DNE Africa",
-     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yNXNjSFUtZWl6azQ3VlBncjNCYVd2a3pCbEdrUjVqemF0RjNYOWZYVkUxdFpOVDJJUVhZU0JvQmtNOU1uM25xOW9WVXNUTkp3UGdFbjJnb0JoczVXVFlDSDVsQzdhTVhreUFSekxR?oc=5"
-    },
-    {
-     "title": "Iran claims 3 vessels damaged by mines in Hormuz, 2 US drones downed",
-     "source": "Daily Sun",
-     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR0gzVXh2SmVERTRKc1h4WlRZaVh3X2p0YTRDMVdnaHNJYjhLRGsyM2NnMXRla1VCYTF3VlllUHhJdlZZZlYtWW1qLU13MlhreVlBYmdGVjFJVzVZZ0dYXzhhcXBnbFgzNzVoZTI4T1dVNVM4R2tOZmw3S0F0VGtTTjVOUHRvVDdiWkRzYTM2Q0JqODEwVnFLNnpXZS13RlNSclhxT0RSWUJzZw?oc=5"
-    },
-    {
-     "title": "Strait of Hormuz disruptions: what to watch in 2027",
-     "source": "Shipping Telegraph",
-     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONkxHaUFYQjZHVmZ6Tng5X3RoY1lFajdzYjRHRzk4clhOek5adU5vYmdETXQzRDNXeTE0ZzVZNVNvSEVxUmtzVnNoZWp0bEZ0emxZQUI0TTZMcFdZZ3g3Mmx1aGs5cnFCeExDVDg4cVVTaEZzVEZSYnVvNTVYLWp1ZDBGZGQzZHVmQVJrNGJCdVpseU1xdlQycDhUelpQZnM?oc=5"
     }
    ]
   },
@@ -4046,6 +3542,288 @@
    ]
   },
   {
+   "id": "e34ec1bfb039",
+   "title": "Two more trespassing tankers catch fire in Strait of Hormuz; Iran destroys invading US drone near Qeshm Island",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOSk5fb05fQmtUU1NqcWppdFFlUF9YQjJRUXBLdlppRjFwMkhkbzdXemlsclJfM2FhdVZUbGJyUFlKR2EzbkIzb19GUlpvdDROTm5xakV0S0N1S0VvLTNtQjV4N3NPbGNWQ0FoRzZwLU1ZZzZmMF9uNGl4b0Vxd3JZZUdVejVoV3J0RmJDNEx1RkZ6alFSLW1IOTNXZ1F4emFJNlRkeWpvVzJwblN0VF9ubW5SNTFQUWhQdVVWQlI5dDVJOU00d3RwQnJKYjFva3pQZm5FaWY5LUx0cWZJY3NncVBZaUxtUQ?oc=5",
+   "source": "PressTV",
+   "published": "2026-12-24T23:27:45+00:00",
+   "sample": false,
+   "seeds": [
+    {
+     "id": "hormuz",
+     "name": "Strait of Hormuz tension",
+     "dir": "rising"
+    }
+   ],
+   "impacts": [
+    {
+     "id": "ioc",
+     "name": "Indian Oil",
+     "market": "IN",
+     "ticker": "NSE:IOC",
+     "unlisted": false,
+     "dir": -1,
+     "mixed": false,
+     "score": 0.68,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Strait of Hormuz tension",
+       "to": "Crude oil price",
+       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+      },
+      {
+       "from": "Crude oil price",
+       "to": "Indian Oil",
+       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+      }
+     ],
+     "effect": "headwind"
+    },
+    {
+     "id": "bpcl",
+     "name": "BPCL",
+     "market": "IN",
+     "ticker": "NSE:BPCL",
+     "unlisted": false,
+     "dir": -1,
+     "mixed": false,
+     "score": 0.68,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Strait of Hormuz tension",
+       "to": "Crude oil price",
+       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+      },
+      {
+       "from": "Crude oil price",
+       "to": "BPCL",
+       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+      }
+     ],
+     "effect": "headwind"
+    },
+    {
+     "id": "hpcl",
+     "name": "HPCL",
+     "market": "IN",
+     "ticker": "NSE:HINDPETRO",
+     "unlisted": false,
+     "dir": -1,
+     "mixed": false,
+     "score": 0.68,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Strait of Hormuz tension",
+       "to": "Crude oil price",
+       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+      },
+      {
+       "from": "Crude oil price",
+       "to": "HPCL",
+       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+      }
+     ],
+     "effect": "headwind"
+    },
+    {
+     "id": "ongc",
+     "name": "ONGC",
+     "market": "IN",
+     "ticker": "NSE:ONGC",
+     "unlisted": false,
+     "dir": 1,
+     "mixed": false,
+     "score": 0.595,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Strait of Hormuz tension",
+       "to": "Crude oil price",
+       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+      },
+      {
+       "from": "Crude oil price",
+       "to": "ONGC",
+       "why": "As an oil producer, ONGC earns more when crude is higher"
+      }
+     ],
+     "effect": "tailwind"
+    },
+    {
+     "id": "indigo",
+     "name": "IndiGo (InterGlobe Aviation)",
+     "market": "IN",
+     "ticker": "NSE:INDIGO",
+     "unlisted": false,
+     "dir": -1,
+     "mixed": false,
+     "score": 0.595,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Strait of Hormuz tension",
+       "to": "Crude oil price",
+       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+      },
+      {
+       "from": "Crude oil price",
+       "to": "IndiGo (InterGlobe Aviation)",
+       "why": "Jet fuel is an airline's single biggest cost"
+      }
+     ],
+     "effect": "headwind"
+    },
+    {
+     "id": "asianpaints",
+     "name": "Asian Paints",
+     "market": "IN",
+     "ticker": "NSE:ASIANPAINT",
+     "unlisted": false,
+     "dir": -1,
+     "mixed": false,
+     "score": 0.51,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Strait of Hormuz tension",
+       "to": "Crude oil price",
+       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+      },
+      {
+       "from": "Crude oil price",
+       "to": "Asian Paints",
+       "why": "Many paint raw materials are crude-oil derivatives"
+      }
+     ],
+     "effect": "headwind"
+    },
+    {
+     "id": "reliance",
+     "name": "Reliance Industries",
+     "market": "IN",
+     "ticker": "NSE:RELIANCE",
+     "unlisted": false,
+     "dir": 0,
+     "mixed": false,
+     "score": 0.255,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Strait of Hormuz tension",
+       "to": "Crude oil price",
+       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+      },
+      {
+       "from": "Crude oil price",
+       "to": "Reliance Industries",
+       "why": "A refining and petrochemicals giant: the effect depends on refining margins"
+      }
+     ],
+     "effect": "exposed"
+    },
+    {
+     "id": "tcs",
+     "name": "TCS",
+     "market": "IN",
+     "ticker": "NSE:TCS",
+     "unlisted": false,
+     "dir": 1,
+     "mixed": false,
+     "score": 0.217,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Strait of Hormuz tension",
+       "to": "Crude oil price",
+       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+      },
+      {
+       "from": "Crude oil price",
+       "to": "Indian rupee strength",
+       "why": "India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee"
+      },
+      {
+       "from": "Indian rupee strength",
+       "to": "TCS",
+       "why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+      }
+     ],
+     "effect": "tailwind"
+    }
+   ],
+   "score": 1.604,
+   "cross_market": true,
+   "post": "🌊 The news: Two more trespassing tankers catch fire in Strait of Hormuz; Iran destroys invading US drone near Qeshm Island\n\nThe hidden link nobody's talking about:\nStrait of Hormuz tension → Crude oil price → Indian rupee strength → TCS\n\n• About a fifth of the world's oil passes through the Strait of Hormuz.\n• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.\n• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.\n\nAlso in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲\n\n▲ possible tailwind ▼ possible headwind ◆ exposed\nResearch & education only. Not investment advice.\n#stockmarket #nifty #wallstreet #ripple",
+   "telegram": "⚡ RIPPLE ALERT · cross-market\n📰 Two more trespassing tankers catch fire in Strait of Hormuz; Iran destroys invading US drone near Qeshm Island\nSource: PressTV\n\n▼ Indian Oil (NSE:IOC) [IN] — headwind, via Strait of Hormuz tension → Crude oil price\n▼ BPCL (NSE:BPCL) [IN] — headwind, via Strait of Hormuz tension → Crude oil price\n▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price\n▲ ONGC (NSE:ONGC) [IN] — tailwind, via Strait of Hormuz tension → Crude oil price\n▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price\n\nhttps://news.google.com/rss/articles/CBMi5gFBVV95cUxOSk5fb05fQmtUU1NqcWppdFFlUF9YQjJRUXBLdlppRjFwMkhkbzdXemlsclJfM2FhdVZUbGJyUFlKR2EzbkIzb19GUlpvdDROTm5xakV0S0N1S0VvLTNtQjV4N3NPbGNWQ0FoRzZwLU1ZZzZmMF9uNGl4b0Vxd3JZZUdVejVoV3J0RmJDNEx1RkZ6alFSLW1IOTNXZ1F4emFJNlRkeWpvVzJwblN0VF9ubW5SNTFQUWhQdVVWQlI5dDVJOU00d3RwQnJKYjFva3pQZm5FaWY5LUx0cWZJY3NncVBZaUxtUQ?oc=5\n\nResearch & education only. Not investment advice.",
+   "base_score": 0.98,
+   "coverage": 19,
+   "sources": [
+    {
+     "title": "Strait of Hormuz Tensions Escalate as Iran Seizes Ships, US Maintains Pressure Amid Fragile Diplomacy",
+     "source": "DD News",
+     "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa3VIeHItTWJRb1lGNExhak4yRVhnVldPZkdUb1Y4YUlYa0RJUGxZeE1lRUdSY2NDSjFQZjlHanI3TG9uc01rRjh1QUhzc2sydThMVlNjWlhnaFZ2YWRQdkN6bWQ0bGsxbHhTMjBCM2UyT0M2anVKel9zWEgwbkdFZkZlajVXblNpZUJWZFlqa3VCQnV2N2hhUm1WTTBHRDVrYnNabVliek95aWVJTVhLQzloV09qVlRVaVpEVXp2OW9RZHJU?oc=5"
+    },
+    {
+     "title": "Iranian army says it shot down US drone near Strait of Hormuz",
+     "source": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLTFPT1NUbmRad3BnXzVRN1pTTlJ4c256UC10OVhUUmhlT1BXd3BiZjVBVnF5Y3p2T3lmRndQTVNaNlhUeDNoNTQwSlVROEhXT1JSOGlqWU90UjdjbllmbWJXUjRxaEQzbVFJTC00aFpfMXM5VTdVS1ZJRGFzeFFndkNRTzUzaDhkN1NOdEIwNmlsV21nNkdZSjJSZGtSN2FRemZ1bC1XemlFQQ?oc=5"
+    },
+    {
+     "title": "Middle East war: Strait of Hormuz remains volatile chokepoint as 2026 ends",
+     "source": "https://www.engine.online/",
+     "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVHR3WlMwMDlPRGpBc1NZbXBIRkNta3F3VzlpSkh5S0JlMzJVTzA1Y1hBQTI3dW9OOW5TOVFad3VPQnlMVFNhNWx0Rl9MRHhkMFpvWGVGaHJmWkxuU3kxdzA1Z3pTTlUyR1AybE9FLXRQa2o4Zl9MdTRPakZiYVBPaGpPWVo2RkpRT0RyeVpXM3RIR2tyQWZtd245aVpNQVBtWXdvd09VYnlhM05YeGc?oc=5"
+    },
+    {
+     "title": "Iran Says Deal on Strait of Hormuz is Close But Will Not Open the Waterway by Itself",
+     "source": "EnergyNow.com",
+     "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYlVMcFlqcUlsZm1YaXlHOFFCQ0Q5cDRNbXBUUGl1d1FTQVB2Y2NWUWQ0Y3dTWnVXRnZ2MEhVa2FzQ0xicW1LQWdCcll4Tl9VRS00blhiMVJoY0x3S2RyLXlXR0cza0s4aXRRNnozZllMWVFoVG5oYVl1dV9PMXdUekZTcExwWlZMVnNsbHVObVN1R0x0blQwTVEwMFR1Wl9BUFg2TWxrREliSU1kR0I3bG9idlNEdw?oc=5"
+    },
+    {
+     "title": "Iran links reopening of Strait of Hormuz to US meeting its conditions; US renews West Asia travel alert",
+     "source": "DD News",
+     "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNN1puQm04QmJuQTRhcHljWWxBYWZvNHB4R0E3V2plNmtyQm8wM2hpelpoMWIwMmozdURBRXdkOHFMS3RWRk83V0JKUWhFbWlYV3V6akp4d0ZrOTFZNGpiM1lxbFlwQU5ucHl3Rlp5ZzJqdVJkN2hzcEZHTl9EdHN4Ri1GcEtJVnJnNkM1NHZ1T0lOd3RScjRNTDhsOW14a3lscnZ1THU3aENnd3F0a2MxdXE2Tjdfb3RocVZMcmZkcnJfU0IyQjZv?oc=5"
+    },
+    {
+     "title": "Iran-Gulf Talks in Oman in focus; as tensions continue in the Strait of Hormuz and the Red Sea",
+     "source": "DD News",
+     "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcUN1N2taYUppNm5ZTlFNYjJYWDZ0ZC1XQnpQSGktdEVrM2E0akQzU2JqbE9IckFiYklxWmNwMkVNT0hONGFNTnhySzVfcGxEbC12RzByM21CZjV6X0RwZnMta0I5VUxaUVBUdnAxVGdHZDZXVnBRMVhtMkxmQ19lRndxZlJNcXBIdVVQM0hiUUUydVd5TzBIN1c0SG9WWUpsT0YzZmhWNDRaRGtYdGFFWl9BeWh3ZEJxQ0R3?oc=5"
+    },
+    {
+     "title": "Tanker reports attack off Oman during Strait of Hormuz transit: UK maritime agency",
+     "source": "Anadolu Ajansı",
+     "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQLU4xT2R4cTBQNXBGUUpsN1c1R2lXV0RrdTI0SFBadzNFZGh2MDZtenk1U3NBVV9yeVpLVGtGNHYwVzBoc0R3aUo4bEFES005enJxS1BUYnFLY1FwU0g2TmM4TmREUE9XSFF0TUtiSjVFNmwwSGJVeHVmUjBtZFJZRnFmb0lJdElWbmVDVWlyRUV5cHNCLWhVU0EtMzFNYnowTEktQVVDdkI1bXVMbDBUTEdrRV91aDg?oc=5"
+    },
+    {
+     "title": "US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets - ABC News",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzRPSjlIQTd4QndKdm9CUHk1ZWxIaktfOERjc1A3VHpYMHV0Z1Zkd3dGNURqMFJFR3l4LXo3OU5scG96QXhMd0F5TGthdlVzbmg0QVVHbnktU096TkFWUnc5QU9UV0xvTk1jbDY3eGFJaWZXN19UOEJvbTF6eFdFcW13cWxwdWRDVzU1OEl6c2ctT3ltYVJZN0d1a3hvQdIBowFBVV95cUxPUktnalZhVFFxNkhBTHFVS0tOSVBzVE5rZWFhcHhQUVk5dnlocFVZQWdNeHlNQ2pwY0ctTHp6dkQ1WFh1djJsUkQxZ3RZR3NkbVVJOWNCNTFqdFl5eUpMc044SVlwQVMyeldla2VYZ2FxVG5ud1RvTVlKNVc1d0FMNjZSemNubmdydW5BRE1peGVjdmJNSFF5QVZ2OGtNMTVHY09B?oc=5"
+    },
+    {
+     "title": "How the US Navy could enforce a blockade of Iran's ports in the Strait of Hormuz - ABC News",
+     "source": "ABC News - Breaking News, Latest News and Videos",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQnhwRldOZDVBVkV6aENhR2tlSHlCcjRaZG4tcjJoVXhqU0NuTnRONF92dGdXNHJ3WEhkcG9WeUJiUEozeWRuWnZCSTA3WEVJdU8xOG82OTZLWjZnRjFPUXJIaXF1RHBjUFNmQnh5WkdzS1ZlLUs4c3NVTlY3SWJIWHdrU09kNF9DZ3ZrRS1COGt2b19sZ1VYemJZdGFjSVXSAaQBQVVfeXFMTXBJQWpjeFNwQXkybFpBOTJpMndERnB6NGtsXzV4cTRZd2FCQXdTall6aXlvdVpWZjZod05rZkZxVlpwR0c1dUdDZTBvUjhRXzcxbHh4QmxNR1dXcjJtUU4tTUR1V3ZNbUxIcDd1TXJaVEFlWnNQc0N5cXdwcEt1WGhhbDVtck8xQWZSaXY5VURIMW9JZG82TVN3REs4Q0ZXbkNYZ2M?oc=5"
+    },
+    {
+     "title": "Tanker hit off Oman as Iran claims Strait of Hormuz mine strikes",
+     "source": "DNE Africa",
+     "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yNXNjSFUtZWl6azQ3VlBncjNCYVd2a3pCbEdrUjVqemF0RjNYOWZYVkUxdFpOVDJJUVhZU0JvQmtNOU1uM25xOW9WVXNUTkp3UGdFbjJnb0JoczVXVFlDSDVsQzdhTVhreUFSekxR?oc=5"
+    },
+    {
+     "title": "Iran claims 3 vessels damaged by mines in Hormuz, 2 US drones downed",
+     "source": "Daily Sun",
+     "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNR0gzVXh2SmVERTRKc1h4WlRZaVh3X2p0YTRDMVdnaHNJYjhLRGsyM2NnMXRla1VCYTF3VlllUHhJdlZZZlYtWW1qLU13MlhreVlBYmdGVjFJVzVZZ0dYXzhhcXBnbFgzNzVoZTI4T1dVNVM4R2tOZmw3S0F0VGtTTjVOUHRvVDdiWkRzYTM2Q0JqODEwVnFLNnpXZS13RlNSclhxT0RSWUJzZw?oc=5"
+    },
+    {
+     "title": "Strait of Hormuz disruptions: what to watch in 2027",
+     "source": "Shipping Telegraph",
+     "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxONkxHaUFYQjZHVmZ6Tng5X3RoY1lFajdzYjRHRzk4clhOek5adU5vYmdETXQzRDNXeTE0ZzVZNVNvSEVxUmtzVnNoZWp0bEZ0emxZQUI0TTZMcFdZZ3g3Mmx1aGs5cnFCeExDVDg4cVVTaEZzVEZSYnVvNTVYLWp1ZDBGZGQzZHVmQVJrNGJCdVpseU1xdlQycDhUelpQZnM?oc=5"
+    }
+   ]
+  },
+  {
    "id": "8ef046297be0",
    "title": "Saudi Aramco Seeks to Reroute Crude Away From Strait of Hormuz, Sources Say",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZ1k1TzVoQXZGVkFwTFZmLWJZNy1aZjQ4VjFOekNxVmRkWFJOX0lLU0p5RENzdFY1UEhyLXNIQ2hMTm1fUXpna25NdjdzU1BwZ3BiLUFzYmtmcV8xX0RVd1JLblplOE9xWkVIcGV2Sk14Nlo3blZTWVAxdUxEVU1rN1ZFUkM1N3ZzQnktenVUS1BPVnpPc2pSVmtRRlJ6U0xUUnRmRGs3NmM?oc=5",
@@ -5008,203 +4786,6 @@
      "title": "Iran rules out reopening Strait of Hormuz, returning to talks until US meets Tehran’s conditions",
      "source": "DD News",
      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZ0Y0cDBBOWhTT3l5WGVVOVdIOUxhRnRxeGpxLVlkSmxEN1NsaldNVEFmMzBYaGM5X3hvWlRsMXo2ZmtPRGttdUNaREh3d1FnLUZlOTk1RElKMjhTMjF1WXVhSEM4SFJBU0ZCNXlWVWZZNzJBdHlTa1k0bDg2cHJrbzQ4T2pUNjhzZXI5emw0U3luckI3bjF4ZFhXMksxR2N4ME12d3AxdnQwdWN1N0h4cThJckxMclctcGJ0Sg?oc=5"
-    }
-   ]
-  },
-  {
-   "id": "3b62f6396514",
-   "title": "Oil prices edge lower amid renewed attacks on vessels in Strait of Hormuz",
-   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yWWcyTzNGRzJJbS0tNUduYkRSRTZvdzNCR05mSWt0QldQbFZYcU4tSXN0ZnBBRXI2cW5lNm9WUzFjZ1RLd0hiWlgzdDJiM2lVajFKdnF4LUhuN3M?oc=5",
-   "source": "AzerNews",
-   "published": "2026-12-22T08:45:00+00:00",
-   "sample": false,
-   "seeds": [
-    {
-     "id": "crude",
-     "name": "Crude oil price",
-     "dir": "falling"
-    },
-    {
-     "id": "hormuz",
-     "name": "Strait of Hormuz tension",
-     "dir": "rising"
-    }
-   ],
-   "impacts": [
-    {
-     "id": "ioc",
-     "name": "Indian Oil",
-     "market": "IN",
-     "ticker": "NSE:IOC",
-     "unlisted": false,
-     "dir": 0,
-     "mixed": true,
-     "score": 1.0,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "Indian Oil",
-       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
-      }
-     ],
-     "effect": "exposed"
-    },
-    {
-     "id": "bpcl",
-     "name": "BPCL",
-     "market": "IN",
-     "ticker": "NSE:BPCL",
-     "unlisted": false,
-     "dir": 0,
-     "mixed": true,
-     "score": 1.0,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "BPCL",
-       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
-      }
-     ],
-     "effect": "exposed"
-    },
-    {
-     "id": "hpcl",
-     "name": "HPCL",
-     "market": "IN",
-     "ticker": "NSE:HINDPETRO",
-     "unlisted": false,
-     "dir": 0,
-     "mixed": true,
-     "score": 1.0,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "HPCL",
-       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
-      }
-     ],
-     "effect": "exposed"
-    },
-    {
-     "id": "ongc",
-     "name": "ONGC",
-     "market": "IN",
-     "ticker": "NSE:ONGC",
-     "unlisted": false,
-     "dir": 0,
-     "mixed": true,
-     "score": 0.875,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "ONGC",
-       "why": "As an oil producer, ONGC earns more when crude is higher"
-      }
-     ],
-     "effect": "exposed"
-    },
-    {
-     "id": "indigo",
-     "name": "IndiGo (InterGlobe Aviation)",
-     "market": "IN",
-     "ticker": "NSE:INDIGO",
-     "unlisted": false,
-     "dir": 0,
-     "mixed": true,
-     "score": 0.875,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "IndiGo (InterGlobe Aviation)",
-       "why": "Jet fuel is an airline's single biggest cost"
-      }
-     ],
-     "effect": "exposed"
-    },
-    {
-     "id": "asianpaints",
-     "name": "Asian Paints",
-     "market": "IN",
-     "ticker": "NSE:ASIANPAINT",
-     "unlisted": false,
-     "dir": 0,
-     "mixed": true,
-     "score": 0.75,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "Asian Paints",
-       "why": "Many paint raw materials are crude-oil derivatives"
-      }
-     ],
-     "effect": "exposed"
-    },
-    {
-     "id": "reliance",
-     "name": "Reliance Industries",
-     "market": "IN",
-     "ticker": "NSE:RELIANCE",
-     "unlisted": false,
-     "dir": 0,
-     "mixed": false,
-     "score": 0.375,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "Reliance Industries",
-       "why": "A refining and petrochemicals giant: the effect depends on refining margins"
-      }
-     ],
-     "effect": "exposed"
-    },
-    {
-     "id": "tcs",
-     "name": "TCS",
-     "market": "IN",
-     "ticker": "NSE:TCS",
-     "unlisted": false,
-     "dir": 0,
-     "mixed": true,
-     "score": 0.319,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "Crude oil price",
-       "to": "Indian rupee strength",
-       "why": "India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee"
-      },
-      {
-       "from": "Indian rupee strength",
-       "to": "TCS",
-       "why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
-      }
-     ],
-     "effect": "exposed"
-    }
-   ],
-   "score": 1.495,
-   "cross_market": true,
-   "post": "🌊 The news: Oil prices edge lower amid renewed attacks on vessels in Strait of Hormuz\n\nThe hidden link nobody's talking about:\nCrude oil price → Indian rupee strength → TCS\n\n• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.\n• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.\n\nAlso in the ripple: Indian Oil ◆, BPCL ◆, HPCL ◆, ONGC ◆\n\n▲ possible tailwind ▼ possible headwind ◆ exposed\nResearch & education only. Not investment advice.\n#stockmarket #nifty #wallstreet #ripple",
-   "telegram": "⚡ RIPPLE ALERT · cross-market\n📰 Oil prices edge lower amid renewed attacks on vessels in Strait of Hormuz\nSource: AzerNews\n\n◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price\n◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price\n◆ HPCL (NSE:HINDPETRO) [IN] — exposed, via Crude oil price\n◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price\n◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price\n\nhttps://news.google.com/rss/articles/CBMiW0FVX3lxTE9yWWcyTzNGRzJJbS0tNUduYkRSRTZvdzNCR05mSWt0QldQbFZYcU4tSXN0ZnBBRXI2cW5lNm9WUzFjZ1RLd0hiWlgzdDJiM2lVajFKdnF4LUhuN3M?oc=5\n\nResearch & education only. Not investment advice.",
-   "base_score": 1.3,
-   "coverage": 2,
-   "sources": [
-    {
-     "title": "Crude oil prices fall despite rising tensions in Strait of Hormuz",
-     "source": "BusinessLine",
-     "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPeTNfeEFnVlN1MmkzeGxCemRkdjg2OURoZU5fYkNKOFcya0dva1dabmVVNDJXNnc1QjVTUlNFbmtVTUNBNmdmQm83dXI1M2NGYzQzRDhPZXhVNkthRlZNX0lIQWxvenFhYkhGUkZwdGV1RzVzdVR2NjJDeXEtSFRtTHBNZGdNOEpQaGRYU3JSZWRkaFM1OWlSb2E4SjdVQjJ1QUdVTlc4SFpPSGhWY0c0MlEwQ0ducmU4cUNSQ1FXTU1zZmFJMVZ0WEh2bjE2bkxLdlA1T3VXZmlJcVVnRk93R0lLX2tHVTFhdmJqSHA0aGNHS2vSAfoBQVVfeXFMUHpaUm14TUp4TTh6TGYwS1BRbmY3cUp1bFFRWTZudmZOYkNocjh3b0VCVEdMYUxfd0JLWksxLWdpQUkyMXVsZ1JIQXIwaGtjQTlJTFdIeWlGUnJxcUszSzdZMG1ha2FZdW5FSW80SlNpZXlJN3lDVzNZcWZWOEtXaU5mVkpQMTY4ejlHLWFFQmhVMW5nazdjbnp5Zlg0MDVWV3puMlcxaGwtQjQ2SWFJcVYtREQxRjlOZVhvZUdfYkNBbmU2a3NTS0U3cE41MC13SU5pcG1xTk5JVzNoOEJ0Ul90MDNhcFd3X0tMR1Q2VkluUzdSTjUyM2FMZw?oc=5"
-    },
-    {
-     "title": "Oil prices edge lower amid renewed attacks on vessels in Strait of Hormuz",
-     "source": "AzerNews",
-     "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9yWWcyTzNGRzJJbS0tNUduYkRSRTZvdzNCR05mSWt0QldQbFZYcU4tSXN0ZnBBRXI2cW5lNm9WUzFjZ1RLd0hiWlgzdDJiM2lVajFKdnF4LUhuN3M?oc=5"
     }
    ]
   },
@@ -7047,161 +6628,11 @@
    ]
   },
   {
-   "id": "c10287f71196",
-   "title": "H-1B fear is real, but is the American dream over? 14,000 techies came back in 2026",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcHRJdjNLek5KUmNaX2hIQWVJSDR5enRBS01tdlpFcVpMaWpIbGxGMXdWbWZsNThwaWpzMHZ2c2ZJYkZSUmdTZmxrZXVuMFBMN2l0aHp3UEZYYWxlSmNXLVdhQWExaUlpdWlfTlpUQ0ZzLXVqRllvUEJLdHBWRzVhRXVDazZOTFlLYW5SV2xQNkg2ZUswN1ZzeGNfUHBsdzUtakdaNTBIakNyNWJYWlEzOGwtcGY?oc=5",
-   "source": "Telugu Times",
-   "published": "2026-12-23T16:25:17+00:00",
-   "sample": false,
-   "seeds": [
-    {
-     "id": "h1b",
-     "name": "US work-visa (H-1B) restrictions",
-     "dir": "rising"
-    }
-   ],
-   "impacts": [
-    {
-     "id": "tcs",
-     "name": "TCS",
-     "market": "IN",
-     "ticker": "NSE:TCS",
-     "unlisted": false,
-     "dir": -1,
-     "mixed": false,
-     "score": 0.75,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "US work-visa (H-1B) restrictions",
-       "to": "TCS",
-       "why": "Indian IT uses H-1B visas to staff US projects; tighter rules or higher fees raise costs"
-      }
-     ],
-     "effect": "headwind"
-    },
-    {
-     "id": "infosys",
-     "name": "Infosys",
-     "market": "IN",
-     "ticker": "NSE:INFY",
-     "unlisted": false,
-     "dir": -1,
-     "mixed": false,
-     "score": 0.75,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "US work-visa (H-1B) restrictions",
-       "to": "Infosys",
-       "why": "Indian IT uses H-1B visas to staff US projects; tighter rules or higher fees raise costs"
-      }
-     ],
-     "effect": "headwind"
-    },
-    {
-     "id": "wipro",
-     "name": "Wipro",
-     "market": "IN",
-     "ticker": "NSE:WIPRO",
-     "unlisted": false,
-     "dir": -1,
-     "mixed": false,
-     "score": 0.75,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "US work-visa (H-1B) restrictions",
-       "to": "Wipro",
-       "why": "Indian IT uses H-1B visas to staff US projects; tighter rules or higher fees raise costs"
-      }
-     ],
-     "effect": "headwind"
-    },
-    {
-     "id": "hcltech",
-     "name": "HCLTech",
-     "market": "IN",
-     "ticker": "NSE:HCLTECH",
-     "unlisted": false,
-     "dir": -1,
-     "mixed": false,
-     "score": 0.75,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "US work-visa (H-1B) restrictions",
-       "to": "HCLTech",
-       "why": "Indian IT uses H-1B visas to staff US projects; tighter rules or higher fees raise costs"
-      }
-     ],
-     "effect": "headwind"
-    },
-    {
-     "id": "techm",
-     "name": "Tech Mahindra",
-     "market": "IN",
-     "ticker": "NSE:TECHM",
-     "unlisted": false,
-     "dir": -1,
-     "mixed": false,
-     "score": 0.75,
-     "cross_market": true,
-     "path": [
-      {
-       "from": "US work-visa (H-1B) restrictions",
-       "to": "Tech Mahindra",
-       "why": "Indian IT uses H-1B visas to staff US projects; tighter rules or higher fees raise costs"
-      }
-     ],
-     "effect": "headwind"
-    }
-   ],
-   "score": 1.388,
-   "cross_market": true,
-   "post": "🌊 The news: H-1B fear is real, but is the American dream over? 14,000 techies came back in 2026\n\nThe hidden link nobody's talking about:\nUS work-visa (H-1B) restrictions → TCS\n\n• Indian IT uses H-1B visas to staff US projects; tighter rules or higher fees raise costs.\n\nAlso in the ripple: Infosys ▼, Wipro ▼, HCLTech ▼, Tech Mahindra ▼\n\n▲ possible tailwind ▼ possible headwind ◆ exposed\nResearch & education only. Not investment advice.\n#stockmarket #nifty #wallstreet #ripple",
-   "telegram": "⚡ RIPPLE ALERT · cross-market\n📰 H-1B fear is real, but is the American dream over? 14,000 techies came back in 2026\nSource: Telugu Times\n\n▼ TCS (NSE:TCS) [IN] — headwind, via US work-visa (H-1B) restrictions\n▼ Infosys (NSE:INFY) [IN] — headwind, via US work-visa (H-1B) restrictions\n▼ Wipro (NSE:WIPRO) [IN] — headwind, via US work-visa (H-1B) restrictions\n▼ HCLTech (NSE:HCLTECH) [IN] — headwind, via US work-visa (H-1B) restrictions\n▼ Tech Mahindra (NSE:TECHM) [IN] — headwind, via US work-visa (H-1B) restrictions\n\nhttps://news.google.com/rss/articles/CBMitAFBVV95cUxQcHRJdjNLek5KUmNaX2hIQWVJSDR5enRBS01tdlpFcVpMaWpIbGxGMXdWbWZsNThwaWpzMHZ2c2ZJYkZSUmdTZmxrZXVuMFBMN2l0aHp3UEZYYWxlSmNXLVdhQWExaUlpdWlfTlpUQ0ZzLXVqRllvUEJLdHBWRzVhRXVDazZOTFlLYW5SV2xQNkg2ZUswN1ZzeGNfUHBsdzUtakdaNTBIakNyNWJYWlEzOGwtcGY?oc=5\n\nResearch & education only. Not investment advice.",
-   "base_score": 1.0,
-   "coverage": 6,
-   "sources": [
-    {
-     "title": "USCIS Makes Critical Announcements For The Upcoming H1B Cap Season",
-     "source": "Legal 500",
-     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTzZVUG16UHBRc3N1dFJseXNrc0swbGZmcjNtVzJucmJFXzZRaG1pdmZNU1dNY0ZkaUd3WkdscktYZUZvUUY0NkNRbXY0bWlmSlFEekZfeW1UcUw2MGozZmpMbG5hNjMzUUdJVUgtLThOem1JMDhNNW5tQ2RWQnRQSXhZUENSYnNwa1hTdEV5QS15V2hQQU1KU08tVzlFQlkwRkwyc2NvWkRZa2ZwNVYzZVBaNDN0aFZNVGp0TzhmN1g1ZzNRQmFBS2dB?oc=5"
-    },
-    {
-     "title": "Hiring H-1B workers could cost US firms Rs 50 lakh per employee, excluding salary",
-     "source": "The Pioneer",
-     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNczFyMVhRbUQxZ2FLVkt4VDhrcGhMY3prMkhfVU1LOXdmV2Vsc2FaV1B5YzdyMk9Nem0tT09mMWxHb19qTnJYUWE2ZGhXcDlSVFAwVDA0Zkdiajh2Wk5pR1YxNV9nZEZoMExhcXVOMW9YQXdCbWliUFFGa3hYc1FzN0RvZkpqSklYNjJMN0RDTWRDaTA3VXdkRHlHamJZcXpuWFh2M2ZmdFNJRWxXV3dSdtIBvgFBVV95cUxNdDJOV0tnNG00V01BWnpvTFY3MnFLNVdCX1VsWHRGdzk1LVFkY2xxbWZ5RkV0blBTbl9GdU4xVmp5OWxYa21lMktMRDFQVTJ5NWNTZEk2cFVla2tVM2JicEdHTUkxdW5XNE9NSFJxc0FibU9OZjNOVDg4UWk4bnVPbERvbGFORE1QWkNEVEd6Qk54TGRwS1BOVXU2R2xBU1ZrcWVjVGhhR0xnRkF0eHhURlNTTXVBT0JLdDRnRTNR?oc=5"
-    },
-    {
-     "title": "H-1B visa cost may hit Rs 50 lakh for US firms: What Indians should know",
-     "source": "Financial Express",
-     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeDdMaGtWcGg4cGd2ME5FVU1sbGdUUzdRYVFIdlhSZ3NYZkFSUEdlaEZMb1FyTVZBZHZEeUttMFdZODFaTnFYUUw4VTJWS1pQZ2Vmd1EzRkxoVG9FcWNHeE1pRjlKcXgweTJFaWltZWVKb2FDWkFaczlkcGFKdXQ0MHdoZnktekgwaW9BN3M4dlc2Z0x4NDVaQWxiWWd4UzEtS0Jsa2RsY0RfZEN3MHlLUHNzR0IxWjBOVThnVXRWZGprQUU?oc=5"
-    },
-    {
-     "title": "H-1B Hirings May Cost US Firms Rs 50 Lakh: Why Indian Professionals And IT Firms Could Be Hit",
-     "source": "News18",
-     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSm1xMWM2X2Z4VkJJeUpvdlhINk1QM2d4RS1MZ25VYTZKQzIzYTdLX1NVNTZQMVFQT0pMbXVRSURzblk2LXVtVWMxUC1sVFZDUFIzSnk0X2pWdXRmcUtIMEtCZWJFY0l6NGQ2QUowdE5lelhKVGplTWNLNFdJc1ZNSTd1M0hWWEl4S0N5XzBQOWJHYmFJU0NFRVZQN21DYVJETHdmLTZNYzjSAa4BQVVfeXFMTk1rcXUwd3kzQjVmWW5oVW53MTFFYm5WZVM3NHhQWHJPNTBGVnFoR2FIZkZKLVNSS1BHOVg1S05HdllCVl9xQXVKZENxXy03UlBMLWdmaU5rQ1prQ3ZhelB0Q09Sdi1lSFJWbkZpc1RoUU9IWWhRQi1TdXBMVm0yRkZWNGZ1RHhaWDJmaFR4VTZHVXF6X3BpLWxidC1YZTRrcDI1anBPR2w5dC1fQkNB?oc=5"
-    },
-    {
-     "title": "H-1B fear is real, but is the American dream over? 14,000 techies came back in 2026",
-     "source": "Telugu Times",
-     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcHRJdjNLek5KUmNaX2hIQWVJSDR5enRBS01tdlpFcVpMaWpIbGxGMXdWbWZsNThwaWpzMHZ2c2ZJYkZSUmdTZmxrZXVuMFBMN2l0aHp3UEZYYWxlSmNXLVdhQWExaUlpdWlfTlpUQ0ZzLXVqRllvUEJLdHBWRzVhRXVDazZOTFlLYW5SV2xQNkg2ZUswN1ZzeGNfUHBsdzUtakdaNTBIakNyNWJYWlEzOGwtcGY?oc=5"
-    },
-    {
-     "title": "USCIS Issues Proposed Rule on H-1B Cap Registration Process, Putting Annual Visa Lottery Under Formal Review",
-     "source": "Mwakilishi.com",
-     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdUxuSVVxU3VuRDRwZ1ZfR3Nsb290NjgwZFNuS0stODdzQUlhT2htMUY3RVQ3TFFveW14UFZJWlhtZFVnN1U3MkxQREpUdlJyelZtQ1FkcGRsbVprWnJKR0JPaEN5MEpkdU5vbW1wOHJ1UjdINC10aDE2Y0tJWGsxa3hwMW85MUdPMFYzQVN3ZWpfQkNoR2ctd0ZXbWJxSmxhcjhhS0sxRDJwajFrV0xQSlVNaU5nMnpvbHc?oc=5"
-    }
-   ]
-  },
-  {
    "id": "450c1372a8e1",
-   "title": "Iranian army says it shot down US drone near Strait of Hormuz",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS1ZVUE1OTlF2NzBjdTUtRTh2NV80YUIwV0dEcjF4RnZrR2JWRk5RSmhxaVNWQ0hUQWoyX25laTZwc2d3UFdzMDU4dVAyZXY0eEhqZEwwcUYzTm44RnRkOWEtWlphZWhhbEVRNjRpdDZHWXZLbEowY2owRC1rUldhV0w2RjdRekFzMDVBa1ZoVlhacFlXU1E?oc=5",
-   "source": "Muslim Network TV",
-   "published": "2026-12-25T07:09:02+00:00",
+   "title": "Oil rebounds from four-month low amid Hormuz, Kuwait attacks - Al-Monitor",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQai01WGZueUtOeHVwczk2NVBMV2dod0ZhNTVwVEdFVmhuVkVJRHN5LXEzaDJVSEgxbk9sRU5qdU1wdDYxY0YwMmRHbGRmQlBPVFVCM2hxWF83V285VHBTVTB1RkV5dHdLMENEOHl2TGNvQ2ZWSDg4OEdqMHNmM2piR3BDcVJ0Yk1YQTBuREcxdG9UdzdRelNnNkVLOFVGTElH?oc=5",
+   "source": "Al-Monitor",
+   "published": "2026-12-25T08:07:54+00:00",
    "sample": false,
    "seeds": [
     {
@@ -7409,12 +6840,12 @@
      "effect": "tailwind"
     }
    ],
-   "score": 1.36,
+   "score": 1.421,
    "cross_market": true,
-   "post": "🌊 The news: Iranian army says it shot down US drone near Strait of Hormuz\n\nThe hidden link nobody's talking about:\nStrait of Hormuz tension → Crude oil price → Indian rupee strength → TCS\n\n• About a fifth of the world's oil passes through the Strait of Hormuz.\n• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.\n• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.\n\nAlso in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲\n\n▲ possible tailwind ▼ possible headwind ◆ exposed\nResearch & education only. Not investment advice.\n#stockmarket #nifty #wallstreet #ripple",
-   "telegram": "⚡ RIPPLE ALERT · cross-market\n📰 Iranian army says it shot down US drone near Strait of Hormuz\nSource: Muslim Network TV\n\n▼ Indian Oil (NSE:IOC) [IN] — headwind, via Strait of Hormuz tension → Crude oil price\n▼ BPCL (NSE:BPCL) [IN] — headwind, via Strait of Hormuz tension → Crude oil price\n▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price\n▲ ONGC (NSE:ONGC) [IN] — tailwind, via Strait of Hormuz tension → Crude oil price\n▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price\n\nhttps://news.google.com/rss/articles/CBMilgFBVV95cUxQS1ZVUE1OTlF2NzBjdTUtRTh2NV80YUIwV0dEcjF4RnZrR2JWRk5RSmhxaVNWQ0hUQWoyX25laTZwc2d3UFdzMDU4dVAyZXY0eEhqZEwwcUYzTm44RnRkOWEtWlphZWhhbEVRNjRpdDZHWXZLbEowY2owRC1rUldhV0w2RjdRekFzMDVBa1ZoVlhacFlXU1E?oc=5\n\nResearch & education only. Not investment advice.",
+   "post": "🌊 The news: Oil rebounds from four-month low amid Hormuz, Kuwait attacks - Al-Monitor\n\nThe hidden link nobody's talking about:\nStrait of Hormuz tension → Crude oil price → Indian rupee strength → TCS\n\n• About a fifth of the world's oil passes through the Strait of Hormuz.\n• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.\n• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.\n\nAlso in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲\n\n▲ possible tailwind ▼ possible headwind ◆ exposed\nResearch & education only. Not investment advice.\n#stockmarket #nifty #wallstreet #ripple",
+   "telegram": "⚡ RIPPLE ALERT · cross-market\n📰 Oil rebounds from four-month low amid Hormuz, Kuwait attacks - Al-Monitor\nSource: Al-Monitor\n\n▼ Indian Oil (NSE:IOC) [IN] — headwind, via Strait of Hormuz tension → Crude oil price\n▼ BPCL (NSE:BPCL) [IN] — headwind, via Strait of Hormuz tension → Crude oil price\n▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price\n▲ ONGC (NSE:ONGC) [IN] — tailwind, via Strait of Hormuz tension → Crude oil price\n▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price\n\nhttps://news.google.com/rss/articles/CBMioAFBVV95cUxQai01WGZueUtOeHVwczk2NVBMV2dod0ZhNTVwVEdFVmhuVkVJRHN5LXEzaDJVSEgxbk9sRU5qdU1wdDYxY0YwMmRHbGRmQlBPVFVCM2hxWF83V285VHBTVTB1RkV5dHdLMENEOHl2TGNvQ2ZWSDg4OEdqMHNmM2piR3BDcVJ0Yk1YQTBuREcxdG9UdzdRelNnNkVLOFVGTElH?oc=5\n\nResearch & education only. Not investment advice.",
    "base_score": 0.98,
-   "coverage": 6,
+   "coverage": 8,
    "sources": [
     {
      "title": "Hormuz tensions escalate as three vessels hit, Iran claims US drones downed",
@@ -7445,6 +6876,166 @@
      "title": "Escalation in the Strait of Hormuz threatens maritime security and raises regional concerns",
      "source": "جريدة القدس",
      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOY2hSZENuMG5iazdoT0tKOEZBSTN3T2ZMNFMwekVvckR4QTNlMjUtandIUFdyT2ZHNC1ibTMzenVXX1BRY2o3a0ZkLWgxcXlBMGpDZjFVZHN5NTRnMTFVNnlWRjNWMEJnTDNwUDBtMHJxVUZrUFFueGVSWlkwbHBxLXNJSDJ0WjBkUS1LUGFOYjBmX093Ti1SZy1FdVZiTWxhSWNTS3hQQ2U2U1hT?oc=5"
+    },
+    {
+     "title": "Oil rebounds from four-month low amid Hormuz, Kuwait attacks - Al-Monitor",
+     "source": "Al-Monitor",
+     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQai01WGZueUtOeHVwczk2NVBMV2dod0ZhNTVwVEdFVmhuVkVJRHN5LXEzaDJVSEgxbk9sRU5qdU1wdDYxY0YwMmRHbGRmQlBPVFVCM2hxWF83V285VHBTVTB1RkV5dHdLMENEOHl2TGNvQ2ZWSDg4OEdqMHNmM2piR3BDcVJ0Yk1YQTBuREcxdG9UdzdRelNnNkVLOFVGTElH?oc=5"
+    },
+    {
+     "title": "Iran Links Strait Of Hormuz Reopening To US Ending ‘Aggression’, Halting War",
+     "source": "TVC News",
+     "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOY1I5UzdJNThFMkpOaTVSZks5Vmg3aG93QTFaTFJ6MHZoVDFSZ1VYSHV0UVlJRkJOTlF3RzdCVmhwT1NOWThiR0hXMHNEQzJjbE4yakMtWUpOY2dsYUhrSGZnT1hwQkJCeEFvNnNuN21qb2F3VzhVUVMtclZIdDJjSktSRm01TmJwUFF3Q1FBLVBkNEc5N0ZiTUc4OHdXdw?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "c10287f71196",
+   "title": "H-1B fear is real, but is the American dream over? 14,000 techies came back in 2026",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcHRJdjNLek5KUmNaX2hIQWVJSDR5enRBS01tdlpFcVpMaWpIbGxGMXdWbWZsNThwaWpzMHZ2c2ZJYkZSUmdTZmxrZXVuMFBMN2l0aHp3UEZYYWxlSmNXLVdhQWExaUlpdWlfTlpUQ0ZzLXVqRllvUEJLdHBWRzVhRXVDazZOTFlLYW5SV2xQNkg2ZUswN1ZzeGNfUHBsdzUtakdaNTBIakNyNWJYWlEzOGwtcGY?oc=5",
+   "source": "Telugu Times",
+   "published": "2026-12-23T16:25:17+00:00",
+   "sample": false,
+   "seeds": [
+    {
+     "id": "h1b",
+     "name": "US work-visa (H-1B) restrictions",
+     "dir": "rising"
+    }
+   ],
+   "impacts": [
+    {
+     "id": "tcs",
+     "name": "TCS",
+     "market": "IN",
+     "ticker": "NSE:TCS",
+     "unlisted": false,
+     "dir": -1,
+     "mixed": false,
+     "score": 0.75,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "US work-visa (H-1B) restrictions",
+       "to": "TCS",
+       "why": "Indian IT uses H-1B visas to staff US projects; tighter rules or higher fees raise costs"
+      }
+     ],
+     "effect": "headwind"
+    },
+    {
+     "id": "infosys",
+     "name": "Infosys",
+     "market": "IN",
+     "ticker": "NSE:INFY",
+     "unlisted": false,
+     "dir": -1,
+     "mixed": false,
+     "score": 0.75,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "US work-visa (H-1B) restrictions",
+       "to": "Infosys",
+       "why": "Indian IT uses H-1B visas to staff US projects; tighter rules or higher fees raise costs"
+      }
+     ],
+     "effect": "headwind"
+    },
+    {
+     "id": "wipro",
+     "name": "Wipro",
+     "market": "IN",
+     "ticker": "NSE:WIPRO",
+     "unlisted": false,
+     "dir": -1,
+     "mixed": false,
+     "score": 0.75,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "US work-visa (H-1B) restrictions",
+       "to": "Wipro",
+       "why": "Indian IT uses H-1B visas to staff US projects; tighter rules or higher fees raise costs"
+      }
+     ],
+     "effect": "headwind"
+    },
+    {
+     "id": "hcltech",
+     "name": "HCLTech",
+     "market": "IN",
+     "ticker": "NSE:HCLTECH",
+     "unlisted": false,
+     "dir": -1,
+     "mixed": false,
+     "score": 0.75,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "US work-visa (H-1B) restrictions",
+       "to": "HCLTech",
+       "why": "Indian IT uses H-1B visas to staff US projects; tighter rules or higher fees raise costs"
+      }
+     ],
+     "effect": "headwind"
+    },
+    {
+     "id": "techm",
+     "name": "Tech Mahindra",
+     "market": "IN",
+     "ticker": "NSE:TECHM",
+     "unlisted": false,
+     "dir": -1,
+     "mixed": false,
+     "score": 0.75,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "US work-visa (H-1B) restrictions",
+       "to": "Tech Mahindra",
+       "why": "Indian IT uses H-1B visas to staff US projects; tighter rules or higher fees raise costs"
+      }
+     ],
+     "effect": "headwind"
+    }
+   ],
+   "score": 1.388,
+   "cross_market": true,
+   "post": "🌊 The news: H-1B fear is real, but is the American dream over? 14,000 techies came back in 2026\n\nThe hidden link nobody's talking about:\nUS work-visa (H-1B) restrictions → TCS\n\n• Indian IT uses H-1B visas to staff US projects; tighter rules or higher fees raise costs.\n\nAlso in the ripple: Infosys ▼, Wipro ▼, HCLTech ▼, Tech Mahindra ▼\n\n▲ possible tailwind ▼ possible headwind ◆ exposed\nResearch & education only. Not investment advice.\n#stockmarket #nifty #wallstreet #ripple",
+   "telegram": "⚡ RIPPLE ALERT · cross-market\n📰 H-1B fear is real, but is the American dream over? 14,000 techies came back in 2026\nSource: Telugu Times\n\n▼ TCS (NSE:TCS) [IN] — headwind, via US work-visa (H-1B) restrictions\n▼ Infosys (NSE:INFY) [IN] — headwind, via US work-visa (H-1B) restrictions\n▼ Wipro (NSE:WIPRO) [IN] — headwind, via US work-visa (H-1B) restrictions\n▼ HCLTech (NSE:HCLTECH) [IN] — headwind, via US work-visa (H-1B) restrictions\n▼ Tech Mahindra (NSE:TECHM) [IN] — headwind, via US work-visa (H-1B) restrictions\n\nhttps://news.google.com/rss/articles/CBMitAFBVV95cUxQcHRJdjNLek5KUmNaX2hIQWVJSDR5enRBS01tdlpFcVpMaWpIbGxGMXdWbWZsNThwaWpzMHZ2c2ZJYkZSUmdTZmxrZXVuMFBMN2l0aHp3UEZYYWxlSmNXLVdhQWExaUlpdWlfTlpUQ0ZzLXVqRllvUEJLdHBWRzVhRXVDazZOTFlLYW5SV2xQNkg2ZUswN1ZzeGNfUHBsdzUtakdaNTBIakNyNWJYWlEzOGwtcGY?oc=5\n\nResearch & education only. Not investment advice.",
+   "base_score": 1.0,
+   "coverage": 6,
+   "sources": [
+    {
+     "title": "USCIS Makes Critical Announcements For The Upcoming H1B Cap Season",
+     "source": "Legal 500",
+     "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOTzZVUG16UHBRc3N1dFJseXNrc0swbGZmcjNtVzJucmJFXzZRaG1pdmZNU1dNY0ZkaUd3WkdscktYZUZvUUY0NkNRbXY0bWlmSlFEekZfeW1UcUw2MGozZmpMbG5hNjMzUUdJVUgtLThOem1JMDhNNW5tQ2RWQnRQSXhZUENSYnNwa1hTdEV5QS15V2hQQU1KU08tVzlFQlkwRkwyc2NvWkRZa2ZwNVYzZVBaNDN0aFZNVGp0TzhmN1g1ZzNRQmFBS2dB?oc=5"
+    },
+    {
+     "title": "Hiring H-1B workers could cost US firms Rs 50 lakh per employee, excluding salary",
+     "source": "The Pioneer",
+     "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNczFyMVhRbUQxZ2FLVkt4VDhrcGhMY3prMkhfVU1LOXdmV2Vsc2FaV1B5YzdyMk9Nem0tT09mMWxHb19qTnJYUWE2ZGhXcDlSVFAwVDA0Zkdiajh2Wk5pR1YxNV9nZEZoMExhcXVOMW9YQXdCbWliUFFGa3hYc1FzN0RvZkpqSklYNjJMN0RDTWRDaTA3VXdkRHlHamJZcXpuWFh2M2ZmdFNJRWxXV3dSdtIBvgFBVV95cUxNdDJOV0tnNG00V01BWnpvTFY3MnFLNVdCX1VsWHRGdzk1LVFkY2xxbWZ5RkV0blBTbl9GdU4xVmp5OWxYa21lMktMRDFQVTJ5NWNTZEk2cFVla2tVM2JicEdHTUkxdW5XNE9NSFJxc0FibU9OZjNOVDg4UWk4bnVPbERvbGFORE1QWkNEVEd6Qk54TGRwS1BOVXU2R2xBU1ZrcWVjVGhhR0xnRkF0eHhURlNTTXVBT0JLdDRnRTNR?oc=5"
+    },
+    {
+     "title": "H-1B visa cost may hit Rs 50 lakh for US firms: What Indians should know",
+     "source": "Financial Express",
+     "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOeDdMaGtWcGg4cGd2ME5FVU1sbGdUUzdRYVFIdlhSZ3NYZkFSUEdlaEZMb1FyTVZBZHZEeUttMFdZODFaTnFYUUw4VTJWS1pQZ2Vmd1EzRkxoVG9FcWNHeE1pRjlKcXgweTJFaWltZWVKb2FDWkFaczlkcGFKdXQ0MHdoZnktekgwaW9BN3M4dlc2Z0x4NDVaQWxiWWd4UzEtS0Jsa2RsY0RfZEN3MHlLUHNzR0IxWjBOVThnVXRWZGprQUU?oc=5"
+    },
+    {
+     "title": "H-1B Hirings May Cost US Firms Rs 50 Lakh: Why Indian Professionals And IT Firms Could Be Hit",
+     "source": "News18",
+     "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSm1xMWM2X2Z4VkJJeUpvdlhINk1QM2d4RS1MZ25VYTZKQzIzYTdLX1NVNTZQMVFQT0pMbXVRSURzblk2LXVtVWMxUC1sVFZDUFIzSnk0X2pWdXRmcUtIMEtCZWJFY0l6NGQ2QUowdE5lelhKVGplTWNLNFdJc1ZNSTd1M0hWWEl4S0N5XzBQOWJHYmFJU0NFRVZQN21DYVJETHdmLTZNYzjSAa4BQVVfeXFMTk1rcXUwd3kzQjVmWW5oVW53MTFFYm5WZVM3NHhQWHJPNTBGVnFoR2FIZkZKLVNSS1BHOVg1S05HdllCVl9xQXVKZENxXy03UlBMLWdmaU5rQ1prQ3ZhelB0Q09Sdi1lSFJWbkZpc1RoUU9IWWhRQi1TdXBMVm0yRkZWNGZ1RHhaWDJmaFR4VTZHVXF6X3BpLWxidC1YZTRrcDI1anBPR2w5dC1fQkNB?oc=5"
+    },
+    {
+     "title": "H-1B fear is real, but is the American dream over? 14,000 techies came back in 2026",
+     "source": "Telugu Times",
+     "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcHRJdjNLek5KUmNaX2hIQWVJSDR5enRBS01tdlpFcVpMaWpIbGxGMXdWbWZsNThwaWpzMHZ2c2ZJYkZSUmdTZmxrZXVuMFBMN2l0aHp3UEZYYWxlSmNXLVdhQWExaUlpdWlfTlpUQ0ZzLXVqRllvUEJLdHBWRzVhRXVDazZOTFlLYW5SV2xQNkg2ZUswN1ZzeGNfUHBsdzUtakdaNTBIakNyNWJYWlEzOGwtcGY?oc=5"
+    },
+    {
+     "title": "USCIS Issues Proposed Rule on H-1B Cap Registration Process, Putting Annual Visa Lottery Under Formal Review",
+     "source": "Mwakilishi.com",
+     "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOdUxuSVVxU3VuRDRwZ1ZfR3Nsb290NjgwZFNuS0stODdzQUlhT2htMUY3RVQ3TFFveW14UFZJWlhtZFVnN1U3MkxQREpUdlJyelZtQ1FkcGRsbVprWnJKR0JPaEN5MEpkdU5vbW1wOHJ1UjdINC10aDE2Y0tJWGsxa3hwMW85MUdPMFYzQVN3ZWpfQkNoR2ctd0ZXbWJxSmxhcjhhS0sxRDJwajFrV0xQSlVNaU5nMnpvbHc?oc=5"
     }
    ]
   },
@@ -10954,12 +10545,12 @@
      "effect": "exposed"
     }
    ],
-   "score": 1.29,
+   "score": 1.28,
    "cross_market": true,
    "post": "🌊 The news: I Drove A Range Rover Classic With A Chevy V8—It's Delightfully Wrong\n\nThe hidden link nobody's talking about:\nJaguar Land Rover → Tata Motors (JLR parent)\n\n• JLR is Tata Motors' biggest profit driver.\n\n▲ possible tailwind ▼ possible headwind ◆ exposed\nResearch & education only. Not investment advice.\n#stockmarket #nifty #wallstreet #ripple",
    "telegram": "⚡ RIPPLE ALERT · cross-market\n📰 I Drove A Range Rover Classic With A Chevy V8—It's Delightfully Wrong\nSource: Motor1.com\n\n◆ Tata Motors (JLR parent) [IN] — exposed, via Jaguar Land Rover\n\nhttps://news.google.com/rss/articles/CBMigAFBVV95cUxNbDR5RU1KZGFGZjRzWlgxcmJHVU5RWjFLM24yemtJZzgyakx3Rm5IV2ZJVGdPeWtsUTl4N0ZDYkNoZ3JpTS1FQXJ4TnZSUDU5NDd5V19hLWJSUWU2QzVvUnhGUkpCYjdSd3ZKZ0FqbFJ2R05jenBNMnZoM2E2Z1lZRw?oc=5\n\nResearch & education only. Not investment advice.",
    "base_score": 0.8,
-   "coverage": 17,
+   "coverage": 16,
    "sources": [
     {
      "title": "Did BYD’s Ti7 copy the Land Rover Defender? Dutch court dismisses JLR lawsuit — what is the case?",
@@ -11262,6 +10853,248 @@
      "title": "Macron demands Pezeshkian guarantee freedom of navigation in the Strait of Hormuz and a halt to hostilities.",
      "source": "صوت الإمارات",
      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNQkxLRi1uckJKaDIwOUtWNS1YV3VwbXNEbUtMV1NwVmRkUTlNa1gwWlE4RlRNLWxOWjQwSXh0UmdaaHlwX1RCMTVxNzU2SzBES3QxLXVsWkdxX2ZNa1A0MklURy16M2NsSFJ5Y1RQcWJwZnB1V0lodmZxNkpxTmVnQ05ZS3owb0pnb0k2S0hON2Z4c3FWWVg3cmhUYXphOWpMU0xQOVBoSUhGYXp1NkZQR3Y1X0FDa3VVLUhxYkFBaW9kY1U4b0U0MmtyNjBSSXJOVUxhMmtPU0RsMGJZVzh4MVplWU9TdTFCUVNITTRHUGpvb1gxOFJNajMtdnJnU1I4WjhSZWxRbkU1UQ?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "484d1bd2bb2c",
+   "title": "Two tankers strike mines in Strait of Hormuz, Iran says",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeXdnek8xc1g1aGhhMGRYVTJkelE5dlJDZ3gxTTlvb1NMTEJ5RWRvQ2JmX083b290VEtvbmNLWV9mYUFGR1RtVW9faTc0RUNac1RuOVhxTHdXdWtxWFMxcWJFWUpMOVcwUDJoNWUwNGdaVlJhSVlkdmYzMlJnV193QWU5VUY3aHNvaUJYMVNzVjVldw?oc=5",
+   "source": "Yahoo",
+   "published": "2026-12-25T10:03:37+00:00",
+   "sample": false,
+   "seeds": [
+    {
+     "id": "hormuz",
+     "name": "Strait of Hormuz tension",
+     "dir": "falling"
+    }
+   ],
+   "impacts": [
+    {
+     "id": "ioc",
+     "name": "Indian Oil",
+     "market": "IN",
+     "ticker": "NSE:IOC",
+     "unlisted": false,
+     "dir": 1,
+     "mixed": false,
+     "score": 0.68,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Strait of Hormuz tension",
+       "to": "Crude oil price",
+       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+      },
+      {
+       "from": "Crude oil price",
+       "to": "Indian Oil",
+       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+      }
+     ],
+     "effect": "tailwind"
+    },
+    {
+     "id": "bpcl",
+     "name": "BPCL",
+     "market": "IN",
+     "ticker": "NSE:BPCL",
+     "unlisted": false,
+     "dir": 1,
+     "mixed": false,
+     "score": 0.68,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Strait of Hormuz tension",
+       "to": "Crude oil price",
+       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+      },
+      {
+       "from": "Crude oil price",
+       "to": "BPCL",
+       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+      }
+     ],
+     "effect": "tailwind"
+    },
+    {
+     "id": "hpcl",
+     "name": "HPCL",
+     "market": "IN",
+     "ticker": "NSE:HINDPETRO",
+     "unlisted": false,
+     "dir": 1,
+     "mixed": false,
+     "score": 0.68,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Strait of Hormuz tension",
+       "to": "Crude oil price",
+       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+      },
+      {
+       "from": "Crude oil price",
+       "to": "HPCL",
+       "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
+      }
+     ],
+     "effect": "tailwind"
+    },
+    {
+     "id": "ongc",
+     "name": "ONGC",
+     "market": "IN",
+     "ticker": "NSE:ONGC",
+     "unlisted": false,
+     "dir": -1,
+     "mixed": false,
+     "score": 0.595,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Strait of Hormuz tension",
+       "to": "Crude oil price",
+       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+      },
+      {
+       "from": "Crude oil price",
+       "to": "ONGC",
+       "why": "As an oil producer, ONGC earns more when crude is higher"
+      }
+     ],
+     "effect": "headwind"
+    },
+    {
+     "id": "indigo",
+     "name": "IndiGo (InterGlobe Aviation)",
+     "market": "IN",
+     "ticker": "NSE:INDIGO",
+     "unlisted": false,
+     "dir": 1,
+     "mixed": false,
+     "score": 0.595,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Strait of Hormuz tension",
+       "to": "Crude oil price",
+       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+      },
+      {
+       "from": "Crude oil price",
+       "to": "IndiGo (InterGlobe Aviation)",
+       "why": "Jet fuel is an airline's single biggest cost"
+      }
+     ],
+     "effect": "tailwind"
+    },
+    {
+     "id": "asianpaints",
+     "name": "Asian Paints",
+     "market": "IN",
+     "ticker": "NSE:ASIANPAINT",
+     "unlisted": false,
+     "dir": 1,
+     "mixed": false,
+     "score": 0.51,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Strait of Hormuz tension",
+       "to": "Crude oil price",
+       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+      },
+      {
+       "from": "Crude oil price",
+       "to": "Asian Paints",
+       "why": "Many paint raw materials are crude-oil derivatives"
+      }
+     ],
+     "effect": "tailwind"
+    },
+    {
+     "id": "reliance",
+     "name": "Reliance Industries",
+     "market": "IN",
+     "ticker": "NSE:RELIANCE",
+     "unlisted": false,
+     "dir": 0,
+     "mixed": false,
+     "score": 0.255,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Strait of Hormuz tension",
+       "to": "Crude oil price",
+       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+      },
+      {
+       "from": "Crude oil price",
+       "to": "Reliance Industries",
+       "why": "A refining and petrochemicals giant: the effect depends on refining margins"
+      }
+     ],
+     "effect": "exposed"
+    },
+    {
+     "id": "tcs",
+     "name": "TCS",
+     "market": "IN",
+     "ticker": "NSE:TCS",
+     "unlisted": false,
+     "dir": -1,
+     "mixed": false,
+     "score": 0.217,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Strait of Hormuz tension",
+       "to": "Crude oil price",
+       "why": "About a fifth of the world's oil passes through the Strait of Hormuz"
+      },
+      {
+       "from": "Crude oil price",
+       "to": "Indian rupee strength",
+       "why": "India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee"
+      },
+      {
+       "from": "Indian rupee strength",
+       "to": "TCS",
+       "why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
+      }
+     ],
+     "effect": "headwind"
+    }
+   ],
+   "score": 1.274,
+   "cross_market": true,
+   "post": "🌊 The news: Two tankers strike mines in Strait of Hormuz, Iran says\n\nThe hidden link nobody's talking about:\nStrait of Hormuz tension → Crude oil price → Indian rupee strength → TCS\n\n• About a fifth of the world's oil passes through the Strait of Hormuz.\n• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.\n• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.\n\nAlso in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼\n\n▲ possible tailwind ▼ possible headwind ◆ exposed\nResearch & education only. Not investment advice.\n#stockmarket #nifty #wallstreet #ripple",
+   "telegram": "⚡ RIPPLE ALERT · cross-market\n📰 Two tankers strike mines in Strait of Hormuz, Iran says\nSource: Yahoo\n\n▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Strait of Hormuz tension → Crude oil price\n▲ BPCL (NSE:BPCL) [IN] — tailwind, via Strait of Hormuz tension → Crude oil price\n▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Strait of Hormuz tension → Crude oil price\n▼ ONGC (NSE:ONGC) [IN] — headwind, via Strait of Hormuz tension → Crude oil price\n▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Strait of Hormuz tension → Crude oil price\n\nhttps://news.google.com/rss/articles/CBMikgFBVV95cUxPeXdnek8xc1g1aGhhMGRYVTJkelE5dlJDZ3gxTTlvb1NMTEJ5RWRvQ2JmX083b290VEtvbmNLWV9mYUFGR1RtVW9faTc0RUNac1RuOVhxTHdXdWtxWFMxcWJFWUpMOVcwUDJoNWUwNGdaVlJhSVlkdmYzMlJnV193QWU5VUY3aHNvaUJYMVNzVjVldw?oc=5\n\nResearch & education only. Not investment advice.",
+   "base_score": 0.98,
+   "coverage": 4,
+   "sources": [
+    {
+     "title": "US, Iran exploring phased deal to reopen Strait of Hormuz, say reports",
+     "source": "DD News",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSnNIN3FOWG5CaV9kc0hUb2FLV0tJMmRkLXlCd1VYa2t1d2V5clZCWFRXT1Q0SmVicy0xemh2T25iZE1UYWJPVmVQdmx2UllZS0xrYVl1SmZHQmhuaFV1OUp5bnBkYXNQRE00ang2cnQtNGpfRE83X25heGEzM2twQWxZZmYxR0d5aDUzWFgtQnV4Nm1Jd29EUGVR?oc=5"
+    },
+    {
+     "title": "Strait of Hormuz cannot be opened due to ceasefire breaches: Iran",
+     "source": "News On AIR",
+     "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWFF2bDlYSUVuVk4ySHhPaG9aV1UzX05EcVA1dWc4VmZOQVEtRU5fU3VXUzlmS2ZXOXJQbENQOXBwVFZxVkpla2w5b0NKaHJFNHloUEZsUVRPcHRSZXJfS2R1NGJLd1hBMUxMTWpONUJabTRrQkhwdVhyWW04WWNEekJoei16OGxsRHJkVXZXR2hGS2l1?oc=5"
+    },
+    {
+     "title": "Two tankers strike mines in Strait of Hormuz, Iran says",
+     "source": "Yahoo",
+     "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeXdnek8xc1g1aGhhMGRYVTJkelE5dlJDZ3gxTTlvb1NMTEJ5RWRvQ2JmX083b290VEtvbmNLWV9mYUFGR1RtVW9faTc0RUNac1RuOVhxTHdXdWtxWFMxcWJFWUpMOVcwUDJoNWUwNGdaVlJhSVlkdmYzMlJnV193QWU5VUY3aHNvaUJYMVNzVjVldw?oc=5"
+    },
+    {
+     "title": "Trump warns Iran over Strait of Hormuz control on Christmas Eve",
+     "source": "India News Network",
+     "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPV291WWg3clVuN0RmSjcwOWVlcy1UalA4NmhZbFVsMV9LVGdILVJoS2RHZnFrUnpDcm5kWXBSMkEwb2k0T0Fkc2I2WnVxMFViWDlLWFQ1ZGtaME9iUkw5cGx6eWQ5dkJ3R083XzhKd1AzbzlZUWtRdVJXc3Z6SmZ3U19WMWloM3p6UmdkdXU4dFBoX0R2anF3dkZDN0luUmpVLWp6Ug?oc=5"
     }
    ]
   },
@@ -11920,6 +11753,80 @@
      "title": "AI capex stocks make up 85% of Taiwan’s equity market",
      "source": "Crypto Briefing",
      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5VTzlUYUR0Z1hEWENRQTI5eEN2Q1RHSHdiaE12Nmp2YW1nLTEyenhiYlRlVmNlMk9NbldiNTlDYXIxTHFHLURuMHhmT1B6aUdoZG5pM3FGMjhIWFJqcE1kSEdsRnJ0Y2hqQmZWUGJSUjRBRW5DZ1dN?oc=5"
+    }
+   ]
+  },
+  {
+   "id": "25457a191801",
+   "title": "BYD Wins Legal Battle Against JLR Over Defender Lookalike SUV",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGVBMkVvbHo0d2sydUp2UUxzNU9iTTRQWGJXY3Z6T3NvVElTejlyOWNMY0YyWTBQWHdpNnJqc0NFNkJjTldvT2g5SDFjbEpyS2NwWHJhNVJqUTRjcUNOZHhWN0NpcW1LS0o2LXJCdkhPSklaX19IWWlKYnQwelIwTzlWZDg2bzVRcy1PZ2JR0gGOAUFVX3lxTE9wZUEyRW9sejR3azJ1SnZRTHM1T2JNNFBYYldjdnpPc29USVN6OXI5Y0xjRjJZMFBYd2k2cmpzQ0U2QmNOV29PaDlIMWNsSnJLY3BYcmE1UmpRNGNxQ05keFY3Q2lxbUtLSjYtckJ2SE9KSVpfX0hZaUpidDB6UjBPOVZkODZvNVFzLU9nYlE?oc=5",
+   "source": "Gaadiwaadi.com",
+   "published": "2026-12-25T08:45:12+00:00",
+   "sample": false,
+   "seeds": [
+    {
+     "id": "jlr",
+     "name": "Jaguar Land Rover",
+     "dir": "in the news"
+    }
+   ],
+   "impacts": [
+    {
+     "id": "tatamotors",
+     "name": "Tata Motors (JLR parent)",
+     "market": "IN",
+     "ticker": null,
+     "unlisted": false,
+     "dir": 0,
+     "mixed": false,
+     "score": 0.75,
+     "cross_market": true,
+     "path": [
+      {
+       "from": "Jaguar Land Rover",
+       "to": "Tata Motors (JLR parent)",
+       "why": "JLR is Tata Motors' biggest profit driver"
+      }
+     ],
+     "effect": "exposed"
+    }
+   ],
+   "score": 1.11,
+   "cross_market": true,
+   "post": "🌊 The news: BYD Wins Legal Battle Against JLR Over Defender Lookalike SUV\n\nThe hidden link nobody's talking about:\nJaguar Land Rover → Tata Motors (JLR parent)\n\n• JLR is Tata Motors' biggest profit driver.\n\n▲ possible tailwind ▼ possible headwind ◆ exposed\nResearch & education only. Not investment advice.\n#stockmarket #nifty #wallstreet #ripple",
+   "telegram": "⚡ RIPPLE ALERT · cross-market\n📰 BYD Wins Legal Battle Against JLR Over Defender Lookalike SUV\nSource: Gaadiwaadi.com\n\n◆ Tata Motors (JLR parent) [IN] — exposed, via Jaguar Land Rover\n\nhttps://news.google.com/rss/articles/CBMijgFBVV95cUxPcGVBMkVvbHo0d2sydUp2UUxzNU9iTTRQWGJXY3Z6T3NvVElTejlyOWNMY0YyWTBQWHdpNnJqc0NFNkJjTldvT2g5SDFjbEpyS2NwWHJhNVJqUTRjcUNOZHhWN0NpcW1LS0o2LXJCdkhPSklaX19IWWlKYnQwelIwTzlWZDg2bzVRcy1PZ2JR0gGOAUFVX3lxTE9wZUEyRW9sejR3azJ1SnZRTHM1T2JNNFBYYldjdnpPc29USVN6OXI5Y0xjRjJZMFBYd2k2cmpzQ0U2QmNOV29PaDlIMWNsSnJLY3BYcmE1UmpRNGNxQ05keFY3Q2lxbUtLSjYtckJ2SE9KSVpfX0hZaUpidDB6UjBPOVZkODZvNVFzLU9nYlE?oc=5\n\nResearch & education only. Not investment advice.",
+   "base_score": 0.8,
+   "coverage": 6,
+   "sources": [
+    {
+     "title": "BYD Wins Legal Battle Against JLR Over Defender Lookalike SUV",
+     "source": "Gaadiwaadi.com",
+     "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGVBMkVvbHo0d2sydUp2UUxzNU9iTTRQWGJXY3Z6T3NvVElTejlyOWNMY0YyWTBQWHdpNnJqc0NFNkJjTldvT2g5SDFjbEpyS2NwWHJhNVJqUTRjcUNOZHhWN0NpcW1LS0o2LXJCdkhPSklaX19IWWlKYnQwelIwTzlWZDg2bzVRcy1PZ2JR0gGOAUFVX3lxTE9wZUEyRW9sejR3azJ1SnZRTHM1T2JNNFBYYldjdnpPc29USVN6OXI5Y0xjRjJZMFBYd2k2cmpzQ0U2QmNOV29PaDlIMWNsSnJLY3BYcmE1UmpRNGNxQ05keFY3Q2lxbUtLSjYtckJ2SE9KSVpfX0hZaUpidDB6UjBPOVZkODZvNVFzLU9nYlE?oc=5"
+    },
+    {
+     "title": "BYD Ti7: The Chinese copycat Defender that JLR doesn't want you to buy",
+     "source": "This is Money",
+     "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcFNLcHdnc1hVOTlxeVJqMVVrM1VsY252dnY5SjdfdGJuRGJEWHY4Uk83eGRfZTBvVmtreGdMUlg2TGRrNmNDaUphcG90dHhKb2FYVVlqaFIyTngwTmp2dnpqdWF5YzVRdWVKWWJSRFd4RnR6NnE5NElScnM5NlBBaU5vSVFsLWVJeHM2QVJIWHVldWRjWUd4c1hR?oc=5"
+    },
+    {
+     "title": "Range Rover Electric: Expected Launch, Price, Features, Rivals",
+     "source": "MotorOctane",
+     "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zaG1zTjFUeWJxVm5Od2J5UFdyS0xRRjJ6RjNOblNVMTZoRzFYVFFxX2Mza0VNUExUeUtVSGVBOElqNlh3TWZqcDUxaHZualQ0QkVPRlhLSVhvNjdwdE8xNzczM0xxUQ?oc=5"
+    },
+    {
+     "title": "Jaguar Land Rover writing to 18,000 drivers over battery fire risk",
+     "source": "Birmingham Live",
+     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQU2l1RGswUVRZd2E0LWx6Tm5wQVg1YVNBNmNESHVBaUt2R1dKeHZ3WTFHeXhyU01wZmVFVHp6RVhDSWVja1J4UXBnbjZadWpFUTE3Z215dE1mOVNmQk44ejZwdFNkbDh2eUJuem1jQjgyTGRfc2llWHlxZHVBZU15eGdtLVFxcDVzRXQtXzdlUWl3VEs5Q0NB?oc=5"
+    },
+    {
+     "title": "Drake’s Christmas Gift For BenDaDonnn’s Mom Is A Range Rover, Streamer Says",
+     "source": "AllHipHop",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5neDBfSU1RR1VPZ2ZSUlNjQ1VRU2hSeXVlb1FMNDg5OE4zOWFsenJpTHJ3VXFTOWFEcjduR1UtenV5eXBSQllhZ1c4dzVXeXZTTHpwRTJQYk5KeTJZeXItT3BramhTTWxoNnlnZXZpOWRhNlhGYnhv?oc=5"
+    },
+    {
+     "title": "Scottyolorin – ROCKSTAR/RANGE ROVER",
+     "source": "TrendyHipHop",
+     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1MWW1sRE42czBqMTNJQkNzdWtOeTgyWWVTYU5uNzU5U0QtX2FhdllXUl9haUpWQ2phZXRIc2ZGVEVZbjZZeGJ5blZBY19EaUU1cFdQLWpwWUNqdWtvaVo4Q3hOemlzQkFzZGZxX1ZFX29IaVVMUW04SnVn?oc=5"
     }
    ]
   },
