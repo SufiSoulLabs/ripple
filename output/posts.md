@@ -1,4 +1,40 @@
-# Ripple posts — 2026-12-26 07:15 UTC
+# Ripple posts — 2026-12-26 09:56 UTC
+
+## Canadian oil producers eye growth in 2027 despite forecasts of lower crude prices
+
+### Post
+
+🌊 The news: Canadian oil producers eye growth in 2027 despite forecasts of lower crude prices
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Canadian oil producers eye growth in 2027 despite forecasts of lower crude prices
+Source: Yahoo News Canada
+
+▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
+▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
+▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
+▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
+▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMif0FVX3lxTE9pc3NEakliTmVNWHJIcnByTUZ6SzkzVjU1QUUwekhvejdZaEhpTERTbW4wMmlmaFVGSkdKVWpQUzNMdUVoNEZreVAzSi00dUhyc2VQbEs0c3JFLUFERmZpcUtsOUxTQUxZS3dlbUtuQkRVcWVpSFMwNHFIdEV2Wms?oc=5
+
+Research & education only. Not investment advice.
+
+---
 
 ## Sensex Sheds 376 Points, Nifty Slips Below 25,570 As Crude Prices Rise
 
@@ -180,11 +216,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Oman Crude Oil Price Drops USD 1.92
+## ‘World on tenterhooks’: Oil prices could ease in 2027 but volatility to persist—S&P Global Energy
 
 ### Post
 
-🌊 The news: Oman Crude Oil Price Drops USD 1.92
+🌊 The news: ‘World on tenterhooks’: Oil prices could ease in 2027 but volatility to persist—S&P Global Energy
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -201,8 +237,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Oman Crude Oil Price Drops USD 1.92
-Source: وكالة الأنباء العمانية (العمانية)
+📰 ‘World on tenterhooks’: Oil prices could ease in 2027 but volatility to persist—S&P Global Energy
+Source: ThePrint
 
 ▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
 ▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
@@ -210,7 +246,7 @@ Source: وكالة الأنباء العمانية (العمانية)
 ▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
 ▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hYjNETDFhcGVOT0N2YUZtU3R2UURMbDlMbF9ncDVRY0h1Y0hwaXI4WTdDUXp5TW9sZFJpQzdIZ2pzbVB4Vzl1Ukg4YkFlTjdIMDVfZFN3bGhmaUlxOXE5aDh3?oc=5
+https://news.google.com/rss/articles/CBMiygFBVV95cUxPd2RNNi1FNHpVOFFacnBtSGN5RVc3cmJsRGc5RG5MRktKaUNOM29aSUJzZU90ZDlack9CMVVtUDJrOTlyUEFsVW02ZUs1R0lFREZBNXN3MU5ZZXpSbkdlUTdMcDc5Tko0Zy10N0Q3cGNRdnotOW5iWGtELXJzay1WeS0xbkZ2REhEMVY3X2RoMDhTSFIxMktfODdMNnVJVDFJdnVTaWNIcEhVVW9GUmhJejMzbTRvTEVaUy1YdHpScnVWVUozYkI0TDh30gHPAUFVX3lxTE90Nl9OdXpXTXEzU1RiYXdqc1B4Q2V5aGh2OFNJLUNSTE5GbXUzbDEzc1JmeHZJTFNNLXkyTlpYSWZ2TF9DZlZvVDhnNW8yeXFZMW4xMHV3aGRRSnRTQkVqQ09xdjJycHpQaEQwdWVXdTJ3M2JvRTI5bEloX1JwcjFWRTI5c3NsMzlOWXMxbEdDMUctelBGVXhCZUxPZHpMSFJselduU1JiX2NPU2dSS2kxTmFGN1FmUjRQVm4xb3l2N1RpRDYyR09IQ2tBM2tQYw?oc=5
 
 Research & education only. Not investment advice.
 
@@ -287,52 +323,15 @@ Research & education only. Not investment advice.
 
 ---
 
-## ‘World on tenterhooks’: Oil prices could ease in 2027 but volatility to persist—S&P Global Energy
+## Crude oil's 40% rally set for biggest gain since 2021 thanks to Iran war. What experts expect in 2027?
 
 ### Post
 
-🌊 The news: ‘World on tenterhooks’: Oil prices could ease in 2027 but volatility to persist—S&P Global Energy
+🌊 The news: Crude oil's 40% rally set for biggest gain since 2021 thanks to Iran war. What experts expect in 2027?
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
 
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 ‘World on tenterhooks’: Oil prices could ease in 2027 but volatility to persist—S&P Global Energy
-Source: ThePrint
-
-▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
-▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
-▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
-▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
-▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMiygFBVV95cUxPd2RNNi1FNHpVOFFacnBtSGN5RVc3cmJsRGc5RG5MRktKaUNOM29aSUJzZU90ZDlack9CMVVtUDJrOTlyUEFsVW02ZUs1R0lFREZBNXN3MU5ZZXpSbkdlUTdMcDc5Tko0Zy10N0Q3cGNRdnotOW5iWGtELXJzay1WeS0xbkZ2REhEMVY3X2RoMDhTSFIxMktfODdMNnVJVDFJdnVTaWNIcEhVVW9GUmhJejMzbTRvTEVaUy1YdHpScnVWVUozYkI0TDh30gHPAUFVX3lxTE90Nl9OdXpXTXEzU1RiYXdqc1B4Q2V5aGh2OFNJLUNSTE5GbXUzbDEzc1JmeHZJTFNNLXkyTlpYSWZ2TF9DZlZvVDhnNW8yeXFZMW4xMHV3aGRRSnRTQkVqQ09xdjJycHpQaEQwdWVXdTJ3M2JvRTI5bEloX1JwcjFWRTI5c3NsMzlOWXMxbEdDMUctelBGVXhCZUxPZHpMSFJselduU1JiX2NPU2dSS2kxTmFGN1FmUjRQVm4xb3l2N1RpRDYyR09IQ2tBM2tQYw?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Russia, China veto UN resolution on reopening Strait of Hormuz
-
-### Post
-
-🌊 The news: Russia, China veto UN resolution on reopening Strait of Hormuz
-
-The hidden link nobody's talking about:
-Strait of Hormuz tension → Crude oil price → Indian rupee strength → TCS
-
-• About a fifth of the world's oil passes through the Strait of Hormuz.
 • India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
 • IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
 
@@ -345,16 +344,16 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Russia, China veto UN resolution on reopening Strait of Hormuz
-Source: New Age BD
+📰 Crude oil's 40% rally set for biggest gain since 2021 thanks to Iran war. What experts expect in 2027?
+Source: The Economic Times
 
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Strait of Hormuz tension → Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMigAFBVV95cUxQcGNXbFQyOGJBMldUaFZDcElpTzZLRzVJT0VFRDlTR250VjBWX2xsbmZnSWt1dGhnRWZRYXNwU2htT0gtdllPb3paTGN2dDFqOXNObHhHcHV3bGRidXZ6U1JCYzFtX0pjbWdjTTNOMVhCajRfZlB0SjdVdmpQZVp2eA?oc=5
+https://news.google.com/rss/articles/CBMiiAJBVV95cUxOTlFoMzFGakVjemRQMzRaQzFWZ19WU0FMUGNJcmFudzAzb2diR2ZjeENLMHF0MmxoczE2d2pOMUsyUjE1S1ZaMzJuc2hobkZWTnVRbENUMTBiU01ZVWt2WTBKWHEtQ2pMN2sybXg5Qm8xazRnNDRfVFA5QmxZTEY4N0xkWlRKRkdJRm9GZV9PczdHbFpGTzVRcFBrX0RqYzg4WUI5aDRGcWtKWDlod1o0b1dSQ1Jyc3F6SzA2YUN3QUR5Q2ZSUFFRU3o1SngxaTJnSm9sQktydi1VLWVZNnhVVWNBNklrMGtOVWRrRFJQYjJVVF9NM1Q0eEsxYjVyWmdxYzZiQjk2dUXSAY4CQVVfeXFMTWpVT2pCdzZEdUJwbEExUEwwd2VGLWFsLUtHUm5pUzBrNzdJOVRpVDl2NkdKZTFKY3Y1c2pSci03d0FTWUROeWp4cTdOTlBvQ3cxQWFBQ2FzUVRkX093TUJERzZ5LUtDdXBQMnNZSHlVUkYtV1RKNzhQSDF3ME9jejl1Nkg1RTRrQmtseU1jRlpGdEFhUGM4VmpDV1pxOEhaaUpaa3hmRi1mWUVsSXB3ZXprZEZkc2dCZENERUh2dlVGNGdHSFEzaVFaYklyTHNjTTlCaDUwemNibmNxRFA2V1YzSWdrQVpSY1ZLNmRlbU0wNkl2b1JaX1NNT0ZMeFVxa2VCLWZGRWl0NjJ3SU5n?oc=5
 
 Research & education only. Not investment advice.
 
