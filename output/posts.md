@@ -1,4 +1,4 @@
-# Ripple posts — 2026-12-26 17:40 UTC
+# Ripple posts — 2026-12-26 21:48 UTC
 
 ## Dollar Slips as Stocks Rally and Crude Prices Fall
 
@@ -252,11 +252,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Crude Check: Bears thwart recovery
+## Oil prices steady as Iran fears ease
 
 ### Post
 
-🌊 The news: Crude Check: Bears thwart recovery
+🌊 The news: Oil prices steady as Iran fears ease
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -273,8 +273,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Crude Check: Bears thwart recovery
-Source: BusinessLine
+📰 Oil prices steady as Iran fears ease
+Source: Business Recorder
 
 ◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
 ◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
@@ -282,7 +282,7 @@ Source: BusinessLine
 ◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMiugFBVV95cUxQYl9CdHVkenU3Q3p6bG9oR0dkMFdRSFdJUXlma19ZTmtucm9xdXhSbTlfeEF3eGVSYldRdXdXdXRoM2pVZWVpZGdqNEVWUlozdC14ZlZpbWJpTHJja0h5eFZtUEE2MXIydE16RTdCWGFUMGVvNGd2MEo5VnpTZE80V21jN25ST2xKSXphdWdyMU41T0FtRm85MTF6UDNaYmRwaTdEUldIcGV1eVZQb0dWNm5EY0xoeVlaSlHSAcABQVVfeXFMTVNHQzZ2UzhpbnpoSFRLaF95RlJxNDBuV0Z1WEpJbUg2TnNXMWlFdW8xRWtQWm5wQWJVYkE2YWJ3d05PVFk1QzY5UjBGQjFrX2pLYUVVcTJGLVg5dUJPelRlZHJjbmszeDZiek1RczVIaHVlNHhrb0llMU43dUg4WWE4TGo0VnZvMTNOd3Ric0dmRm1PTHRSNlJULTJJcWZfVnV3dmVUYkhDQlhoWExwM2hkeTl4Z0JTdUlPa2Q1QlZB?oc=5
+https://news.google.com/rss/articles/CBMiggFBVV95cUxPVDlSTk5YZFZ0ZGlPZDM5TTZRUVpLYXdjNU5lZHQ4aGZXR1l3YVNsTW9SbG9XRWxHVVBnWDZfbE9ucF9oUkRHdlhLTHdqZVFEeG5pNHNXZXBQVGhpbkZZSHppU1hFWWxzM1o1S0pHOEptT0FDUTJxclY5bE0yRmx4LWNR0gFWQVVfeXFMT2FMeXllSVd1OHd4Ri1CZXRRRUJ2VDhXRVBYdmw4SmF1dkhVb3l3bFo4M2dtdDlFNXpuNDc5UHdmQW1RQTNxMXVWM29lQjNiZVdJaVVmVmc?oc=5
 
 Research & education only. Not investment advice.
 
