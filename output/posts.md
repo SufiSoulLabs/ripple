@@ -1,4 +1,4 @@
-# Ripple posts — 2026-12-26 01:10 UTC
+# Ripple posts — 2026-12-26 07:15 UTC
 
 ## Sensex Sheds 376 Points, Nifty Slips Below 25,570 As Crude Prices Rise
 
@@ -287,11 +287,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## US stocks move notably higher amid sharp pullback by oil prices
+## ‘World on tenterhooks’: Oil prices could ease in 2027 but volatility to persist—S&P Global Energy
 
 ### Post
 
-🌊 The news: US stocks move notably higher amid sharp pullback by oil prices
+🌊 The news: ‘World on tenterhooks’: Oil prices could ease in 2027 but volatility to persist—S&P Global Energy
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -299,7 +299,7 @@ Crude oil price → Indian rupee strength → TCS
 • India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
 • IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
 
-Also in the ripple: Indian Oil ◆, BPCL ◆, HPCL ◆, ONGC ◆
+Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
 
 ▲ possible tailwind ▼ possible headwind ◆ exposed
 Research & education only. Not investment advice.
@@ -308,34 +308,35 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 US stocks move notably higher amid sharp pullback by oil prices
-Source: Yahoo Finance
+📰 ‘World on tenterhooks’: Oil prices could ease in 2027 but volatility to persist—S&P Global Energy
+Source: ThePrint
 
-◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
-◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
-◆ HPCL (NSE:HINDPETRO) [IN] — exposed, via Crude oil price
-◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
-◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
+▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
+▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
+▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
+▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
+▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMimgFBVV95cUxPbVVwR3BLdE5tTExHbmtpenhxQVNXMFNGdTdjdXdRaWZDaWtxSHB5M2tNU1JPMVZkcGY2RDJMeXVxSk5RQVh0RERwdjVfTXBRUGluX251VjJvd3F1eHo5WkdjRU1icWFENDZXQm1KVTZmYmZKWUx4QWhKbzlWSWFwZFpVU3EyT19YbUVDY0pJTmlRTHVnNnp5VTJB?oc=5
+https://news.google.com/rss/articles/CBMiygFBVV95cUxPd2RNNi1FNHpVOFFacnBtSGN5RVc3cmJsRGc5RG5MRktKaUNOM29aSUJzZU90ZDlack9CMVVtUDJrOTlyUEFsVW02ZUs1R0lFREZBNXN3MU5ZZXpSbkdlUTdMcDc5Tko0Zy10N0Q3cGNRdnotOW5iWGtELXJzay1WeS0xbkZ2REhEMVY3X2RoMDhTSFIxMktfODdMNnVJVDFJdnVTaWNIcEhVVW9GUmhJejMzbTRvTEVaUy1YdHpScnVWVUozYkI0TDh30gHPAUFVX3lxTE90Nl9OdXpXTXEzU1RiYXdqc1B4Q2V5aGh2OFNJLUNSTE5GbXUzbDEzc1JmeHZJTFNNLXkyTlpYSWZ2TF9DZlZvVDhnNW8yeXFZMW4xMHV3aGRRSnRTQkVqQ09xdjJycHpQaEQwdWVXdTJ3M2JvRTI5bEloX1JwcjFWRTI5c3NsMzlOWXMxbEdDMUctelBGVXhCZUxPZHpMSFJselduU1JiX2NPU2dSS2kxTmFGN1FmUjRQVm4xb3l2N1RpRDYyR09IQ2tBM2tQYw?oc=5
 
 Research & education only. Not investment advice.
 
 ---
 
-## The order marked the third time President Marcos suspended the excise taxes on LPG and kerosene to provide relief to sectors affected by high global crude oil prices. https://tinyurl.com/3vnyt9n4
+## Russia, China veto UN resolution on reopening Strait of Hormuz
 
 ### Post
 
-🌊 The news: The order marked the third time President Marcos suspended the excise taxes on LPG and kerosene to provide relief to sectors affected by high global crude oil prices. https://tinyurl.com/3vnyt9n4
+🌊 The news: Russia, China veto UN resolution on reopening Strait of Hormuz
 
 The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
+Strait of Hormuz tension → Crude oil price → Indian rupee strength → TCS
 
+• About a fifth of the world's oil passes through the Strait of Hormuz.
 • India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
 • IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
 
-Also in the ripple: Indian Oil ◆, BPCL ◆, HPCL ◆, ONGC ◆
+Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
 
 ▲ possible tailwind ▼ possible headwind ◆ exposed
 Research & education only. Not investment advice.
@@ -344,16 +345,16 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 The order marked the third time President Marcos suspended the excise taxes on LPG and kerosene to provide relief to sectors affected by high global crude oil prices. https://tinyurl.com/3vnyt9n4
-Source: Facebook
+📰 Russia, China veto UN resolution on reopening Strait of Hormuz
+Source: New Age BD
 
-◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
-◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
-◆ HPCL (NSE:HINDPETRO) [IN] — exposed, via Crude oil price
-◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
-◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Strait of Hormuz tension → Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
 
-https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMXNYcUdDMGpNWXBfajRLd2NRNnFpaUo1MGxvUWZHalVWaFdHWmlIZ3JYREFtblFlaDNtSEtDbm1QZS1Ua3dVN01NWlhpUXVxNFpuM204WDlLd2NPTm55YllxVW5KU2tUTWZ2anNZMzhFNmNlYlJQTnpYZ2psWWx0eWh6MmNTYXdRLVFMSFUwVG1meEZPV2NWTGg3MDFPZHZnTFJCWDhSLVZ4UU5WWmxzcGg3VEJhOXE2N1R4WnpEWUFFUXpncWxlRXRNeUNxZTZORXNtUHFlTEtjam80dHc?oc=5
+https://news.google.com/rss/articles/CBMigAFBVV95cUxQcGNXbFQyOGJBMldUaFZDcElpTzZLRzVJT0VFRDlTR250VjBWX2xsbmZnSWt1dGhnRWZRYXNwU2htT0gtdllPb3paTGN2dDFqOXNObHhHcHV3bGRidXZ6U1JCYzFtX0pjbWdjTTNOMVhCajRfZlB0SjdVdmpQZVp2eA?oc=5
 
 Research & education only. Not investment advice.
 
