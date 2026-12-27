@@ -1,4 +1,4 @@
-# Ripple posts — 2026-12-27 13:15 UTC
+# Ripple posts — 2026-12-27 19:46 UTC
 
 ## Sensex, Nifty Extend Losses as Rising Oil Prices Weigh on Investor Sentiment
 
@@ -216,6 +216,79 @@ Research & education only. Not investment advice.
 
 ---
 
+## WTI Crude Oil Holds Near $80 as Holiday Liquidity Fades
+
+### Post
+
+🌊 The news: WTI Crude Oil Holds Near $80 as Holiday Liquidity Fades
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ◆, BPCL ◆, HPCL ◆, ONGC ◆
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 WTI Crude Oil Holds Near $80 as Holiday Liquidity Fades
+Source: dailyforex.com
+
+◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
+◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
+◆ HPCL (NSE:HINDPETRO) [IN] — exposed, via Crude oil price
+◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
+◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
+
+https://www.dailyforex.com/forex-technical-analysis/2026/12/28-to-01-01-2027-wti-crude-oil-weekly-forecast/253183
+
+Research & education only. Not investment advice.
+
+---
+
+## Iran Claims 4 Oil Tankers Exploded After Hitting Naval Mines In Strait Of Hormuz ; Vows Round - The - Clock Missile , Drone Production
+
+### Post
+
+🌊 The news: Iran Claims 4 Oil Tankers Exploded After Hitting Naval Mines In Strait Of Hormuz ; Vows Round - The - Clock Missile , Drone Production
+
+The hidden link nobody's talking about:
+Strait of Hormuz tension → Crude oil price → Indian rupee strength → TCS
+
+• About a fifth of the world's oil passes through the Strait of Hormuz.
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Iran Claims 4 Oil Tankers Exploded After Hitting Naval Mines In Strait Of Hormuz ; Vows Round - The - Clock Missile , Drone Production
+Source: freepressjournal.in
+
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Strait of Hormuz tension → Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
+
+https://www.freepressjournal.in/world/iran-claims-4-oil-tankers-exploded-after-hitting-naval-mines-in-strait-of-hormuz-vows-round-the-clock-missile-drone-production
+
+Research & education only. Not investment advice.
+
+---
+
 ## Oil Price Today: Brent Falls 3.5% to $90.65 as Trump Cools Iran Fears: What It Means for Petrol Prices
 
 ### Post
@@ -283,79 +356,6 @@ Source: Facebook
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
 https://news.google.com/rss/articles/CBMi3gFBVV95cUxOMXNYcUdDMGpNWXBfajRLd2NRNnFpaUo1MGxvUWZHalVWaFdHWmlIZ3JYREFtblFlaDNtSEtDbm1QZS1Ua3dVN01NWlhpUXVxNFpuM204WDlLd2NPTm55YllxVW5KU2tUTWZ2anNZMzhFNmNlYlJQTnpYZ2psWWx0eWh6MmNTYXdRLVFMSFUwVG1meEZPV2NWTGg3MDFPZHZnTFJCWDhSLVZ4UU5WWmxzcGg3VEJhOXE2N1R4WnpEWUFFUXpncWxlRXRNeUNxZTZORXNtUHFlTEtjam80dHc?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand
-
-### Post
-
-🌊 The news: Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ◆, BPCL ◆, HPCL ◆, ONGC ◆
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand
-Source: FXEmpire
-
-◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
-◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
-◆ HPCL (NSE:HINDPETRO) [IN] — exposed, via Crude oil price
-◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
-◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
-
-https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0JQSk80NDBaOXlkTnNiMUNhUVhrRHNzN3lFUU5ya2g3bHEwM2NPZHRQZ2UwMFZ2VFFqekxoRDcxbzVfSGhuZFEzVnpTTjhCdjgzT0Q3T1pVX29ZSWFoa0hiMHF0ajdoLWpzbmZqTFkxUHlvWjBrODdpTFlsOVJrMy03aEhPT2R0aWlpWlRLZFFiejhDa0tQbTRlMmpPOXVmTTlTOUpESVFTbm8?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Qatar resells US LNG amid disruptions in Strait of Hormuz — Jerusalem Post
-
-### Post
-
-🌊 The news: Qatar resells US LNG amid disruptions in Strait of Hormuz — Jerusalem Post
-
-The hidden link nobody's talking about:
-Strait of Hormuz tension → Crude oil price → Indian rupee strength → TCS
-
-• About a fifth of the world's oil passes through the Strait of Hormuz.
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Qatar resells US LNG amid disruptions in Strait of Hormuz — Jerusalem Post
-Source: UA.NEWS
-
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Strait of Hormuz tension → Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Strait of Hormuz tension → Crude oil price
-
-https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkRhZUNTU3AwcFVjdURTOG9aeElPalhDdm1yQUg1N3drZVg2Ni1yM2dlcjdweDQteUlEM1JYVWNwR0kwMXhHS2lhcE52VzRvRHZySS1nS3I0c1JsOHJnN2RlMDNMcHhXZWQ5YTZ2NUEwTDJ1WTBiRU5rOTJZdmlOeDVfSVY1LW5iZGpjZl8xVmFoVEdYcDBMaUVuUjRub3pvamZCd0JNWnBPeHpkZDlBOA?oc=5
 
 Research & education only. Not investment advice.
 
