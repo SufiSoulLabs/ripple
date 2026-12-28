@@ -1,4 +1,4 @@
-# Ripple posts — 2026-12-28 08:04 UTC
+# Ripple posts — 2026-12-28 11:28 UTC
 
 ## Sensex Sheds 376 Points, Nifty Slips Below 25,570 As Crude Prices Rise
 
@@ -288,11 +288,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Chin Teck Plantations expects crude palm oil prices to stay elevated
+## Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand
 
 ### Post
 
-🌊 The news: Chin Teck Plantations expects crude palm oil prices to stay elevated
+🌊 The news: Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -309,8 +309,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Chin Teck Plantations expects crude palm oil prices to stay elevated
-Source: The Star
+📰 Crude Oil Faces a Bearish 2027 as Supply Outpaces Demand
+Source: FXEmpire
 
 ◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
 ◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
@@ -318,17 +318,17 @@ Source: The Star
 ◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMiyAFBVV95cUxNUXFUN2x0ZUlLYWxNU0RHNkxGdlRLTTNQQy1wOTRHbGNrRlRXc2cwT0hGcW1kTGgtMFVWdkk3T3VEVGdYZ1Z5T2lSUWZ2QTYyTVZtX0dvVThRU2tQMzVvWUxfOWE5X0d1WlRhWWFMV0tyUkZQcHFSX1VrRnFfX2duRlNfZW5tZlpOU0xyMTRYUFZRZ3hvVjlYdDE2WjR3dy1GSDNuQjNaOUw0MGlpeGozRjNJODByZWlVQlk2STlCdmRpYVE2MXJMNA?oc=5
+https://news.google.com/rss/articles/CBMiqwFBVV95cUxOd0JQSk80NDBaOXlkTnNiMUNhUVhrRHNzN3lFUU5ya2g3bHEwM2NPZHRQZ2UwMFZ2VFFqekxoRDcxbzVfSGhuZFEzVnpTTjhCdjgzT0Q3T1pVX29ZSWFoa0hiMHF0ajdoLWpzbmZqTFkxUHlvWjBrODdpTFlsOVJrMy03aEhPT2R0aWlpWlRLZFFiejhDa0tQbTRlMmpPOXVmTTlTOUpESVFTbm8?oc=5
 
 Research & education only. Not investment advice.
 
 ---
 
-## Oil prices on mixed movement this week
+## Oil Price Today: Brent Falls 3.5% to $90.65 as Trump Cools Iran Fears: What It Means for Petrol Prices
 
 ### Post
 
-🌊 The news: Oil prices on mixed movement this week
+🌊 The news: Oil Price Today: Brent Falls 3.5% to $90.65 as Trump Cools Iran Fears: What It Means for Petrol Prices
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -345,8 +345,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Oil prices on mixed movement this week
-Source: Philippine News Agency
+📰 Oil Price Today: Brent Falls 3.5% to $90.65 as Trump Cools Iran Fears: What It Means for Petrol Prices
+Source: BBN Times
 
 ◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
 ◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
@@ -354,7 +354,7 @@ Source: Philippine News Agency
 ◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMieEFVX3lxTFAybUQtNEw2eXpzRkg4NVZQTmR2SXhySWRmd2pGQ1NyS2JlUjM1QkxIQmV3eWxxY3phYzBWNnhQRjhVRk9GTUR2VHRsZFNZMDVZU3NFeFExcGtNZGRobkdzd3JKdjdTZDU5VEpPWWdUYWlET0h2T3c2dQ?oc=5
+https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNmV1NWdsSy1UdVd2LUtPZEsydnljSTU0V2Q5a3czSjVpYnhwSlJVV3NMU3Y4NGkwZjV0TUR6Q1JaWExWRVA0Mm1wSmo3Mk1VMk9FWUdiLXRJWm9UbC1LdFc5SE50dE9UZTd5aUdWbGUyblZwR01MZ3A5MkZGU0wzT2tFLUk3bmRw?oc=5
 
 Research & education only. Not investment advice.
 
