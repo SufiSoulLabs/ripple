@@ -1,4 +1,4 @@
-# Ripple posts — 2026-12-29 07:04 UTC
+# Ripple posts — 2026-12-29 08:18 UTC
 
 ## Crude Oil Prices Decline on US-Iran Peace Hopes and Dollar Strength
 
@@ -72,6 +72,42 @@ Research & education only. Not investment advice.
 
 ---
 
+## Oil prices rise as Hormuz tanker attacks revive supply concerns
+
+### Post
+
+🌊 The news: Oil prices rise as Hormuz tanker attacks revive supply concerns
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Oil prices rise as Hormuz tanker attacks revive supply concerns
+Source: Reuters
+
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
 ## Phillips 66 Faces $900 Million Loss as Iran Crisis Lifts Oil Prices
 
 ### Post
@@ -108,11 +144,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Oil Prices Rise After Two Tankers Are Attacked Near Hormuz
+## Brent crude climbs to $91.29 as global oil prices rise
 
 ### Post
 
-🌊 The news: Oil Prices Rise After Two Tankers Are Attacked Near Hormuz
+🌊 The news: Brent crude climbs to $91.29 as global oil prices rise
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -129,8 +165,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Oil Prices Rise After Two Tankers Are Attacked Near Hormuz
-Source: www.tokenpost.com
+📰 Brent crude climbs to $91.29 as global oil prices rise
+Source: AzerNews
 
 ▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
 ▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
@@ -138,7 +174,7 @@ Source: www.tokenpost.com
 ▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMiWkFVX3lxTE5TN1Z2bDVuRDZabEhDM0I4M3N2NTRWWWYwREZHVnM5VGZiSlFGckQxeWJVRUViNTNWZjBnU3NLbFF1SlBsX0VoMkFmanZ0N1o0Vm1PZ0czVEVyQQ?oc=5
+https://news.google.com/rss/articles/CBMiW0FVX3lxTE5DLXhtcUhjMWVyTFBRc3YtVGNxS2lESUZEN213SGY4R0pVYnB4TjVCc2ctSmU1anp0UnNhc1Bsc25qeEozRG9LN1RKdGNrOGlrSC1oUUsyekdTRnM?oc=5
 
 Research & education only. Not investment advice.
 
@@ -180,11 +216,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Oil Prices Rise Amid Cuba Attacks, Strategic Petroleum Reserves Hit Historic Lows, Energy Majors Head For Third Week Of Gains
+## Oil prices fall as gains from U.S. strike on Cuba fade
 
 ### Post
 
-🌊 The news: Oil Prices Rise Amid Cuba Attacks, Strategic Petroleum Reserves Hit Historic Lows, Energy Majors Head For Third Week Of Gains
+🌊 The news: Oil prices fall as gains from U.S. strike on Cuba fade
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -192,7 +228,7 @@ Crude oil price → Indian rupee strength → TCS
 • India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
 • IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
 
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
 
 ▲ possible tailwind ▼ possible headwind ◆ exposed
 Research & education only. Not investment advice.
@@ -201,16 +237,16 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Oil Prices Rise Amid Cuba Attacks, Strategic Petroleum Reserves Hit Historic Lows, Energy Majors Head For Third Week Of Gains
-Source: Yahoo Finance
+📰 Oil prices fall as gains from U.S. strike on Cuba fade
+Source: سانا
 
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
+▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
+▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
+▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
+▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
+▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMiigFBVV95cUxNZmMwYzVna1VSNlRTbDVGdGg4Z1h4M1JfazNfcFE3QmFOeTZzc1JoakRXOElydjVmcWVDbUVtb1lxT3lUZ293M0R4TlBuc1B3akhiTWw3VDFVN0FEaVlCTDZBNFFxczhZZ0ZRZk04ZnJJaU5kdkU4MzZmUlAwZ01CSUJKWFN4SnZDOVE?oc=5
+https://news.google.com/rss/articles/CBMiTEFVX3lxTE8wbnVYU3FxUFJJU2R3U2tsSHI5YUV5a0xfaXlJQzgwOUxIVFhFc3dpQWxDR2VNM1pHaWVURzgwRFg3MjFIRXlZeC1NYjQ?oc=5
 
 Research & education only. Not investment advice.
 
@@ -288,47 +324,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Crude Oil Prices Fall as US Inventory Build, Supply Glut Fears Weigh
+## How the Iran War Is Disrupting Global Oil and Gas Supply
 
 ### Post
 
-🌊 The news: Crude Oil Prices Fall as US Inventory Build, Supply Glut Fears Weigh
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Crude Oil Prices Fall as US Inventory Build, Supply Glut Fears Weigh
-Source: APAC Media
-
-▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
-▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
-▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
-▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
-▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMimwFBVV95cUxNMkNVaFFUSy1xY2hTdjNLNm42c2ZlV2VrNWxOTkZuaTFRb2tVS2wxemRmZGhsRERWcEdHT1AwNlI1YXpFSlpVUGpFeHhTNC1qcjFCdWJkY3ZHNWZsSWJ2QXMtUEVTSXgzWDNwM0pJMTVGVXgyWTRaYUEybHpVSWJFRmxYdXNlUExiNDhPcXN6SEk5OFhzYmI4RVNoSQ?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank
-
-### Post
-
-🌊 The news: RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank
+🌊 The news: How the Iran War Is Disrupting Global Oil and Gas Supply
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -345,7 +345,7 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 RANKED: The Top Crude Oil Producers in 2025 – Visual Capitalist – See How Countries Rank
+📰 How the Iran War Is Disrupting Global Oil and Gas Supply
 Source: EnergyNow.com
 
 ◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
@@ -354,7 +354,7 @@ Source: EnergyNow.com
 ◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMilgFBVV95cUxQc043cHk1ZjIxLWc2RVJUX2p1NnRHMmpRamNpNkVJNTBkNjliR1Z4amtCdkdVUzkzUnBRQ2ZpWFhHdGRUUWtybzFieTY2ek9qazdPaG5Ec0d3akx6a24wMlYzaDdnbjZrbmNVdTdZdXZSYlhGTVFUOHJoTGZhQ1RJR2tyaDNGckF0OWM0QW1ta2lVbnFoOFE?oc=5
+https://news.google.com/rss/articles/CBMikAFBVV95cUxPR29RUm5jb3E5SjlCOE1kS0lVY3lmVlpMWkFxUUdfTHNUUkJUNDlwbFVLeXN1RDcwRE5oNVI0NW9XVzFjaWdobF9Dalo4SWUzbk91V3M5aEhxUm1KSzNUbDc5SzlhdE5TalZTWGxiTVhzVFJUY3BZRXNrbDZBTWtqdENiNGRRZUpfc0ZpdWZCV0I?oc=5
 
 Research & education only. Not investment advice.
 
