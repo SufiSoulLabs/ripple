@@ -1,4 +1,4 @@
-# Ripple posts — 2026-12-30 06:23 UTC
+# Ripple posts — 2026-12-30 07:53 UTC
 
 ## Oil Prices Rise After Ship Attacks, US-Iran Talks Deadlock
 
@@ -31,6 +31,42 @@ Source: EnergyNow.com
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
 https://news.google.com/rss/articles/CBMikgFBVV95cUxPSXFwRjliNjJSakhhNDA1YlQ3S20zRG82UUhOMnhxanFONHdpT09sWlVGb3Q4RmRqbTBzSWg4RVVKb3piREVQUjI1cFphaVpiQi03Y1IyMFRWMmkwOEc2RVN0bF9jajNiYWdHWU84SGcycGwzY2N2czV0NHJhOHlrc3JfSXMtYTQzS3dBLTZhN3FHdw?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## Oil prices drop more than 1% as US inventories increase
+
+### Post
+
+🌊 The news: Oil prices drop more than 1% as US inventories increase
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Oil prices drop more than 1% as US inventories increase
+Source: The National
+
+▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
+▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
+▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
+▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
+▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMitAFBVV95cUxOT0QtOUY5N1RtVmxNb0otVWtZdWRqOHgxVWpfQ0pNZFMzamFnRzBBR1BqeVVMTmctVk1zNHNvbGxDTTdFcE45amVFYzJZaFE2ZllhbG1nX19ka1dIU1JDNlNDM21Idjd4eDBUWGVPQ2s0cFhFV2ViQVdFR0phUWtKMVhLSjByejZrY0ZmUFh6anFuVkhGZXVNSnRITzgyUlA1TzZVWEpHOFhOSHVub29hZHh6Zms?oc=5
 
 Research & education only. Not investment advice.
 
@@ -211,42 +247,6 @@ Source: EnergyNow.com
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
 https://news.google.com/rss/articles/CBMikgFBVV95cUxPSXFwRjliNjJSakhhNDA1YlQ3S20zRG82UUhOMnhxanFONHdpT09sWlVGb3Q4RmRqbTBzSWg4RVVKb3piREVQUjI1cFphaVpiQi03Y1IyMFRWMmkwOEc2RVN0bF9jajNiYWdHWU84SGcycGwzY2N2czV0NHJhOHlrc3JfSXMtYTQzS3dBLTZhN3FHdw?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## WTI declines below $78.00 as US crude stockpiles surge despite Saudi attacks, Cuba tensions
-
-### Post
-
-🌊 The news: WTI declines below $78.00 as US crude stockpiles surge despite Saudi attacks, Cuba tensions
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▲, BPCL ▲, HPCL ▲, ONGC ▼
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 WTI declines below $78.00 as US crude stockpiles surge despite Saudi attacks, Cuba tensions
-Source: FXStreet
-
-▲ Indian Oil (NSE:IOC) [IN] — tailwind, via Crude oil price
-▲ BPCL (NSE:BPCL) [IN] — tailwind, via Crude oil price
-▲ HPCL (NSE:HINDPETRO) [IN] — tailwind, via Crude oil price
-▼ ONGC (NSE:ONGC) [IN] — headwind, via Crude oil price
-▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMiywFBVV95cUxNNnBPeUFMZjdqejJ6aVg3eW9yOXBYZGh6YjZ2R1ZiRC1jRk5GdTd2TlhESGxHVW52c1Flekp2Ri1YQkJPSWpCOWNDTHc2bG1veEpWdE5fdldSWGdEVDBiY0NYVTE5Qzk4U09STlJoVjEzM2R1aHpzRVA1eUVVaXVJY3cySlpxN2ZOeWZja1h1ZXlhTDU4aDJmVzZxX3NNLVpnVXVzOHB6NDdYaEQ5amRhOWZacVdzU3YydVFWZnZfUE1LSC1XX1dOa2dxTQ?oc=5
 
 Research & education only. Not investment advice.
 

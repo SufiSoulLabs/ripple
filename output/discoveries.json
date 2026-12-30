@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T08:20:33.417063+00:00",
+ "generated": "2026-12-30T07:55:40.589121+00:00",
  "symbols_priced": 40,
  "price_errors": 0,
  "discoveries": [
@@ -9,33 +9,33 @@
    "leader_market": "US",
    "follower_market": "IN",
    "r": 0.498,
-   "t": 12.71,
-   "n": 492,
-   "beta": 0.312,
+   "t": 12.74,
+   "n": 493,
+   "beta": 0.3122,
    "halves_t": [
     5.14,
-    10.67
+    10.71
    ],
    "in_map": true,
    "same_sector": false,
-   "sentence": "When Accenture rises 1%, Infosys tends to outperform its market by about 31.20% the next trading day (and the reverse when it falls)."
+   "sentence": "When Accenture rises 1%, Infosys tends to outperform its market by about 31.22% the next trading day (and the reverse when it falls)."
   },
   {
    "leader": "Accenture",
    "follower": "TCS",
    "leader_market": "US",
    "follower_market": "IN",
-   "r": 0.36,
-   "t": 8.54,
-   "n": 492,
-   "beta": 0.2054,
+   "r": 0.361,
+   "t": 8.57,
+   "n": 493,
+   "beta": 0.2061,
    "halves_t": [
     2.32,
-    7.31
+    7.34
    ],
    "in_map": true,
    "same_sector": false,
-   "sentence": "When Accenture rises 1%, TCS tends to outperform its market by about 20.54% the next trading day (and the reverse when it falls)."
+   "sentence": "When Accenture rises 1%, TCS tends to outperform its market by about 20.61% the next trading day (and the reverse when it falls)."
   },
   {
    "leader": "Accenture",
@@ -43,16 +43,16 @@
    "leader_market": "US",
    "follower_market": "IN",
    "r": 0.313,
-   "t": 7.28,
-   "n": 492,
-   "beta": 0.1798,
+   "t": 7.31,
+   "n": 493,
+   "beta": 0.1801,
    "halves_t": [
     4.93,
-    5.44
+    5.47
    ],
    "in_map": true,
    "same_sector": false,
-   "sentence": "When Accenture rises 1%, Wipro tends to outperform its market by about 17.98% the next trading day (and the reverse when it falls)."
+   "sentence": "When Accenture rises 1%, Wipro tends to outperform its market by about 18.01% the next trading day (and the reverse when it falls)."
   },
   {
    "leader": "Accenture",
@@ -60,16 +60,16 @@
    "leader_market": "US",
    "follower_market": "IN",
    "r": 0.296,
-   "t": 6.85,
+   "t": 6.87,
    "n": 492,
-   "beta": 0.1801,
+   "beta": 0.1806,
    "halves_t": [
     2.93,
-    5.62
+    5.64
    ],
    "in_map": true,
    "same_sector": false,
-   "sentence": "When Accenture rises 1%, Tech Mahindra tends to outperform its market by about 18.01% the next trading day (and the reverse when it falls)."
+   "sentence": "When Accenture rises 1%, Tech Mahindra tends to outperform its market by about 18.06% the next trading day (and the reverse when it falls)."
   },
   {
    "leader": "Aluminium price",
@@ -78,15 +78,15 @@
    "follower_market": "IN",
    "r": 0.289,
    "t": 6.69,
-   "n": 492,
-   "beta": 0.3004,
+   "n": 493,
+   "beta": 0.3006,
    "halves_t": [
     6.65,
     3.76
    ],
    "in_map": true,
    "same_sector": false,
-   "sentence": "When Aluminium price rises 1%, Hindalco tends to outperform its market by about 30.04% the next trading day (and the reverse when it falls)."
+   "sentence": "When Aluminium price rises 1%, Hindalco tends to outperform its market by about 30.06% the next trading day (and the reverse when it falls)."
   },
   {
    "leader": "Crude oil price",
@@ -94,12 +94,12 @@
    "leader_market": "Global",
    "follower_market": "IN",
    "r": 0.265,
-   "t": 6.08,
-   "n": 492,
+   "t": 6.09,
+   "n": 493,
    "beta": 0.1449,
    "halves_t": [
     5.78,
-    3.88
+    3.89
    ],
    "in_map": true,
    "same_sector": false,
@@ -110,17 +110,17 @@
    "follower": "IndiGo (InterGlobe Aviation)",
    "leader_market": "Global",
    "follower_market": "IN",
-   "r": -0.193,
-   "t": -4.36,
-   "n": 491,
-   "beta": -0.1082,
+   "r": -0.194,
+   "t": -4.37,
+   "n": 493,
+   "beta": -0.1084,
    "halves_t": [
     -2.02,
-    -3.85
+    -3.86
    ],
    "in_map": true,
    "same_sector": false,
-   "sentence": "When Crude oil price rises 1%, IndiGo (InterGlobe Aviation) tends to underperform its market by about 10.82% the next trading day (and the reverse when it falls)."
+   "sentence": "When Crude oil price rises 1%, IndiGo (InterGlobe Aviation) tends to underperform its market by about 10.84% the next trading day (and the reverse when it falls)."
   }
  ],
  "map_check": [
@@ -129,9 +129,9 @@
    "to": "TSMC",
    "expected": 1,
    "measured": 1,
-   "t": 17.57,
+   "t": 17.6,
    "r": 0.619,
-   "n": 499,
+   "n": 500,
    "timing": "same day",
    "status": "confirmed",
    "why": "TSMC manufactures Nvidia's chips"
@@ -141,9 +141,9 @@
    "to": "Infosys",
    "expected": 1,
    "measured": 1,
-   "t": 12.71,
+   "t": 12.74,
    "r": 0.498,
-   "n": 492,
+   "n": 493,
    "timing": "next day",
    "status": "confirmed",
    "why": "Accenture's results and guidance are a closely watched read-through for Indian IT demand"
@@ -153,9 +153,9 @@
    "to": "Gold price",
    "expected": -1,
    "measured": -1,
-   "t": -8.94,
-   "r": -0.371,
-   "n": 501,
+   "t": -8.97,
+   "r": -0.372,
+   "n": 502,
    "timing": "same day",
    "status": "confirmed",
    "why": "Gold is priced in dollars and often moves against it"
@@ -165,9 +165,9 @@
    "to": "TCS",
    "expected": 1,
    "measured": 1,
-   "t": 8.54,
-   "r": 0.36,
-   "n": 492,
+   "t": 8.57,
+   "r": 0.361,
+   "n": 493,
    "timing": "next day",
    "status": "confirmed",
    "why": "Accenture's results and guidance are a closely watched read-through for Indian IT demand"
@@ -177,9 +177,9 @@
    "to": "HCLTech",
    "expected": 1,
    "measured": 1,
-   "t": 7.39,
+   "t": 7.42,
    "r": 0.317,
-   "n": 492,
+   "n": 493,
    "timing": "next day",
    "status": "confirmed",
    "why": "Accenture's results and guidance are a closely watched read-through for Indian IT demand"
@@ -189,9 +189,9 @@
    "to": "Wipro",
    "expected": 1,
    "measured": 1,
-   "t": 7.28,
+   "t": 7.31,
    "r": 0.313,
-   "n": 492,
+   "n": 493,
    "timing": "next day",
    "status": "confirmed",
    "why": "Accenture's results and guidance are a closely watched read-through for Indian IT demand"
@@ -201,9 +201,9 @@
    "to": "Hindalco",
    "expected": 1,
    "measured": 1,
-   "t": 6.99,
-   "r": 0.306,
-   "n": 475,
+   "t": 7.07,
+   "r": 0.308,
+   "n": 477,
    "timing": "same day",
    "status": "confirmed",
    "why": "Hindalco is a major aluminium producer"
@@ -213,7 +213,7 @@
    "to": "Tech Mahindra",
    "expected": 1,
    "measured": 1,
-   "t": 6.85,
+   "t": 6.87,
    "r": 0.296,
    "n": 492,
    "timing": "next day",
@@ -225,9 +225,9 @@
    "to": "IndiGo (InterGlobe Aviation)",
    "expected": -1,
    "measured": -1,
-   "t": -6.74,
+   "t": -6.77,
    "r": -0.296,
-   "n": 476,
+   "n": 478,
    "timing": "same day",
    "status": "confirmed",
    "why": "Jet fuel is an airline's single biggest cost"
@@ -237,9 +237,9 @@
    "to": "ONGC",
    "expected": 1,
    "measured": 1,
-   "t": 6.08,
+   "t": 6.09,
    "r": 0.265,
-   "n": 492,
+   "n": 493,
    "timing": "next day",
    "status": "confirmed",
    "why": "As an oil producer, ONGC earns more when crude is higher"
@@ -249,9 +249,9 @@
    "to": "Indian rupee strength",
    "expected": -1,
    "measured": -1,
-   "t": -5.18,
+   "t": -5.19,
    "r": -0.239,
-   "n": 445,
+   "n": 446,
    "timing": "same day",
    "status": "confirmed",
    "why": "India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee"
@@ -261,9 +261,9 @@
    "to": "HPCL",
    "expected": -1,
    "measured": -1,
-   "t": -4.37,
+   "t": -4.39,
    "r": -0.197,
-   "n": 476,
+   "n": 478,
    "timing": "same day",
    "status": "confirmed",
    "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
@@ -273,9 +273,9 @@
    "to": "Indian Oil",
    "expected": -1,
    "measured": -1,
-   "t": -4.02,
-   "r": -0.182,
-   "n": 477,
+   "t": -4.0,
+   "r": -0.18,
+   "n": 478,
    "timing": "same day",
    "status": "confirmed",
    "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
@@ -285,9 +285,9 @@
    "to": "BPCL",
    "expected": -1,
    "measured": -1,
-   "t": -3.28,
+   "t": -3.29,
    "r": -0.149,
-   "n": 476,
+   "n": 477,
    "timing": "same day",
    "status": "confirmed",
    "why": "Fuel retailers' margins shrink when crude rises faster than pump prices"
@@ -297,9 +297,9 @@
    "to": "Indian rupee strength",
    "expected": -1,
    "measured": -1,
-   "t": -2.96,
-   "r": -0.139,
-   "n": 446,
+   "t": -3.03,
+   "r": -0.142,
+   "n": 447,
    "timing": "same day",
    "status": "confirmed",
    "why": "A stronger dollar usually means a weaker rupee"
@@ -309,9 +309,9 @@
    "to": "HPCL",
    "expected": 1,
    "measured": 1,
-   "t": 2.49,
-   "r": 0.119,
-   "n": 434,
+   "t": 2.48,
+   "r": 0.118,
+   "n": 436,
    "timing": "same day",
    "status": "confirmed",
    "why": "A stronger rupee makes imported crude cheaper"
@@ -321,9 +321,9 @@
    "to": "Sun Pharma",
    "expected": -1,
    "measured": -1,
-   "t": -2.48,
-   "r": -0.119,
-   "n": 434,
+   "t": -2.42,
+   "r": -0.115,
+   "n": 436,
    "timing": "same day",
    "status": "confirmed",
    "why": "Pharma exporters earn a big share in dollars"
@@ -333,9 +333,9 @@
    "to": "BPCL",
    "expected": 1,
    "measured": 1,
-   "t": 2.32,
-   "r": 0.111,
-   "n": 434,
+   "t": 2.35,
+   "r": 0.112,
+   "n": 435,
    "timing": "same day",
    "status": "confirmed",
    "why": "A stronger rupee makes imported crude cheaper"
@@ -345,9 +345,9 @@
    "to": "Asian Paints",
    "expected": -1,
    "measured": -1,
-   "t": -2.27,
-   "r": -0.104,
-   "n": 476,
+   "t": -2.24,
+   "r": -0.102,
+   "n": 478,
    "timing": "same day",
    "status": "confirmed",
    "why": "Many paint raw materials are crude-oil derivatives"
@@ -357,24 +357,12 @@
    "to": "Foxconn",
    "expected": 1,
    "measured": 1,
-   "t": 2.22,
+   "t": 2.23,
    "r": 0.101,
-   "n": 481,
+   "n": 482,
    "timing": "next day",
    "status": "confirmed",
    "why": "Foxconn is Apple's largest iPhone assembler, including at plants in India"
-  },
-  {
-   "from": "Indian rupee strength",
-   "to": "Dr. Reddy's",
-   "expected": -1,
-   "measured": -1,
-   "t": -2.09,
-   "r": -0.1,
-   "n": 434,
-   "timing": "same day",
-   "status": "confirmed",
-   "why": "Pharma exporters earn a big share in dollars"
   },
   {
    "from": "Gold price",
@@ -383,7 +371,7 @@
    "measured": 1,
    "t": 2.57,
    "r": 0.117,
-   "n": 476,
+   "n": 478,
    "timing": "same day",
    "status": "direction found",
    "why": "Jewellery demand and inventory value both move with gold prices"
@@ -393,9 +381,9 @@
    "to": "Reliance Industries",
    "expected": 0,
    "measured": 1,
-   "t": 2.52,
+   "t": 2.51,
    "r": 0.113,
-   "n": 492,
+   "n": 493,
    "timing": "next day",
    "status": "direction found",
    "why": "A refining and petrochemicals giant: the effect depends on refining margins"
@@ -405,10 +393,22 @@
    "to": "Lupin",
    "expected": -1,
    "measured": -1,
-   "t": -2.0,
-   "r": -0.09,
-   "n": 491,
+   "t": -1.96,
+   "r": -0.088,
+   "n": 492,
    "timing": "next day",
+   "status": "weak",
+   "why": "Pharma exporters earn a big share in dollars"
+  },
+  {
+   "from": "Indian rupee strength",
+   "to": "Dr. Reddy's",
+   "expected": -1,
+   "measured": -1,
+   "t": -1.94,
+   "r": -0.093,
+   "n": 436,
+   "timing": "same day",
    "status": "weak",
    "why": "Pharma exporters earn a big share in dollars"
   },
@@ -417,9 +417,9 @@
    "to": "Cipla",
    "expected": -1,
    "measured": -1,
-   "t": -1.86,
-   "r": -0.089,
-   "n": 434,
+   "t": -1.89,
+   "r": -0.091,
+   "n": 435,
    "timing": "same day",
    "status": "weak",
    "why": "Pharma exporters earn a big share in dollars"
@@ -429,8 +429,8 @@
    "to": "Aurobindo Pharma",
    "expected": -1,
    "measured": -1,
-   "t": -1.32,
-   "r": -0.06,
+   "t": -1.37,
+   "r": -0.062,
    "n": 491,
    "timing": "next day",
    "status": "weak",
@@ -441,9 +441,9 @@
    "to": "TCS",
    "expected": -1,
    "measured": 1,
-   "t": 1.24,
-   "r": 0.06,
-   "n": 435,
+   "t": 1.22,
+   "r": 0.058,
+   "n": 436,
    "timing": "same day",
    "status": "weak",
    "why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
@@ -453,9 +453,9 @@
    "to": "Indian Oil",
    "expected": 1,
    "measured": 1,
-   "t": 1.1,
-   "r": 0.053,
-   "n": 435,
+   "t": 1.13,
+   "r": 0.054,
+   "n": 436,
    "timing": "same day",
    "status": "weak",
    "why": "A stronger rupee makes imported crude cheaper"
@@ -465,8 +465,8 @@
    "to": "Tech Mahindra",
    "expected": -1,
    "measured": -1,
-   "t": -0.79,
-   "r": -0.038,
+   "t": -0.82,
+   "r": -0.039,
    "n": 435,
    "timing": "same day",
    "status": "weak",
@@ -477,9 +477,9 @@
    "to": "HCLTech",
    "expected": -1,
    "measured": 1,
-   "t": 0.77,
-   "r": 0.035,
-   "n": 491,
+   "t": 0.71,
+   "r": 0.032,
+   "n": 492,
    "timing": "next day",
    "status": "weak",
    "why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
@@ -489,9 +489,9 @@
    "to": "Infosys",
    "expected": -1,
    "measured": -1,
-   "t": -0.51,
-   "r": -0.023,
-   "n": 491,
+   "t": -0.54,
+   "r": -0.024,
+   "n": 492,
    "timing": "next day",
    "status": "weak",
    "why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
@@ -501,9 +501,9 @@
    "to": "Wipro",
    "expected": -1,
    "measured": 1,
-   "t": 0.44,
-   "r": 0.021,
-   "n": 435,
+   "t": 0.41,
+   "r": 0.019,
+   "n": 436,
    "timing": "same day",
    "status": "weak",
    "why": "IT firms earn in dollars, so a weaker rupee lifts their rupee revenue"
