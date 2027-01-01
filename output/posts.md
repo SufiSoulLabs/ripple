@@ -1,4 +1,4 @@
-# Ripple posts — 2027-01-01 06:53 UTC
+# Ripple posts — 2027-01-01 08:14 UTC
 
 ## Oil Prices Surge Amid Rising Tensions With Iran | NewsTalk WMEQ
 
@@ -31,6 +31,42 @@ Source: wmeq.iheart.com
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
 https://wmeq.iheart.com/content/2026-12-31-oil-prices-surge-amid-rising-tensions-with-iran/
+
+Research & education only. Not investment advice.
+
+---
+
+## Crude oil leads commodity gains in 2026 as precious metals plunge
+
+### Post
+
+🌊 The news: Crude oil leads commodity gains in 2026 as precious metals plunge
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Crude oil leads commodity gains in 2026 as precious metals plunge
+Source: 联合早报
+
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMipAFBVV95cUxPY3dkd0xKUWtjMFM3LXl1Q29IM09OakJSZ2htTHhpNWpXeVRFTHQwRW16RWRFNDN0RWRHR3NxTnVtaERTdlFKanQweGI5UnFXNUVqUjNsTnJuLTRPSGJxSnREa0w5SmRpcWNqeGlybC00dEdfVk5ubWduX01qSjJ2R0dQU2lzOGJNR3c3U3ozaEpZMG1Yc2JaazhNSEZOQ0Vtc1JrVw?oc=5
 
 Research & education only. Not investment advice.
 
@@ -211,42 +247,6 @@ Source: rttnews.com
 ▲ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — tailwind, via Crude oil price
 
 https://www.rttnews.com/3726165/crude-oil-plunges-as-data-shows-significant-increase-in-u-s-crude-oil-inventories.aspx
-
-Research & education only. Not investment advice.
-
----
-
-## Stock Markets Today: Sensex, Nifty drop in early trade on oil price surge
-
-### Post
-
-🌊 The news: Stock Markets Today: Sensex, Nifty drop in early trade on oil price surge
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Stock Markets Today: Sensex, Nifty drop in early trade on oil price surge
-Source: Rediff.com
-
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMisgFBVV95cUxQRThIbkFLLUVvTWVNenpLYU8ybFVoZGNuM3ZDTjFWWHJlZWNhQVdhSVB6ZmZUU2FGTzFfQmRRbmI3VGxaZlU3TVg1ZmJuWWpnYm15Sm9HS2Rld0QzTDJqVE9OVEdQVllwNDY5cE9YWW9UNHZwTUpzLUNWRXVqWktvZFZ2WDIzS2JJWkFDSGFkNTd5VVBRT2trcXR6eHp0SUk3M3dRS1RfbC1DXzNqLTY3UFpR0gG0AUFVX3lxTE44cDZoRVRxYUxJbUV3blJhMmtLbmRUWVVjQ3VjSTc4X0xxVWJFSFRCdDBZNWFIX0xYazFScVQ4bl9Pd3ZsMHBjaXEtZUFKVUNLWThObmE2Mm83WGtCSzVtaktBaXhXeHpGZ003azlrQU1mX2loNi1vT3VsSFE3YjN1cjZqaWNsSDRIQ2dkd3lQT1BMbGtBZTFTdUpmN29KaUVLRmtkVDR4MWJJeVlJcGVqVXNWMA?oc=5
 
 Research & education only. Not investment advice.
 
