@@ -1,4 +1,40 @@
-# Ripple posts — 2027-01-01 23:36 UTC
+# Ripple posts — 2027-01-02 06:10 UTC
+
+## Crude Prices Finish Sharply Higher on Iran Risks
+
+### Post
+
+🌊 The news: Crude Prices Finish Sharply Higher on Iran Risks
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Crude Prices Finish Sharply Higher on Iran Risks
+Source: Nasdaq
+
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMigwFBVV95cUxNbXF1ZWVHWGt1YTVyNGgtVmUwTzl0QkNYREVZdlA4MWpPalBjcmJ2LWZUdGRJemx1Z3RqZ2V6YTdRakduQ25jSEdjSDVsNzRBek9raXVYaDJJY3BXbnlpc3V6MldrNERfcW9SYmJpWmhXRFcxd3FoWXVHcXFSTUpFNThjOA?oc=5
+
+Research & education only. Not investment advice.
+
+---
 
 ## Oil Prices Surge Amid Rising Tensions With Iran | NewsTalk WMEQ
 
@@ -108,11 +144,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## He Sells His Ranch at 65 but Keeps the Oil Rights . Crude Jumps 40 %, the Royalties Pour In , and Social Security Treats Him Like He Broke
+## If oil markets are closed, how did US crude jump nearly 8% on Saturday after Iran strikes?
 
 ### Post
 
-🌊 The news: He Sells His Ranch at 65 but Keeps the Oil Rights . Crude Jumps 40 %, the Royalties Pour In , and Social Security Treats Him Like He Broke
+🌊 The news: If oil markets are closed, how did US crude jump nearly 8% on Saturday after Iran strikes?
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -129,8 +165,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 He Sells His Ranch at 65 but Keeps the Oil Rights . Crude Jumps 40 %, the Royalties Pour In , and Social Security Treats Him Like He Broke
-Source: aol.com
+📰 If oil markets are closed, how did US crude jump nearly 8% on Saturday after Iran strikes?
+Source: Moneycontrol.com
 
 ▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
 ▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
@@ -138,7 +174,7 @@ Source: aol.com
 ▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
-https://www.aol.com/articles/sells-ranch-65-keeps-oil-151127000.html
+https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdDN4UDBrbFo5ZFc5aGZ1WTE2bVdiVmtma081SVpSTEZPOEFqcnZ4bjk4TURvRWoyT0hnWHZ4bURBdGxuRW9uZWVCTEo3Tl93Z28tMERyMDVyX1g1VzNnblBicXpfMURSaTV2M0dvbm1NQTlDaXRjZm5vcHdkN0JPTThtc2N0M0VROTZRSGROeVJHaU5fWmRZZFAtbWpwMTAtRTYxcy0tdGZvZnZ4QzdhVlB6NERFSzF6RVpqbXZpMTNhZUc4NU5EYzlDTExOdnJqdVBBcmExNTIyMlJK0gHiAUFVX3lxTFA3LTZxYkNSQkd2Ykp6a3g0eG1aZGtjNzhiMzBIdnh0R1V5MVFnd2xhLVQxeTB5cTdQYlF2MloxZWFTWUxVZzZydkF4QTZtUnh2RDE5Z2JMNWZaamdmMFpfcHpEdjJvcEtmT0RuakVZWG5OYXZZTUtfeWhJX2p1OEpIT0tESFdxb3NleW4yYTRKR1BNR244b0JmRGlBVkdMc2tqbkUzUTF6a3JwSEdrR2VMYXhLdlM0MHJJVXo5OHI0cnlNNDhlUWVvSVRLNHdJQ0RmTGtmYnRXME44RWNUaHZWMHc?oc=5
 
 Research & education only. Not investment advice.
 
@@ -287,11 +323,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Brent ends below US$90 on Dec 29 despite Gulf tanker attacks
+## Crude oil (Brent) price on Jan 8, 2027 at 5:00 PM EST
 
 ### Post
 
-🌊 The news: Brent ends below US$90 on Dec 29 despite Gulf tanker attacks
+🌊 The news: Crude oil (Brent) price on Jan 8, 2027 at 5:00 PM EST
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -308,8 +344,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Brent ends below US$90 on Dec 29 despite Gulf tanker attacks
-Source: Nation Thailand
+📰 Crude oil (Brent) price on Jan 8, 2027 at 5:00 PM EST
+Source: Robinhood
 
 ◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
 ◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
@@ -317,43 +353,7 @@ Source: Nation Thailand
 ◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMiX0FVX3lxTE1oUlN5NlowYXI2dkw5ekxaS3R4ZHk2cjRaOWhaVGJmZlJyZjJOaGU2U1hZMmh6WXVKd3J0VlhMeUtESGFEUmJxQldzZEVhQmNxdDVyNmg2Tm96cVlPYnI0?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Pipelines Bypassing Strait of Hormuz Provide Critical Outlets for Middle East Crude Oil  | Peak Oil News and Message Boards
-
-### Post
-
-🌊 The news: Pipelines Bypassing Strait of Hormuz Provide Critical Outlets for Middle East Crude Oil  | Peak Oil News and Message Boards
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ◆, BPCL ◆, HPCL ◆, ONGC ◆
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Pipelines Bypassing Strait of Hormuz Provide Critical Outlets for Middle East Crude Oil  | Peak Oil News and Message Boards
-Source: peakoil.com
-
-◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
-◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
-◆ HPCL (NSE:HINDPETRO) [IN] — exposed, via Crude oil price
-◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
-◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
-
-https://peakoil.com/production/pipelines-bypassing-strait-of-hormuz-provide-critical-outlets-for-middle-east-crude-oil
+https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNnFKVmMwWEdMWDlBdXhZY1ZUejBzVWdkVzM3RWRCY1pVMzJWbG5ObFEyOU5RWXV3WlB1aTdkNkRSZThQUlI4MXVBUkFKYjhHQVIwZ3VxUnhyR05CR19wVDJ3Q085Y2VjTVZyREtWbFRPR0VvSl9qVXl2VGpSMzRZR2FVU1dZVzFVeDBzeldtTFNLM24weHNRS0dRckpQOExlLXJnUWJieTBpWWpXcEpIMDk0cnZmSVk5OC1CblFzbDNOalczSDczSA?oc=5
 
 Research & education only. Not investment advice.
 
