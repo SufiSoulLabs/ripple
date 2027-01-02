@@ -1,4 +1,4 @@
-# Ripple posts — 2027-01-02 06:10 UTC
+# Ripple posts — 2027-01-02 07:43 UTC
 
 ## Crude Prices Finish Sharply Higher on Iran Risks
 
@@ -31,6 +31,42 @@ Source: Nasdaq
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
 https://news.google.com/rss/articles/CBMigwFBVV95cUxNbXF1ZWVHWGt1YTVyNGgtVmUwTzl0QkNYREVZdlA4MWpPalBjcmJ2LWZUdGRJemx1Z3RqZ2V6YTdRakduQ25jSEdjSDVsNzRBek9raXVYaDJJY3BXbnlpc3V6MldrNERfcW9SYmJpWmhXRFcxd3FoWXVHcXFSTUpFNThjOA?oc=5
+
+Research & education only. Not investment advice.
+
+---
+
+## Experts say Oil prices set to rise after renewed Iran strikes as global buffers wear thin
+
+### Post
+
+🌊 The news: Experts say Oil prices set to rise after renewed Iran strikes as global buffers wear thin
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Experts say Oil prices set to rise after renewed Iran strikes as global buffers wear thin
+Source: ChiniMandi
+
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRE11b282T3RzUVYzbDRmYW5iWHFvejBLV0FWSXJhQzB3b0F5bzB0XzJyWi04NjFvLTdWTHpLUG5kN2hiTXM4Z3RvSTRXT2tCdFY2eE5ZdEEwdzBENGRBSXF1UHZPbUoyNzJSTXdlZ2JMcnNvMHdCMXJtbkdDc3dHTjJ6Q2lwMUs1TmxmVFZ2cnhOSUhTM2RqeHMwVTNTNzNfRC1rdTFBMG5IdWJPbUlENHdaaDd4N2JE?oc=5
 
 Research & education only. Not investment advice.
 
@@ -144,42 +180,6 @@ Research & education only. Not investment advice.
 
 ---
 
-## If oil markets are closed, how did US crude jump nearly 8% on Saturday after Iran strikes?
-
-### Post
-
-🌊 The news: If oil markets are closed, how did US crude jump nearly 8% on Saturday after Iran strikes?
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 If oil markets are closed, how did US crude jump nearly 8% on Saturday after Iran strikes?
-Source: Moneycontrol.com
-
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdDN4UDBrbFo5ZFc5aGZ1WTE2bVdiVmtma081SVpSTEZPOEFqcnZ4bjk4TURvRWoyT0hnWHZ4bURBdGxuRW9uZWVCTEo3Tl93Z28tMERyMDVyX1g1VzNnblBicXpfMURSaTV2M0dvbm1NQTlDaXRjZm5vcHdkN0JPTThtc2N0M0VROTZRSGROeVJHaU5fWmRZZFAtbWpwMTAtRTYxcy0tdGZvZnZ4QzdhVlB6NERFSzF6RVpqbXZpMTNhZUc4NU5EYzlDTExOdnJqdVBBcmExNTIyMlJK0gHiAUFVX3lxTFA3LTZxYkNSQkd2Ykp6a3g0eG1aZGtjNzhiMzBIdnh0R1V5MVFnd2xhLVQxeTB5cTdQYlF2MloxZWFTWUxVZzZydkF4QTZtUnh2RDE5Z2JMNWZaamdmMFpfcHpEdjJvcEtmT0RuakVZWG5OYXZZTUtfeWhJX2p1OEpIT0tESFdxb3NleW4yYTRKR1BNR244b0JmRGlBVkdMc2tqbkUzUTF6a3JwSEdrR2VMYXhLdlM0MHJJVXo5OHI0cnlNNDhlUWVvSVRLNHdJQ0RmTGtmYnRXME44RWNUaHZWMHc?oc=5
-
-Research & education only. Not investment advice.
-
----
-
 ## Oil falls 3% on Dec 30 as US crude stocks rise unexpectedly
 
 ### Post
@@ -252,11 +252,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Rupee slips 10 paise to 93.56 against dollar as crude prices surge and geopolitical tensions rise
+## Rupee Falls to 93.56/USD on Crude Surge, Geopolitical Tensions
 
 ### Post
 
-🌊 The news: Rupee slips 10 paise to 93.56 against dollar as crude prices surge and geopolitical tensions rise
+🌊 The news: Rupee Falls to 93.56/USD on Crude Surge, Geopolitical Tensions
 
 The hidden link nobody's talking about:
 Crude oil price → Indian Oil
@@ -272,8 +272,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Rupee slips 10 paise to 93.56 against dollar as crude prices surge and geopolitical tensions rise
-Source: Deccan Herald
+📰 Rupee Falls to 93.56/USD on Crude Surge, Geopolitical Tensions
+Source: Rediff MoneyWiz
 
 ▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
 ▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
@@ -281,7 +281,7 @@ Source: Deccan Herald
 ▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
-https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbnhNR2FweEZueko1NENXbGduYWo0cmZya25ScmZqY1owS3o3Z05Zem44elQ5blFBbTBZUFFyMTUwc29GQUJ6alN6dkVUYzlIalJoQjAxdkhPUjRCVHFJbkcxdTQ5SFdYQXUzRHQ4U09mTjlya2N5SlV1TzVmTDNydlU3cVlVOVlGdU1pbWIxWU1ZUDlUbzNxLUZjRjJmU2xvZ250ekZrczNwU3BQVFF4LVM3WkVtTVZ3NFJxZm1KSXNkRmVhN2dtMmhERmJJNkMzM0N6ZXFQVDdiMFdaa1pFcW1BY1dFM2lCOHAw?oc=5
+https://news.google.com/rss/articles/CBMiswFBVV95cUxOdjNfLVNxbTZtdVJSZnB4TEdyOGlvenlyM0tWdmpVUE5QWWxVZ25hSG9BZ3llRTRpT2ZIWThZX3l6VG9yX2dLSF9wNWt4b0dTOEo1TDljRW9UdjlFZkZEN19rd2lsV2hoQkE4N043b1pUTXFuaENsVzVTUGkya290NGROOTdqLWtBZ0xyTE44UFJ4dl9VUjBzWFVVNldGcnVCd0VBMmlRZ1EzczJUYkRwT1lvMNIBuAFBVV95cUxNaXdzcmJrU0ZVUUNoWVl5RmwyaXVwTTNpQ2xMaC1MS2lTZjBfSUZOZXNUWUJSX3c3R2EyQzM5eEtYd1hudEJnZllsLUVxUmgzRnphSUdHVmJLY0h3cnpXa2t2b2QtQnR0MHRTZ0EzZWI1cEs2cEFuSE9OMno2YkNkYXF2TDJQcFlsZzQzRklGNjNOMHRSQWV4YlFhYVB6anlEcHZxaDI4RTgydlUxX09DZVNkYkZVNWZr?oc=5
 
 Research & education only. Not investment advice.
 
