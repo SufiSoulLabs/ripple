@@ -1,4 +1,40 @@
-# Ripple posts — 2027-01-02 07:43 UTC
+# Ripple posts — 2027-01-02 13:42 UTC
+
+## Oil prices expected to rise as trading resumes after US, Israeli strikes on Iran
+
+### Post
+
+🌊 The news: Oil prices expected to rise as trading resumes after US, Israeli strikes on Iran
+
+The hidden link nobody's talking about:
+Crude oil price → Indian rupee strength → TCS
+
+• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
+• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
+
+Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
+
+▲ possible tailwind ▼ possible headwind ◆ exposed
+Research & education only. Not investment advice.
+#stockmarket #nifty #wallstreet #ripple
+
+### Telegram
+
+⚡ RIPPLE ALERT · cross-market
+📰 Oil prices expected to rise as trading resumes after US, Israeli strikes on Iran
+Source: Crypto Briefing
+
+▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
+▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
+▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
+▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
+▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
+
+https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUjVQZndubXpwdWNtVW44dGlXb1BLMHRJN2txcnYtUnIycVhsNE5nSEJITG5IUTFsc3o0M2I5YTJieVJSX21XQ21YNjYwLUdrbklMTmRXOVdEQlNiV1hFbkd4UUluX29QaHZoOUNXUE43ZXJubEphRFhvb09rSzdVano0QzRRRzVfVTB3Z2prWTcyZEh2U2tTMzA4cHd5bjhhaDBzbjRWc0dJM0U?oc=5
+
+Research & education only. Not investment advice.
+
+---
 
 ## Crude Prices Finish Sharply Higher on Iran Risks
 
@@ -31,42 +67,6 @@ Source: Nasdaq
 ▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
 
 https://news.google.com/rss/articles/CBMigwFBVV95cUxNbXF1ZWVHWGt1YTVyNGgtVmUwTzl0QkNYREVZdlA4MWpPalBjcmJ2LWZUdGRJemx1Z3RqZ2V6YTdRakduQ25jSEdjSDVsNzRBek9raXVYaDJJY3BXbnlpc3V6MldrNERfcW9SYmJpWmhXRFcxd3FoWXVHcXFSTUpFNThjOA?oc=5
-
-Research & education only. Not investment advice.
-
----
-
-## Experts say Oil prices set to rise after renewed Iran strikes as global buffers wear thin
-
-### Post
-
-🌊 The news: Experts say Oil prices set to rise after renewed Iran strikes as global buffers wear thin
-
-The hidden link nobody's talking about:
-Crude oil price → Indian rupee strength → TCS
-
-• India imports most of its oil, so costlier crude widens the import bill and weighs on the rupee.
-• IT firms earn in dollars, so a weaker rupee lifts their rupee revenue.
-
-Also in the ripple: Indian Oil ▼, BPCL ▼, HPCL ▼, ONGC ▲
-
-▲ possible tailwind ▼ possible headwind ◆ exposed
-Research & education only. Not investment advice.
-#stockmarket #nifty #wallstreet #ripple
-
-### Telegram
-
-⚡ RIPPLE ALERT · cross-market
-📰 Experts say Oil prices set to rise after renewed Iran strikes as global buffers wear thin
-Source: ChiniMandi
-
-▼ Indian Oil (NSE:IOC) [IN] — headwind, via Crude oil price
-▼ BPCL (NSE:BPCL) [IN] — headwind, via Crude oil price
-▼ HPCL (NSE:HINDPETRO) [IN] — headwind, via Crude oil price
-▲ ONGC (NSE:ONGC) [IN] — tailwind, via Crude oil price
-▼ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — headwind, via Crude oil price
-
-https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRE11b282T3RzUVYzbDRmYW5iWHFvejBLV0FWSXJhQzB3b0F5bzB0XzJyWi04NjFvLTdWTHpLUG5kN2hiTXM4Z3RvSTRXT2tCdFY2eE5ZdEEwdzBENGRBSXF1UHZPbUoyNzJSTXdlZ2JMcnNvMHdCMXJtbkdDc3dHTjJ6Q2lwMUs1TmxmVFZ2cnhOSUhTM2RqeHMwVTNTNzNfRC1rdTFBMG5IdWJPbUlENHdaaDd4N2JE?oc=5
 
 Research & education only. Not investment advice.
 
@@ -323,11 +323,11 @@ Research & education only. Not investment advice.
 
 ---
 
-## Crude oil (Brent) price on Jan 8, 2027 at 5:00 PM EST
+## This 12.7% Yield Doesn't Need A Bullish Oil Price Forecast - Kimbell Royalty Partners
 
 ### Post
 
-🌊 The news: Crude oil (Brent) price on Jan 8, 2027 at 5:00 PM EST
+🌊 The news: This 12.7% Yield Doesn't Need A Bullish Oil Price Forecast - Kimbell Royalty Partners
 
 The hidden link nobody's talking about:
 Crude oil price → Indian rupee strength → TCS
@@ -344,8 +344,8 @@ Research & education only. Not investment advice.
 ### Telegram
 
 ⚡ RIPPLE ALERT · cross-market
-📰 Crude oil (Brent) price on Jan 8, 2027 at 5:00 PM EST
-Source: Robinhood
+📰 This 12.7% Yield Doesn't Need A Bullish Oil Price Forecast - Kimbell Royalty Partners
+Source: Seeking Alpha
 
 ◆ Indian Oil (NSE:IOC) [IN] — exposed, via Crude oil price
 ◆ BPCL (NSE:BPCL) [IN] — exposed, via Crude oil price
@@ -353,7 +353,7 @@ Source: Robinhood
 ◆ ONGC (NSE:ONGC) [IN] — exposed, via Crude oil price
 ◆ IndiGo (InterGlobe Aviation) (NSE:INDIGO) [IN] — exposed, via Crude oil price
 
-https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNnFKVmMwWEdMWDlBdXhZY1ZUejBzVWdkVzM3RWRCY1pVMzJWbG5ObFEyOU5RWXV3WlB1aTdkNkRSZThQUlI4MXVBUkFKYjhHQVIwZ3VxUnhyR05CR19wVDJ3Q085Y2VjTVZyREtWbFRPR0VvSl9qVXl2VGpSMzRZR2FVU1dZVzFVeDBzeldtTFNLM24weHNRS0dRckpQOExlLXJnUWJieTBpWWpXcEpIMDk0cnZmSVk5OC1CblFzbDNOalczSDczSA?oc=5
+https://news.google.com/rss/articles/CBMiygFBVV95cUxQMGYwUl9MaHpCYlcxUDZRZ05qdzBXZ3JyUDQ2SkNMYm4wZlRwUy1SRWtSMUEzMkZEV3hfZjF3Tkd3SkRycVA2a0tYWU1BRFF6cTRibkplenVVazVBNldDVXUzbzNGR2NLUGU3R21mbGJjSHRhSEFXVE5nODNuOXozdnRoWDgtcGVuWm5JSnZ6aUZ2MXd2MFFrTTc3SktwTW1EMXhqWHNqYlFlRVdxMWpaQnFRNnBfYk5sTnBRZERvLWdsY3hOX1duUHBn?oc=5
 
 Research & education only. Not investment advice.
 
